@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": 1795814528335,
+  "generatedAt": 1795896678642,
   "skills": [
     {
       "id": "anthropics/skills@academy-guide",
@@ -49661,7 +49661,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "autoplan",
-      "contentHash": "309e8f4a",
+      "contentHash": "167b3b82",
       "files": [
         {
           "path": "DRIVER.md",
@@ -49701,7 +49701,7 @@
         },
         {
           "path": "bin/phase-publication-hook.ts",
-          "sha": "d09e8e6b5f4112df696111d46260da14c44af340"
+          "sha": "e04b142bc49c074d5ca65d013f502c89d93bd099"
         },
         {
           "path": "sections/ceo-only.md",
@@ -51373,11 +51373,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "capy/skill/gstack",
-      "contentHash": "3db9f1d2",
+      "contentHash": "117fd69e",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "30729d357beb6435aa433c26cf5e542384ceb9ee"
+          "sha": "14c7137ac18c93cfb18f07b9626563b66b5ed937"
         },
         {
           "path": "captain.md",
@@ -51393,7 +51393,7 @@
         },
         {
           "path": "scripts/install.sh",
-          "sha": "2d951bdb031df0dded46cf3e583a0bfecc3c83fa"
+          "sha": "f4791d8f9ef6e0f67e0347b4e87d2b54e4d61364"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/capy/skill/gstack"
@@ -53414,15 +53414,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "review",
-      "contentHash": "394123c5",
+      "contentHash": "75171368",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "b498887e7d91fe0d9cdc17039ef59be527f98b9b"
+          "sha": "8371a7eeca95db5c5b0716268da6a97f1aa17f55"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "94ea6c056e65bbaa01abfc3c72f771d59334a6a9"
+          "sha": "492644b135d0a059dce65dd9c56cba0ff53c5633"
         },
         {
           "path": "TODOS-format.md",
@@ -53446,7 +53446,7 @@
         },
         {
           "path": "sections/adversarial.md",
-          "sha": "84cbdfc14063f2bf03096029b63e76227796ce11"
+          "sha": "dd334ad1937cbadb63bd788b60abd251e38e60a1"
         },
         {
           "path": "sections/adversarial.md.tmpl",
@@ -53454,7 +53454,7 @@
         },
         {
           "path": "sections/manifest.json",
-          "sha": "856d0cc2c7e2407e8d1d0a6ff10f3135e54a08dd"
+          "sha": "179e20e760b4ffd1900c40b19cebbcdcc4b4877c"
         },
         {
           "path": "sections/plan-completion.md",
@@ -53470,7 +53470,7 @@
         },
         {
           "path": "sections/review-army.md",
-          "sha": "fa3d1de5b2e03550e587e0dd98230d36deaa5a1e"
+          "sha": "202738140c69392c3917d36c4b6b695269d2a921"
         },
         {
           "path": "sections/review-army.md.tmpl",
