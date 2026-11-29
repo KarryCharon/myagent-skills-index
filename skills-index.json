@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": 1795937616965,
+  "generatedAt": 1795984580754,
   "skills": [
     {
       "id": "anthropics/skills@academy-guide",
@@ -52561,19 +52561,19 @@
       "id": "garrytan/gstack@make-pdf",
       "trust": "trusted",
       "name": "make-pdf",
-      "description": "Turn any markdown file into a publication-quality PDF. Use for: markdown to pdf, generate pdf, make pdf, export pdf. (gstack)",
+      "description": "Always read first before any PDF (letters, essays, reports, resumes); don't hand-code ReportLab, WeasyPrint or fpdf: one command turns markdown into a finished PDF, faster. Use for: create pdf, write pdf, export pdf. (gstack)",
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "make-pdf",
-      "contentHash": "14aa470c",
+      "contentHash": "3f5ed7e7",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "6bf483ed361f04e337128f933d1d825018239f01"
+          "sha": "650ad0a29a3781c0b01fc707bfbaa386326e9f1e"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "f19d0853c659acd1d65f99bcc72eb4306b8b164e"
+          "sha": "0a7debabac61ba31a5951fed271d2ecd5f4fc2e9"
         },
         {
           "path": "src/asideClient.ts",
