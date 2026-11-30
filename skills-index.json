@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": 1795984580754,
+  "generatedAt": 1796027527752,
   "skills": [
     {
       "id": "anthropics/skills@academy-guide",
@@ -49661,15 +49661,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "autoplan",
-      "contentHash": "167b3b82",
+      "contentHash": "e921146a",
       "files": [
         {
           "path": "DRIVER.md",
-          "sha": "9da63ca57413881ce1bccf1ab65cd691bdc6576d"
+          "sha": "55f09f9685cc818d0822a8dac15970dc2a34a677"
         },
         {
           "path": "DRIVER.md.tmpl",
-          "sha": "d317619f835626b912d74801931301d14fa68199"
+          "sha": "7ab89f642388d215eaca7a825676f77b4118d31f"
         },
         {
           "path": "SKILL.md",
@@ -51397,7 +51397,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "capy/skill/gstack",
-      "contentHash": "117fd69e",
+      "contentHash": "0ae742d1",
       "files": [
         {
           "path": "SKILL.md",
@@ -51405,7 +51405,7 @@
         },
         {
           "path": "captain.md",
-          "sha": "33ed43260fbfbe2e2b87827d59d943dd62a84669"
+          "sha": "36ede356f815c3b690c0475cc45d1b2dee1ca269"
         },
         {
           "path": "factory.md",
@@ -52565,7 +52565,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "make-pdf",
-      "contentHash": "3f5ed7e7",
+      "contentHash": "0cd66477",
       "files": [
         {
           "path": "SKILL.md",
@@ -52605,7 +52605,7 @@
         },
         {
           "path": "src/image-policy.ts",
-          "sha": "2700ae011a190d7d567858764a39f9c91c736d71"
+          "sha": "24deb267b55c613ee3643a1e4ebd729ee599dc41"
         },
         {
           "path": "src/image-size.ts",
@@ -52621,11 +52621,11 @@
         },
         {
           "path": "src/print-css.ts",
-          "sha": "19763085a1935f79323cad21b4986248a8401d50"
+          "sha": "cde4e90d996998db33e1dfb9a4526942c58b3e21"
         },
         {
           "path": "src/render.ts",
-          "sha": "a71e7bd3f1c647a69d1078686ae56ea0065136dd"
+          "sha": "b63c16691862b7424f77dcb07c060bf7270a99d3"
         },
         {
           "path": "src/setup.ts",
@@ -52692,6 +52692,10 @@
           "sha": "57417673f373ab320a4558ee87c3854fe480aa76"
         },
         {
+          "path": "test/e2e/pagination-gate.test.ts",
+          "sha": "2472b35ab0104a7a4fc8164a2d12e80797f3a549"
+        },
+        {
           "path": "test/e2e/swiss-gate.test.ts",
           "sha": "15944a26e28f4e8a0bb12694b94478d98e0bf0a1"
         },
@@ -52756,12 +52760,28 @@
           "sha": "473d7fbbcde053aa64a705deb19fcedfb1b9d7b9"
         },
         {
+          "path": "test/fixtures/pagination-assets/portrait-900x1200.png",
+          "sha": "01feacdd0a7d3d69cc43469b6e86a81b36d86780"
+        },
+        {
+          "path": "test/fixtures/pagination-portrait-full.md",
+          "sha": "bcbb5b1affdb8f9334aa4bf703cedf7038f20d19"
+        },
+        {
+          "path": "test/fixtures/pagination-portrait.md",
+          "sha": "355231bac5a8fb8340297cc45dc011c78a661dc8"
+        },
+        {
+          "path": "test/fixtures/pagination-table.md",
+          "sha": "f15969ffff42b9118c614daf38272d3ff10e7467"
+        },
+        {
           "path": "test/fixtures/print-css-plain/default.css",
-          "sha": "400c00b1e8f70101aadf923ec6319eff5830f1b7"
+          "sha": "572a8ab448c69dd6b8bae655bd532bc2115a361a"
         },
         {
           "path": "test/fixtures/print-css-plain/flags.css",
-          "sha": "ddf0e952a2873e6b5da06835f6bc1fb2686f1752"
+          "sha": "7ccc0e3f9c8a8769b7eabfdb0befd7e3d15fc791"
         },
         {
           "path": "test/fixtures/print-css-plain/screen.css",
@@ -52777,11 +52797,15 @@
         },
         {
           "path": "test/image-policy.test.ts",
-          "sha": "f9996a8c43f33ae442d454595267a0b368f9deae"
+          "sha": "8aaf87bb456237b6d68e1c26a743e0daaf985823"
         },
         {
           "path": "test/pdftotext.test.ts",
           "sha": "fdd20b803f0623c8e5be7b380c12c555c7944603"
+        },
+        {
+          "path": "test/print-css-pagination.test.ts",
+          "sha": "185548f8207543157d4ba898a44fca6ef93724af"
         },
         {
           "path": "test/render-offline-sanitize.test.ts",
@@ -52789,7 +52813,7 @@
         },
         {
           "path": "test/render.test.ts",
-          "sha": "445cf1bfdf7b48b8058a90b5899d268b6ddb255f"
+          "sha": "72a4e8a8f8ac188f1cfc34f242320a547c8ff86f"
         },
         {
           "path": "test/setup-smoke.test.ts",
@@ -53655,19 +53679,19 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "setup-gbrain",
-      "contentHash": "6afdc8bf",
+      "contentHash": "c668bc60",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "087afc1a7b175a9282682fb12c07958dfbe94630"
+          "sha": "0fe4227035784974a0afcb4dc0cc915b39a6b3e0"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "5ab4d470b05a0d77f9f7db1a2780b117ac9d2667"
+          "sha": "05775428c03e452eb1962d8b51c9b3500c825938"
         },
         {
           "path": "memory.md",
-          "sha": "47a4d6072a0af3d25becef78302de417d891299f"
+          "sha": "415565359167598525a5cd15a8bbf99a6e1e6ba5"
         },
         {
           "path": "sections/brain-init.md",
@@ -53679,11 +53703,11 @@
         },
         {
           "path": "sections/claude-md-persist.md",
-          "sha": "2233886991ba7f526c5c020fc4c8371957f49609"
+          "sha": "45331c928481bf9df7cd5266f22ac6ca31066a9d"
         },
         {
           "path": "sections/claude-md-persist.md.tmpl",
-          "sha": "081ca009145510d0aae6edac7bc9cf1bffb66e89"
+          "sha": "19920e19538f5dfca36422336e66b8a3f1e6f775"
         },
         {
           "path": "sections/engine-remediation.md",
@@ -53694,8 +53718,16 @@
           "sha": "c41e1ef9e4734e3295ca26e0b7c645fd8983b723"
         },
         {
+          "path": "sections/local-mcp.md",
+          "sha": "3c8e3bfdb31ccbfea9b30a1710898a2248890899"
+        },
+        {
+          "path": "sections/local-mcp.md.tmpl",
+          "sha": "458b121f7c5fe7155f8da08912ed5313df2703aa"
+        },
+        {
           "path": "sections/manifest.json",
-          "sha": "6bcab5730cfeb5b43bed2419278a16c2c8f14b18"
+          "sha": "ea2c823c8624ab259292ec85ef04fdc107eefbf0"
         },
         {
           "path": "sections/preamble.md",
@@ -53778,19 +53810,19 @@
       "id": "garrytan/gstack@sync-gbrain",
       "trust": "trusted",
       "name": "sync-gbrain",
-      "description": "Keep gbrain current with this repo's code and refresh agent search guidance in CLAUDE.md. Use for: sync gbrain, refresh gbrain, reindex repo. (gstack)",
+      "description": "Keep gbrain current with this repo's code and refresh agent search guidance in CLAUDE.md and AGENTS.md. Use for: sync gbrain, refresh gbrain, reindex repo. (gstack)",
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "sync-gbrain",
-      "contentHash": "44b0d7b8",
+      "contentHash": "79b3b793",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "3f78089ecd85c3a10753010b6df2e99bf6fcd8a8"
+          "sha": "afa05b5e5883e0083e5cd3a3cb0a7a4863397d7d"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "19de404a6ec3a7794f425d28a146c701246be080"
+          "sha": "2aa3a0eadd3f0bbeabd281f8fd7ec9268f903329"
         },
         {
           "path": "sections/preamble.md",
