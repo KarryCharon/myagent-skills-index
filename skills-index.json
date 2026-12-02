@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": 1796091355195,
+  "generatedAt": 1796179357984,
   "skills": [
     {
       "id": "anthropics/skills@academy-guide",
@@ -6755,11 +6755,11 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "plugins/nvidia-doca/skills/doca-aes-gcm",
-      "contentHash": "14c7849c",
+      "contentHash": "ef5c21d5",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "936dbe5c9042a20dd9e6020c9fb9910f84f7abc1"
+          "sha": "d2c0c7e8e286f72d8a7602aa8c6944f0bdf83bc3"
         },
         {
           "path": "CAPABILITIES.md",
@@ -6767,7 +6767,7 @@
         },
         {
           "path": "SKILL.md",
-          "sha": "1783e80324e889318a4404811915759dfb1a2791"
+          "sha": "2b8d80395417df4f3a31d63eeccd6a8665d22c66"
         },
         {
           "path": "SKILLCARD.yaml",
@@ -6783,11 +6783,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "888dee9c0566fd33b60de987f6a51fc47d88af09"
+          "sha": "73b753b84118bd53237827bf1d33af7f28aca996"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "f2212cb69c561c7be8dfc370c7a7d57d9d506256"
+          "sha": "b0bf0ba1a5fc72c24b606e61c74476bf7c0785a3"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-doca/skills/doca-aes-gcm"
@@ -6800,19 +6800,19 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "plugins/nvidia-doca/skills/doca-argp",
-      "contentHash": "74041a21",
+      "contentHash": "0972af9e",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "9f6377959d355d7dfa9b335049e54e45f19fb505"
+          "sha": "0768332297c9cf83ec0d6e6e86ec210ee96e4be1"
         },
         {
           "path": "CAPABILITIES.md",
-          "sha": "d4877455941be6835de6fabac4795ae5cdbaac15"
+          "sha": "6db2786b20db83ba7959a6c058e920b67fcb9fa7"
         },
         {
           "path": "SKILL.md",
-          "sha": "be0333d41d8245eeaaebc9bb36d9b2c0a014a709"
+          "sha": "a3ade59e5e82237901c6217e66313721b097e68e"
         },
         {
           "path": "SKILLCARD.yaml",
@@ -6820,7 +6820,7 @@
         },
         {
           "path": "TASKS.md",
-          "sha": "e97d73206ea7ab255136af55b36469767851993e"
+          "sha": "d2b9af7c517180c896b460cf5b3b78666568653c"
         },
         {
           "path": "evals/evals.json",
@@ -6828,11 +6828,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "4062fcc7aed9fd3fbd612a1cc1021044d024e291"
+          "sha": "231d51240a1d71e5104bc883ab318bfd2c435b19"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "19ca77260cbd6dfd3a0bc18907b01e5a6dd2d144"
+          "sha": "210852416239ac1eea97d2e0529570d85757305a"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-doca/skills/doca-argp"
@@ -6886,15 +6886,15 @@
       "id": "NVIDIA/skills@doca-bare-metal-deployment",
       "trust": "trusted",
       "name": "doca-bare-metal-deployment",
-      "description": "Running a DOCA-linked binary directly on the hardware, with no container or kubelet: on host x86 with a BlueField NIC over PCIe, or bare-metal on BlueField Arm. Use this skill for launching and supervising it (direct, tmux, systemd), and when it \"exits 1 right after launch\", \"systemd keeps restarting it\", reports \"no matching device on the BF\", or the BlueField itself is unhealthy: \"bfb-install exited 0 but DPU is dead\", \"ping 192.168.100.2 works but ssh fails\", \"host PFs aren't showing netdevs\". Refuse service containers under kubelet (doca-container-deployment). Covers PCI/NUMA/CPU/IRQ binding, co-tenant isolation (cgroup-v2/netns/numactl), a seven-layer error taxonomy, platform lifecycle (BFB install, RShim/TMFIFO, host PF rebind, post-BFB recovery) and a six-state BlueField lifecycle classifier. Destructive firmware burn / mlxconfig set requires explicit confirmation via doca-hardware-safety; library APIs, env prep, and build use other skills.",
+      "description": "Running a DOCA-linked binary directly on the hardware, with no container or kubelet: on host x86 with a BlueField NIC over PCIe, or bare-metal on BlueField Arm. Use this skill for launching and supervising it (direct, tmux, systemd), and when it \"exits 1 right after launch\", \"systemd keeps restarting it\", reports \"no matching device on the BF\", or the BlueField itself is unhealthy: \"bfb-install exited 0 but DPU is dead\", \"ping 192.168.100.2 works but ssh fails\", \"host PFs aren't showing netdevs\". Refuse service containers under kubelet (doca-container-deployment). Covers PCI/NUMA/CPU/IRQ binding, co-tenant isolation (cgroup-v2/netns/numactl), a seven-layer error taxonomy, platform lifecycle (BFB install, RShim/TMFIFO, host PF rebind, post-BFB recovery) and a six-state BlueField lifecycle classifier. If container vs bare metal is not decided yet, start with doca-setup. Firmware burn / mlxconfig set: doca-hardware-safety; APIs, env prep and build: other skills.",
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "plugins/nvidia-doca/skills/doca-bare-metal-deployment",
-      "contentHash": "6994ffaf",
+      "contentHash": "8ef5f109",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "2cb19d8174277cde7f055ce0a0fd1ef87c877094"
+          "sha": "8ac7fee98e8c699ca47ed11437438a772c017e20"
         },
         {
           "path": "CAPABILITIES.md",
@@ -6902,7 +6902,7 @@
         },
         {
           "path": "SKILL.md",
-          "sha": "2b3dd6078ecf5c7f7ff005d885714f2f81a0aafb"
+          "sha": "68477e97e563563ab5b79905e7a4f0cafb88dc36"
         },
         {
           "path": "TASKS.md",
@@ -6918,11 +6918,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "7852b441f6512d1807b0157eaec70ac0b56a1919"
+          "sha": "352992fcb549734789b78e53476327cd9e97c417"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "b0a6203c964d14c63687bf4fbfa5486c47a967a7"
+          "sha": "c4b174219b8cdb0d26059c1d0fadce5f1b831086"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-doca/skills/doca-bare-metal-deployment"
@@ -6935,11 +6935,11 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "plugins/nvidia-doca/skills/doca-bench",
-      "contentHash": "329b4ac2",
+      "contentHash": "fdea3b25",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "8dfbefe086ab7ff792f78d6bd9f2383687932051"
+          "sha": "bf4502041afe072ee66d4f9f38227c9648b1d8e6"
         },
         {
           "path": "CAPABILITIES.md",
@@ -6947,7 +6947,7 @@
         },
         {
           "path": "SKILL.md",
-          "sha": "8f1edf2f3ea3c0407ed4fd8d361918cee4c7749d"
+          "sha": "002cee42794193ddd3bb308009c29253ef8c6605"
         },
         {
           "path": "SKILLCARD.yaml",
@@ -6963,11 +6963,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "dda113a9b19fcc2fe869bf657a8b24b02ff7e379"
+          "sha": "996c0c5fb4d9a99b180cdd494f1b76f63dd2301a"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "6255695710f9c5df8d238a97f65165f6e1ebd0b8"
+          "sha": "7f8076b8e19b66d2a06807ef744602937adfdaa2"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-doca/skills/doca-bench"
@@ -6976,15 +6976,15 @@
       "id": "NVIDIA/skills@doca-bf3-deployment",
       "trust": "trusted",
       "name": "doca-bf3-deployment",
-      "description": "Use this skill for BlueField-3 (BF3) day-1 platform bring-up via the classic RShim/BFB path: pushing a BlueField bundle (BFB) to the DPU over RShim with bfb-install from the host, the host-to-DPU TMFIFO management channel (tmfifo_net0, the 192.168.100.x convention), RShim daemon state and console-over-rshim, DPU mode selection (DPU/embedded-function vs separated-host/NIC mode) via mlxconfig, post-BFB recovery, a six-state BlueField-state classifier, and verifying the install (cat /etc/mlnx-release plus version checks). Trigger even when the user does not say \"BF3\" — typical phrasings include {push a BFB to my BlueField-3}, {bfb-install exited 0 but the DPU never came back}, {ping 192.168.100.2 works but ssh fails}, or {is DOCA on the host or the Arm side?}. BFB reflash, mlxconfig set, mode changes, and firmware burns are destructive: require explicit target-bound confirmation and load doca-hardware-safety. App launch, container deploy, env install, and the BF4 BMC-Redfish path route elsewhere.",
+      "description": "Use this skill for BlueField-3 (BF3) day-1 platform bring-up via the classic RShim/BFB path: pushing a BlueField bundle (BFB) to the DPU over RShim with bfb-install from the host, the host-to-DPU TMFIFO management channel (tmfifo_net0, the 192.168.100.x convention), RShim daemon state and console-over-rshim, DPU mode selection (DPU/embedded-function vs separated-host/NIC mode) via mlxconfig, post-BFB recovery, a six-state BlueField-state classifier, and verifying the install (cat /etc/mlnx-release plus version checks). Trigger even when the user does not say \"BF3\" — typical phrasings include {push a BFB to my BlueField-3}, {bfb-install exited 0 but the DPU never came back}, or {ping 192.168.100.2 works but ssh fails}. BFB reflash, mlxconfig set, mode changes, and firmware burns are destructive: require explicit target-bound confirmation and load doca-hardware-safety. App launch, container deploy, env install, the BF4 BMC-Redfish path and custom BFB/BSP image builds route elsewhere.",
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "plugins/nvidia-doca/skills/doca-bf3-deployment",
-      "contentHash": "8709b511",
+      "contentHash": "e51c61c1",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "c528320138598e1c0aba2e54c240518c0b55aec9"
+          "sha": "848a0df378d330ca5e84b8f40f0a510ef8640f08"
         },
         {
           "path": "CAPABILITIES.md",
@@ -6992,7 +6992,7 @@
         },
         {
           "path": "SKILL.md",
-          "sha": "6cd05d22f5ef45583eb389a22b65a064131b4e3b"
+          "sha": "d65fff7f417f4d89eb5af5f4ddb1237e87785c86"
         },
         {
           "path": "TASKS.md",
@@ -7008,11 +7008,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "7f8d41c14fcd4083f12e9a591968b970cff0cf3b"
+          "sha": "a646b97399c4662b015012f4e0e4e08e29ce7c8c"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "a770fa864cceb910e7f7b6fd004371c32b065a82"
+          "sha": "55a95d9ba288859e05e458b1212a42f512d32cc9"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-doca/skills/doca-bf3-deployment"
@@ -7070,11 +7070,11 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "plugins/nvidia-doca/skills/doca-caps",
-      "contentHash": "35f8679b",
+      "contentHash": "f0d2a590",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "940d0ed3dfe1403c4276aee9d748e9276bbe03ec"
+          "sha": "77d1dedf4899f16171cb42df2dff0ff9a98b0743"
         },
         {
           "path": "CAPABILITIES.md",
@@ -7082,7 +7082,7 @@
         },
         {
           "path": "SKILL.md",
-          "sha": "5cf2f97fc76e8837bed906f1ea90d7a91b89a85e"
+          "sha": "421460aabb9b8ba541b5dadd9c1bf1ad1d31e694"
         },
         {
           "path": "SKILLCARD.yaml",
@@ -7098,11 +7098,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "134a8e24ccadfc173110a24626d68ce4d1b08efe"
+          "sha": "5cf48c181170dea6492bda3fdb26e8b4fd478127"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "347c498c8dddc2867c70f37466977c457c925985"
+          "sha": "a4ddf48c7c49201e0e15f1c73849296bbca907a3"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-doca/skills/doca-caps"
@@ -7115,11 +7115,11 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "plugins/nvidia-doca/skills/doca-comch",
-      "contentHash": "78cceab6",
+      "contentHash": "0712e2f1",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "229da9d97766f3b778650584bc7850f6762b27bb"
+          "sha": "0b6ad8cfdaf1ee87a541721892d93e7857c67f3e"
         },
         {
           "path": "CAPABILITIES.md",
@@ -7127,7 +7127,7 @@
         },
         {
           "path": "SKILL.md",
-          "sha": "09e62a895f19cc46dc7a91a1a285bb46e5b31e71"
+          "sha": "aca6fe6dba4ce2d8b399c5421c9b797b960a9748"
         },
         {
           "path": "SKILLCARD.yaml",
@@ -7143,11 +7143,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "9ee654e985f18d6b13bf9ceedb415f55b4f45631"
+          "sha": "3e8fa2ad9df39f494a714ffeb275ab39ab48a814"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "72cefa5c3087b4f8f570776154be206ea3ef5923"
+          "sha": "c3fcef203267b7424d0aad1d8d3811c105fea022"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-doca/skills/doca-comch"
@@ -7160,11 +7160,11 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "plugins/nvidia-doca/skills/doca-comm-channel-admin",
-      "contentHash": "4c1242e6",
+      "contentHash": "9c277875",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "31380cb853816c815fa0fa85efb549fb6922d09c"
+          "sha": "e127fb663dceae9c85dae43135eb057c53826f1a"
         },
         {
           "path": "CAPABILITIES.md",
@@ -7172,7 +7172,7 @@
         },
         {
           "path": "SKILL.md",
-          "sha": "4518b6a23cb1aff04003804613b7fa1cfd81bc3d"
+          "sha": "0da71c45305815428d7ef84876faef3b19308df9"
         },
         {
           "path": "SKILLCARD.yaml",
@@ -7188,11 +7188,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "45f389c56937b11b97a24cc47678d8b7d161655a"
+          "sha": "1b5de94d303c9c1177235d7f93bc5b658f0643c6"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "73a13615a25306a41c2276ac5340e7ab97f20cf0"
+          "sha": "74faf198b08c5218146088fff2ecfbaa63c682a4"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-doca/skills/doca-comm-channel-admin"
@@ -7201,15 +7201,15 @@
       "id": "NVIDIA/skills@doca-common",
       "trust": "trusted",
       "name": "doca-common",
-      "description": "Use this skill whenever the user is doing hands-on DOCA programming on a BlueField DPU or ConnectX NIC and needs the foundation primitives every per-library context rests on — walking the doca_ctx lifecycle, discovering doca_dev / doca_devinfo and gating on doca_*_cap_* before trusting a feature, wiring doca_mmap / doca_buf_inventory / doca_buf for zero-copy I/O across libraries, driving doca_pe for completions, or DOCA Log's two-tier (--sdk-log-level vs app-side) model. Trigger even when the user does not say \"DOCA Common\" — typical implicit phrasings include \"my tasks submit but nothing completes\", \"DOCA_ERROR_BAD_STATE from doca_ctx_start\", \"--sdk-log-level does nothing for my DOCA_LOG_DBG lines\", \"share a buf between doca_dma and doca_rdma\", or \"crashes far from the offending line\". Refuse and route elsewhere for per-library questions in isolation (load doca-flow / doca-rdma / doca-eth alongside), installing DOCA (doca-setup), or doc lookup (doca-public-knowledge-map).",
+      "description": "Use this skill whenever the user is doing hands-on DOCA programming on a BlueField DPU or ConnectX NIC and needs the foundation primitives every per-library context rests on — walking the doca_ctx lifecycle, discovering doca_dev / doca_devinfo and gating on doca_*_cap_* before trusting a feature, wiring doca_mmap / doca_buf_inventory / doca_buf for zero-copy I/O across libraries, driving doca_pe for completions, or DOCA Log's two-tier (--sdk-log-level vs app-side) model. Trigger even when the user does not say \"DOCA Common\" — typical implicit phrasings include \"my tasks submit but nothing completes\", \"DOCA_ERROR_BAD_STATE from doca_ctx_start\", \"--sdk-log-level does nothing for my DOCA_LOG_DBG lines\", \"share a buf between doca_dma and doca_rdma\", or \"crashes far from the offending line\". Refuse debugging a failing DOCA call (doca-debug), per-library questions in isolation (load doca-flow / doca-rdma / doca-eth alongside), installing DOCA (doca-setup), or doc lookup (doca-public-knowledge-map).",
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "plugins/nvidia-doca/skills/doca-common",
-      "contentHash": "3f80ea52",
+      "contentHash": "a864f62b",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "daa2bba3cb4012e1a90eb6dd115f06b3c5479764"
+          "sha": "9a3e9d08fad9320b8ab2b084dcea7fb7837faa35"
         },
         {
           "path": "CAPABILITIES.md",
@@ -7217,11 +7217,11 @@
         },
         {
           "path": "SKILL.md",
-          "sha": "0e30f41cf21954f85fd769142ab5768458922dbf"
+          "sha": "ba06667856ecef49b2b23f2224183bb11e5be4b5"
         },
         {
           "path": "SKILLCARD.yaml",
-          "sha": "4ef2051aa1eedd6ab751a255d6f865dc7f37dd11"
+          "sha": "b2356565b958752144fb2f5088c492246c28f443"
         },
         {
           "path": "TASKS.md",
@@ -7233,11 +7233,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "d83831f60fb7044e19419f4734c76db31d9dd86c"
+          "sha": "826c002797cd071e647a5c19cfe806407a4c3c88"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "034e75bd1056b29f94cc4634a05618020002aefc"
+          "sha": "67706dc2555a19ec6693b6ee68831f172e748557"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-doca/skills/doca-common"
@@ -7250,11 +7250,11 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "plugins/nvidia-doca/skills/doca-compress",
-      "contentHash": "db14f8bd",
+      "contentHash": "84c1f8ab",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "113891adafd29d241f85d00ed65faeadd3cfe62c"
+          "sha": "007cf238316cf74a7d6ef51c58c3266b89bb76db"
         },
         {
           "path": "CAPABILITIES.md",
@@ -7262,7 +7262,7 @@
         },
         {
           "path": "SKILL.md",
-          "sha": "7c828f3fd13da5c1c7925746de161e4bf1ba496a"
+          "sha": "a2f033f75d2a155c901f242aa4c7439637c85fad"
         },
         {
           "path": "SKILLCARD.yaml",
@@ -7278,11 +7278,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "e87cd3b2fc26cb203f706bf9a238af2387a7c9e3"
+          "sha": "2c24128f4048f874fe42194fd2d283d409f56168"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "d627e2d25dc0c79353276acacb974c4883f9edc8"
+          "sha": "a8dcb786a40d28c08c16b8cb7db1b93b1f08e41c"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-doca/skills/doca-compress"
@@ -7336,15 +7336,15 @@
       "id": "NVIDIA/skills@doca-debug",
       "trust": "trusted",
       "name": "doca-debug",
-      "description": "Use this skill when the user is debugging any DOCA symptom — a build that won't compile, a link step that can't resolve a doca_* symbol, a runtime call returning DOCA_ERROR_*, a silent service or tool, or a stack trace / valgrind / core dump — and needs the layered ladder (install → version → build → link → runtime → program → driver), verbosity controls (--sdk-log-level, DOCA_LOG_LEVEL, the doca-{lib}-trace flavor), container-debug constraints, or how to capture state for a Developer Forum post. Trigger even when the user does not say \"DOCA debug\" — implicit phrasings include \"undefined reference to doca_*\", \"how do I get more logs\", \"packets aren't reaching the wire\", \"doca_caps returned nothing\", or \"hugepages empty in the container\". Refuse and route elsewhere for library-specific debug (Flow pipe trace, RDMA QP, Comch stats), env-class pkg-config or hugepages symptoms, the DOCA_ERROR_* taxonomy and lifecycle interpretation, and performance or incident-response work — those belong to other skills.",
+      "description": "Use this skill when the user is debugging any DOCA symptom — a build that won't compile, a link step that can't resolve a doca_* symbol, a runtime call returning DOCA_ERROR_*, a silent service or tool, or a stack trace / valgrind / core dump — and needs the layered ladder (install → version → build → link → runtime → program → driver), verbosity controls (--sdk-log-level, DOCA_LOG_LEVEL, the doca-{lib}-trace flavor), container-debug constraints, or how to capture state for a Developer Forum post. Trigger even when the user does not say \"DOCA debug\" — implicit phrasings include \"undefined reference to doca_*\", \"how do I get more logs\", \"packets aren't reaching the wire\", \"doca_caps returned nothing\", \"hugepages empty in the container\", or \"DOCA_ERROR_NOT_SUPPORTED when my context starts\". Refuse library-specific debug (Flow pipe trace, RDMA QP, Comch stats), env-class pkg-config or hugepages symptoms, DOCA_ERROR_* taxonomy lookups, and performance work — other skills own those.",
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "plugins/nvidia-doca/skills/doca-debug",
-      "contentHash": "66aec9be",
+      "contentHash": "b95ad6cf",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "f1f0f1eea5745c3d2fca28505e70574f5cb6fbde"
+          "sha": "c6e31e14bbe48a0d7212bf057c38d1d81a955f41"
         },
         {
           "path": "CAPABILITIES.md",
@@ -7352,7 +7352,7 @@
         },
         {
           "path": "SKILL.md",
-          "sha": "66610cefb8dbb420144efaa2248a2a906cf783b0"
+          "sha": "994842bfba4e13b9e480756e719a1cd3a4e87a61"
         },
         {
           "path": "TASKS.md",
@@ -7364,11 +7364,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "b534996b1643a9ed9f29bd63ad74607a752e9b83"
+          "sha": "f0e46f350be261c780d798ad9740d4e47c085b09"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "fa0e55c241cbc49423a7f973dc37029600fe103b"
+          "sha": "045528b1ef0815f32bd34a9bc94bb252a2a4e7ee"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-doca/skills/doca-debug"
@@ -7381,11 +7381,11 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "plugins/nvidia-doca/skills/doca-devemu",
-      "contentHash": "b6453180",
+      "contentHash": "1283d395",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "34359560d4fbbe3c83540ad5350d843c425d8fa9"
+          "sha": "9b4f07ba1d000378c106abcd67984d9e8258017e"
         },
         {
           "path": "CAPABILITIES.md",
@@ -7393,7 +7393,7 @@
         },
         {
           "path": "SKILL.md",
-          "sha": "2e5eda89328a386d4a9c6fe5faaf43591b632877"
+          "sha": "0ca7bac1d29ca44b374823666b46b828ac629f7e"
         },
         {
           "path": "SKILLCARD.yaml",
@@ -7413,11 +7413,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "b7adde81e7b8000395b5f04e7268af11b33457bc"
+          "sha": "b7692dfe962bcf8d98a0e1995ec32c67420dbb48"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "13d45efd6b6ca5fa127f0d84d595022e0aa574c1"
+          "sha": "0c8a3b47b878cbd7fabbd76c786f1dfadc45d1f8"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-doca/skills/doca-devemu"
@@ -7430,11 +7430,11 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "plugins/nvidia-doca/skills/doca-dma",
-      "contentHash": "fb7e6cbd",
+      "contentHash": "fdd3f39a",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "c42d861cabcedc79cf8b8eac671d1f754db0b240"
+          "sha": "405a026a29f65e414f606806bffd455e4f346a31"
         },
         {
           "path": "CAPABILITIES.md",
@@ -7442,7 +7442,7 @@
         },
         {
           "path": "SKILL.md",
-          "sha": "b8e2fb0cc8ffd00701b137bb470a182e957753f5"
+          "sha": "d7fa3a75f8d7e6c161a36170739106574b5ee48d"
         },
         {
           "path": "SKILLCARD.yaml",
@@ -7458,11 +7458,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "c0479a65f89edbffc0d28a7e25b4a754c9883314"
+          "sha": "60c02fb8ffa5dd8e5a952d8c14e6e4d7aed9540f"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "c46891d8410f5e39e9aca1a49b62488dd35c1ddb"
+          "sha": "3b95ae742ef824d233736dcf5db647d4d047b1ef"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-doca/skills/doca-dma"
@@ -7520,11 +7520,11 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "plugins/nvidia-doca/skills/doca-dpa",
-      "contentHash": "f97d9add",
+      "contentHash": "7c0229dc",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "b376526fe719f2ffbcae2b70afe189cd0da939d8"
+          "sha": "f757889875585dd544d1b92acac3edd9912a54e1"
         },
         {
           "path": "CAPABILITIES.md",
@@ -7532,7 +7532,7 @@
         },
         {
           "path": "SKILL.md",
-          "sha": "888a714a23c317d316bf7052bf78441a00826441"
+          "sha": "bfc462bfeb2ded2e8739ebc8d495126406a1aab9"
         },
         {
           "path": "SKILLCARD.yaml",
@@ -7548,11 +7548,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "c4ee221dca3c97a34945d3d9c83aa49fdf154ef4"
+          "sha": "2c54f947e1c8ed3cd4ff332572dbc71eade8b801"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "d45af4aa4542ede19a0a8d9b271bcadf23cd0e75"
+          "sha": "97e0d8f1e2913214bc5cdc4cbba1ef5f003efd14"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-doca/skills/doca-dpa"
@@ -7565,11 +7565,11 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "plugins/nvidia-doca/skills/doca-dpdk-bridge",
-      "contentHash": "7f64323c",
+      "contentHash": "b072353b",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "ab745478cb45d0a2476066c5a81087aceed146f0"
+          "sha": "5637010576dd9d20939357a92a2749994b67ba28"
         },
         {
           "path": "CAPABILITIES.md",
@@ -7577,7 +7577,7 @@
         },
         {
           "path": "SKILL.md",
-          "sha": "3833562a93dcee195bb70f58653844c6a961d666"
+          "sha": "87fb0ae7bc0c36b5076052a583810c4bab88765a"
         },
         {
           "path": "SKILLCARD.yaml",
@@ -7593,11 +7593,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "75ed48b7b44f2c012bd89eca334b04320c74801a"
+          "sha": "5e58564d6db57fc2fcfe2f85f5a2a28921ea696d"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "1e671e3e419bd47e7e69d31476f612bf64b7f29d"
+          "sha": "c6d668ff679ceff93816d4cc71efe88e719aa488"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-doca/skills/doca-dpdk-bridge"
@@ -7610,11 +7610,11 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "plugins/nvidia-doca/skills/doca-dts",
-      "contentHash": "5b2c7018",
+      "contentHash": "b2b916e5",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "9eb4f492be262555d8b99def68a8df5346e712c7"
+          "sha": "db9e30887fdf2cb6780bdcfeb90f6c0be732eefd"
         },
         {
           "path": "CAPABILITIES.md",
@@ -7630,7 +7630,7 @@
         },
         {
           "path": "TASKS.md",
-          "sha": "6c90a5a84233eba32be74f3431934ee26e13eb94"
+          "sha": "b672a31364c318fa574d76f1167e32db3c193d0e"
         },
         {
           "path": "evals/evals.json",
@@ -7638,11 +7638,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "12045de1b06b0f2fad207e00104e4b31ed2e75c8"
+          "sha": "7c14751a4c7fbcc3b2fd4c081918d7c5e555d2ef"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "819a750175ff50a9a714a498d17f1a4768b8d405"
+          "sha": "6761d6ac3a7c89292f4e96655a342af17336f96e"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-doca/skills/doca-dts"
@@ -7655,11 +7655,11 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "plugins/nvidia-doca/skills/doca-erasure-coding",
-      "contentHash": "d34266fa",
+      "contentHash": "1d586f29",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "8b8aac65d136016c01c6853643145abd806515bc"
+          "sha": "81942babe03e4d4a5ef4c50fed70627b6c4168d2"
         },
         {
           "path": "CAPABILITIES.md",
@@ -7667,7 +7667,7 @@
         },
         {
           "path": "SKILL.md",
-          "sha": "fc6de95a00d4d46c3ca9154f4eafac58ad5ef1e1"
+          "sha": "5b25517d1b290de0303ca4700a89223ad83c723a"
         },
         {
           "path": "SKILLCARD.yaml",
@@ -7683,11 +7683,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "bc74e401c355f5f9dde3c4342d0fc5acfe311c50"
+          "sha": "7f39b35096038608880f7e5cb6046ff6eea94282"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "7d15fd16d46c40ed81939b098ca246fc341883e0"
+          "sha": "e15e03ee10b333fd2adb966e73dac99590fdee89"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-doca/skills/doca-erasure-coding"
@@ -7700,11 +7700,11 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "plugins/nvidia-doca/skills/doca-eth",
-      "contentHash": "29f4c47b",
+      "contentHash": "b8930870",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "707ce1283a010f82420de276792463839efc50da"
+          "sha": "f0e51c04d0b6b8a6f4bc671d5ea5a649e617ebe2"
         },
         {
           "path": "CAPABILITIES.md",
@@ -7712,7 +7712,7 @@
         },
         {
           "path": "SKILL.md",
-          "sha": "a2a8f845d2d10e64e099380ee09b22a26359bb53"
+          "sha": "6b99f1a73586cd7da811eb31af2219b4de47c96a"
         },
         {
           "path": "SKILLCARD.yaml",
@@ -7728,11 +7728,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "ea45c9419fbb704449c8f8ee251cc083d961fa43"
+          "sha": "f55fe59b01a1990042b9d0b5be98a150d158327c"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "6afa06eb77997a9d0efa2bf9ea6128677457b353"
+          "sha": "00c6615783c07ad1e51839c0fe63aa250ba54042"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-doca/skills/doca-eth"
@@ -7790,11 +7790,11 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "plugins/nvidia-doca/skills/doca-flow-tune",
-      "contentHash": "50922fd8",
+      "contentHash": "354de506",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "112b3efc9931163639697f61d8ee622a10c5340c"
+          "sha": "8f7660f5ffa7ec50ac66e108b43eb4fa19c93f02"
         },
         {
           "path": "CAPABILITIES.md",
@@ -7802,7 +7802,7 @@
         },
         {
           "path": "SKILL.md",
-          "sha": "034ef8f49c6fcdbfa2e345c2c775fb421a44997c"
+          "sha": "2ed36b3028ef470e5a89253143f3ff9ccf93b88a"
         },
         {
           "path": "SKILLCARD.yaml",
@@ -7818,11 +7818,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "6eb4d779a481bdb1093c38b84010d5ee5636b306"
+          "sha": "565b8d6d7732f84092871ef7c58bfc7f66f137d9"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "d9bcb6a0243688ebbff32338c648e28f14c14fb3"
+          "sha": "6632a50fd0ae5f09bebb639c4a3c4a3ba602ec51"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-doca/skills/doca-flow-tune"
@@ -7835,11 +7835,11 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "plugins/nvidia-doca/skills/doca-flow",
-      "contentHash": "997206bd",
+      "contentHash": "7f079a74",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "5c8482c2224e1f23ba753ad18fa28b5a07450fa1"
+          "sha": "f9fd59131dc25392040d183eecf0464ad6b341cc"
         },
         {
           "path": "CAPABILITIES.md",
@@ -7847,7 +7847,7 @@
         },
         {
           "path": "SKILL.md",
-          "sha": "25bfa616fff43cbeb7abefc685b23a96c7913929"
+          "sha": "ec24815aa4cb72fb477c87922b8366688743ad5c"
         },
         {
           "path": "SKILLCARD.yaml",
@@ -7863,11 +7863,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "b525e3daeb5f4d22efbb25b6a52666c62f5d01fb"
+          "sha": "2cc9e038c9dde2b49d54596c3e80b533db42d433"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "ae06feaa6a9e8678cd2dc88b54752116d9adfd3b"
+          "sha": "4198984d053740968dad2313eed36b9da5bcda26"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-doca/skills/doca-flow"
@@ -7876,15 +7876,15 @@
       "id": "NVIDIA/skills@doca-gpunetio",
       "trust": "trusted",
       "name": "doca-gpunetio",
-      "description": "Use this skill when the user is doing hands-on DOCA GPUNetIO programming — wiring a CUDA kernel on an NVIDIA GPU to a doca-eth queue via doca_gpu_eth_rxq / doca_gpu_eth_txq, standing up the per-CUDA-device doca_gpu context, designing the persistent CUDA kernel that drains the GPU-visible queue, running the dual capability check (DOCA cap-query plus cudaGetDeviceProperties), registering cudaMalloc pools via doca_buf_arr_create, or debugging DOCA_ERROR_* returns from the GPUNetIO API. Trigger even when the user does not explicitly mention \"DOCA GPUNetIO\" or \"persistent kernel\" — typical implicit phrasings include \"CUDA kernel reading packets directly from the NIC\", \"GPU-initiated networking on BlueField\", \"DOCA_ERROR_DRIVER on doca_gpu_create\", \"nvidia_peermem not loaded\", \"kernel-per-packet is too slow\", or \"which GPU supports GPU-side packet I/O\". Refuse and route elsewhere for general CUDA programming, DOCA Ethernet queue bring-up, DOCA DPA, or DOCA install — those belong to other skills.",
+      "description": "Use this skill when the user is doing hands-on DOCA GPUNetIO programming — wiring a CUDA kernel on an NVIDIA GPU to a doca-eth queue via doca_gpu_eth_rxq / doca_gpu_eth_txq, standing up the per-CUDA-device doca_gpu context, designing the persistent CUDA kernel that drains the GPU-visible queue, running the dual capability check (DOCA cap-query plus cudaGetDeviceProperties), registering cudaMalloc pools via doca_buf_arr_create, or debugging DOCA_ERROR_* returns from the GPUNetIO API. Trigger even when the user does not explicitly mention \"DOCA GPUNetIO\" or \"persistent kernel\" — typical implicit phrasings include \"CUDA kernel reading packets directly from the NIC\", \"GPU-initiated networking on BlueField\", \"DOCA_ERROR_DRIVER on doca_gpu_create\", \"nvidia_peermem not loaded\", \"kernel-per-packet is too slow\", or \"GPU kernels sending packets\". Refuse and route elsewhere for general CUDA programming, DOCA Ethernet queue bring-up, DOCA DPA, or DOCA install — those belong to other skills.",
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "plugins/nvidia-doca/skills/doca-gpunetio",
-      "contentHash": "e2c5c975",
+      "contentHash": "a8091e20",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "be057f1fdf9159d47b5e970241c8aea0c9e36973"
+          "sha": "cd4cf8043cc4abd1dcb446d37077f0cc53d1a771"
         },
         {
           "path": "CAPABILITIES.md",
@@ -7892,11 +7892,11 @@
         },
         {
           "path": "SKILL.md",
-          "sha": "1d64394b2de01f6fc436b694fdaca751994716ba"
+          "sha": "fc0ad1b21161dbfc9daafb5b11b08e59468f1312"
         },
         {
           "path": "SKILLCARD.yaml",
-          "sha": "c32446693184e8284637a0dc43b3e672439f87d3"
+          "sha": "6667cad6cb6f98fab8123cd30d1904edab15290b"
         },
         {
           "path": "TASKS.md",
@@ -7908,11 +7908,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "28e826c8c3272692afbfdade165195b4c6096e3e"
+          "sha": "2868327ae92fc615720837cfebb1e0190bf5a47d"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "9b5c94c390f26c3fa8b3e1ae52a32714cb17f06a"
+          "sha": "d7ed2d3874d184c0973eb989f7ee28ea9bec9fe3"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-doca/skills/doca-gpunetio"
@@ -7921,15 +7921,15 @@
       "id": "NVIDIA/skills@doca-hardware-safety",
       "trust": "trusted",
       "name": "doca-hardware-safety",
-      "description": "Use this skill whenever the agent is about to recommend or apply a change that touches DPU / NIC hardware state on a live system — mlxconfig firmware-parameter write, NIC firmware burn, BFB reflash, NIC ↔ DPU mode flip, SR-IOV or device-emulation slot enable, kernel boot-parameter change (IOMMU, hugepages, VFIO), PCIe rebind / rescan / link-state flip, BlueField cold reboot, or remediation of a BlueField thermal shutdown. Wrap the change in pre-flight inventory, OOB reachability, a maintenance window, replica rehearsal, and rollback. Trigger on implicit phrasing: \"flip BlueField mode over SSH\", \"enable SR-IOV and reboot\", \"burned firmware but mlxconfig shows old value\", \"BlueField thermal shutdown\". Not for read-only inventory or version queries (doca-version, doca-caps). Refuse orientation (doca-public-knowledge-map), install or env debug (doca-setup), and program-side debug (doca-debug, doca-programming-guide).",
+      "description": "Use this skill whenever the agent is about to recommend or apply a change that touches DPU / NIC hardware state on a live system — mlxconfig firmware-parameter write, NIC firmware burn, BFB reflash, NIC ↔ DPU mode flip, SR-IOV or device-emulation slot enable, kernel boot-parameter change (IOMMU, hugepages, VFIO), PCIe rebind / rescan / link-state flip, BlueField cold reboot, or remediation of a BlueField thermal shutdown. Wrap the change in pre-flight inventory, OOB reachability, a maintenance window, replica rehearsal, and rollback. Trigger on implicit phrasing: \"flip BlueField mode over SSH\", \"enable SR-IOV and reboot\", \"change an mlxconfig setting\", \"flash new NIC firmware\", \"burned firmware but mlxconfig shows old value\", \"BlueField thermal shutdown\". Not for read-only inventory or version queries (doca-version, doca-caps). Refuse orientation (doca-public-knowledge-map), install or env debug (doca-setup), and program-side debug (doca-debug, doca-programming-guide).",
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "plugins/nvidia-doca/skills/doca-hardware-safety",
-      "contentHash": "cc3a0a63",
+      "contentHash": "8724b0e2",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "9d6b5a71efb345ff68865bac90ea65020993b136"
+          "sha": "7f9f43c6f8264a9d0dc2ce8635fd1f4c01db8810"
         },
         {
           "path": "CAPABILITIES.md",
@@ -7937,7 +7937,7 @@
         },
         {
           "path": "SKILL.md",
-          "sha": "1624bff9a27d1e1f583c9936a349c09dd1a2062e"
+          "sha": "e64998adcc981d6c74284a6c99853b604dee4ee4"
         },
         {
           "path": "TASKS.md",
@@ -7949,11 +7949,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "928709f02201eeedf340606f155425e0f098f51a"
+          "sha": "a0768f0d69a462fd12f1ed9d681e92363b6c438a"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "fe9dcb99b7a879da903cd237bc8cce0f7f2b0730"
+          "sha": "614325df5018e0fa497fb4a5c2a1ae188c34d007"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-doca/skills/doca-hardware-safety"
@@ -8232,15 +8232,15 @@
       "id": "NVIDIA/skills@doca-programming-guide",
       "trust": "trusted",
       "name": "doca-programming-guide",
-      "description": "Use this skill when the user is writing their first DOCA app or asking a library-agnostic programming question — picking a shipped sample to copy and modify, wiring pkg-config + meson (or FFI from Rust / Go / Python against the public C ABI), walking the Core lifecycle (create → configure → start → connect → use → stop → destroy), or decoding a DOCA_ERROR_*. Trigger on implicit phrasing: \"write my first DOCA program\", \"meson line for doca_rdma_*\", \"DOCA_ERROR_BAD_STATE on first call\", \"call DOCA from Rust\", \"built clean but nothing on the wire\". Refuse install / hugepages / pkg-config (doca-setup), docs or version lookup (doca-public-knowledge-map), and library-internal API work (matching library skill).",
+      "description": "Use this skill when the user is writing their first DOCA app or asking a library-agnostic programming question — picking a shipped sample to copy and modify, wiring pkg-config + meson (or FFI from Rust / Go / Python against the public C ABI), walking the Core lifecycle (create → configure → start → connect → use → stop → destroy), or decoding a DOCA_ERROR_*. Trigger on implicit phrasing: \"write my first DOCA program\", \"meson line for an app using several DOCA libraries\", \"DOCA_ERROR_BAD_STATE on first call\", \"call DOCA from Rust\", \"built clean but nothing on the wire\". Refuse install / hugepages / pkg-config (doca-setup), docs or version lookup (doca-public-knowledge-map), and one library's build, link or API work (that library's skill, e.g. doca-rdma).",
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "plugins/nvidia-doca/skills/doca-programming-guide",
-      "contentHash": "1fbe76b7",
+      "contentHash": "b7fa73fd",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "b95e7863fbe8fd7d5b21b6ca569a27b8f57b943c"
+          "sha": "3598741d733d00db34562a5174138c8d1d597eda"
         },
         {
           "path": "CAPABILITIES.md",
@@ -8248,7 +8248,7 @@
         },
         {
           "path": "SKILL.md",
-          "sha": "7ec4a2f31d8c3a4688711c3e13a0ef929f329c02"
+          "sha": "939d6ace85f9b7d08ec1da246e0d1b3b723df17a"
         },
         {
           "path": "TASKS.md",
@@ -8260,11 +8260,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "b180e8ab2d4e08f977a8096eb8725466061f5391"
+          "sha": "abdd00747ddf0933974265a92d422e56fe9b2945"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "45f62f45543b2b726ef25eda8694b7e16054ba9d"
+          "sha": "d12a0b6dbc76fde9df05efaba21215a32527f89b"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-doca/skills/doca-programming-guide"
@@ -8273,19 +8273,19 @@
       "id": "NVIDIA/skills@doca-public-knowledge-map",
       "trust": "trusted",
       "name": "doca-public-knowledge-map",
-      "description": "Use this skill to locate authoritative NVIDIA DOCA information without the source tree: the docs.nvidia.com page for a library/service/tool, which DOCA libraries are installed and at what version, a sample on disk or GitHub, a path under /opt/mellanox/doca, or a 404'd/renamed doc URL. Activate on implicit phrasing only when the conversation already names DOCA, BlueField, ConnectX, or /opt/mellanox. Do not activate for generic 'which version is installed' or 'where is the sample' questions with none of that context. Refuse and route elsewhere for hands-on programming, env prep, API tutorials, or hardware/firmware mutation — those belong to doca-programming-guide, doca-setup, the per-library skills, and doca-hardware-safety.",
+      "description": "Use this skill to locate authoritative NVIDIA DOCA information without the source tree: the docs.nvidia.com page for a library/service/tool, which DOCA libraries are installed and at what version, a sample on disk or GitHub, a path under /opt/mellanox/doca, or a 404'd/renamed doc URL. Activate on implicit phrasing only when the conversation already names DOCA, BlueField, ConnectX, or /opt/mellanox. Do not activate for generic 'which version is installed' or 'where is the sample' questions with none of that context. Also the entry point for products outside this bundle (DPF, SNAP and other DOCA microservices, BFB/BSP image builds, Network Operator): name them as out of scope and route to their official docs. Refuse hands-on programming, env prep, API tutorials, or hardware/firmware mutation — those belong to doca-programming-guide, doca-setup, the per-library skills, and doca-hardware-safety.",
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "plugins/nvidia-doca/skills/doca-public-knowledge-map",
-      "contentHash": "6ba28649",
+      "contentHash": "c6157e4f",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "df333130d1acc84c8d0daae8d9ea25e7899dc2d7"
+          "sha": "e4cc76528cee4f44efb8abd3c982ff3752e5e6c2"
         },
         {
           "path": "SKILL.md",
-          "sha": "0243c28426c70ba111ddac4fbf68c446f98415f2"
+          "sha": "25237371f0c8e171aedc357a50c54fc2baf7a605"
         },
         {
           "path": "evals/evals.json",
@@ -8317,11 +8317,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "445c3925930e055a6e05d87df13062346414fdab"
+          "sha": "bc3562469e3cabb12c829c1058f3e4da66813361"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "b4eebba03b7097ce792a2ac1093ebf3c9e509f09"
+          "sha": "41e0f6c87b15928b3b1b2f3bf0007a189354b5d7"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-doca/skills/doca-public-knowledge-map"
@@ -8379,11 +8379,11 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "plugins/nvidia-doca/skills/doca-rmax",
-      "contentHash": "3512db33",
+      "contentHash": "fa4c83c9",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "ed6a572e7830dc064c3ee4ea993cfad7c0491503"
+          "sha": "a3280d0093740acd0e4163b539192d2abb1e31a9"
         },
         {
           "path": "CAPABILITIES.md",
@@ -8391,7 +8391,7 @@
         },
         {
           "path": "SKILL.md",
-          "sha": "276937dacc324a5faa075970390d058eb46a071e"
+          "sha": "d8e2d4b0d01cd101b0d2cbe8575cb01f6f02a007"
         },
         {
           "path": "SKILLCARD.yaml",
@@ -8407,11 +8407,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "3a8c7d3dccd5b218eb13543e248786c9d575d234"
+          "sha": "cf408575d894b03f1865605d42768419388bbf11"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "24b7ce5e7e5b99cbc9d654f3b2713a6ecbe56098"
+          "sha": "934a0e7e83b98705d493b44f5e8d8b03d906d402"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-doca/skills/doca-rmax"
@@ -8420,15 +8420,15 @@
       "id": "NVIDIA/skills@doca-setup",
       "trust": "trusted",
       "name": "doca-setup",
-      "description": "Use this skill when the user is dealing with the DOCA environment around their workload — verifying an install is healthy, preparing the build env (pkg-config, headers, LD_LIBRARY_PATH, hugepages, devlink, representors), debugging env-class failures, deciding container-vs-bare-metal deployment shape, or reaching a DOCA install from a host that doesn't have one yet via the NGC DOCA container Stage-1 fallback. Trigger even when the user does not explicitly mention \"DOCA setup\" — typical implicit phrasings include \"just got a BlueField, what now\", \"code is built, how to run it\", \"pkg-config can't find doca-flow\", \"no free 2048 kB hugepages\", \"representor X not found\", \"on a Mac and want to learn DOCA\". Refuse and route elsewhere for library API specifics (Flow pipes, RDMA queues), the modify-a-sample first-app workflow or DOCA_ERROR_* program-side debugging, and \"where is X documented\" knowledge-map questions — those belong to other skills.",
+      "description": "Use this skill when the user is dealing with the DOCA environment around their workload — verifying an install is healthy, preparing the build env (pkg-config, headers, LD_LIBRARY_PATH, hugepages, devlink, representors), debugging env-class failures, deciding container-vs-bare-metal deployment shape, or reaching a DOCA install from a host that doesn't have one yet via the NGC DOCA container Stage-1 fallback. Trigger even when the user does not explicitly mention \"DOCA setup\" — typical implicit phrasings include \"just got a BlueField, what now\", \"code is built, how to run it\", \"pkg-config can't find doca-flow\", \"no free 2048 kB hugepages\", \"representor X not found\", \"which DOCA libraries are on my server\", \"on a Mac and want to learn DOCA\". Refuse and route elsewhere for library API specifics (Flow pipes, RDMA queues), the modify-a-sample first-app workflow or DOCA_ERROR_* program-side debugging, and \"where is X documented\" knowledge-map questions — those belong to other skills.",
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "plugins/nvidia-doca/skills/doca-setup",
-      "contentHash": "b14e5f66",
+      "contentHash": "ecc35a16",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "e3c3b2e98cdadb74efa8fa5ba9caf3d793bff224"
+          "sha": "c5bda770ad2d99a946d1fdb18f782f8ed73a251b"
         },
         {
           "path": "CAPABILITIES.md",
@@ -8436,7 +8436,7 @@
         },
         {
           "path": "SKILL.md",
-          "sha": "b9caecdb7716577eeb504c41ba4521cabe29eaf0"
+          "sha": "4ddbfc2548eed53ac3b11c7faaf4c600b422ff68"
         },
         {
           "path": "TASKS.md",
@@ -8460,15 +8460,15 @@
         },
         {
           "path": "references/recognize.md",
-          "sha": "7d5e50d38b5421ea833090dc41e051b157ca7de9"
+          "sha": "b8281367a760b99ad58aeedeee67c3080b94c196"
         },
         {
           "path": "skill-card.md",
-          "sha": "543d17b23cc42f2c349f6d6a32ec06ee5e82bde9"
+          "sha": "92155107be065cc6e006e1adb1774f4f89c0d740"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "88ebdb72137e5988fe847f8f671d167d32d27067"
+          "sha": "61480c9d94a285cff608bd0fa47c9ac6b10f2c51"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-doca/skills/doca-setup"
@@ -8526,11 +8526,11 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "plugins/nvidia-doca/skills/doca-sha",
-      "contentHash": "20ad1840",
+      "contentHash": "6e63494b",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "e3b668f7b70b878871ef055a3d9d12966a0dfe82"
+          "sha": "135ef3486359b78a9609d6c865696d8ad567ae27"
         },
         {
           "path": "CAPABILITIES.md",
@@ -8538,7 +8538,7 @@
         },
         {
           "path": "SKILL.md",
-          "sha": "2f56b5d9299c6c4c670a0b1c59e1c79fd524a1fd"
+          "sha": "171146da44b1472d74873b840dd7626fe33144d2"
         },
         {
           "path": "SKILLCARD.yaml",
@@ -8554,11 +8554,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "761cc6cd3eeba7b0612319f0f47164c31992beb0"
+          "sha": "ca8451a65de26514e56ae19a385593351a34ac5b"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "93ea7c7e46bed87f6b5d5c01373ce66d9cd34e22"
+          "sha": "70e8d101223827aa7e60a1b46f69a43ecc22ecd6"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-doca/skills/doca-sha"
@@ -8571,11 +8571,11 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "plugins/nvidia-doca/skills/doca-socket-relay",
-      "contentHash": "00b8b35a",
+      "contentHash": "f1a7871c",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "e6e7e77d7a7707e2043dc69eec5939e99c28970e"
+          "sha": "ff3bcca7c2e670b48579bf1d75278c076bae7a40"
         },
         {
           "path": "CAPABILITIES.md",
@@ -8583,7 +8583,7 @@
         },
         {
           "path": "SKILL.md",
-          "sha": "e9bf3d7bd9cb9f582b11cfe3cb8f59edcec19701"
+          "sha": "422c0d80a951b1f9576cea6e90e03d54053878b5"
         },
         {
           "path": "SKILLCARD.yaml",
@@ -8599,11 +8599,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "2ec64746516f082c6e53b9188fd6834e3589a0ae"
+          "sha": "fb51e342e7b3f96f4bff9a44cafb67da4846d2ff"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "af25ab9127b29ce9fb2639c24d716959b93fb067"
+          "sha": "2b57a14c94bf0a8f1afb90caabf4ef8eaa065d1d"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-doca/skills/doca-socket-relay"
@@ -8616,11 +8616,11 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "plugins/nvidia-doca/skills/doca-spcx-cc",
-      "contentHash": "7846e598",
+      "contentHash": "30311283",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "a514c95927f94977836971f3c3c833e8528237ac"
+          "sha": "37f575902fdd0b672ba5389641fa51fc390dbd20"
         },
         {
           "path": "CAPABILITIES.md",
@@ -8628,7 +8628,7 @@
         },
         {
           "path": "SKILL.md",
-          "sha": "536c71fa4fa0d18723f42b2e54c42731f73165b9"
+          "sha": "8d4548d77125b201a8fc8457390a969ed2624e86"
         },
         {
           "path": "SKILLCARD.yaml",
@@ -8644,11 +8644,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "cb07fc4150ca8688b57ae2e4ca4a909a31be52a6"
+          "sha": "47e698b355577d832d0458a1ef012bfa836eb672"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "ee3fea4480132baed7918918d427cb9f2c4fa910"
+          "sha": "a4f55753a162315cdfabbd2ee8cb4e03c98019b4"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-doca/skills/doca-spcx-cc"
@@ -8661,11 +8661,11 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "plugins/nvidia-doca/skills/doca-sta",
-      "contentHash": "f533c47c",
+      "contentHash": "7352e4f8",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "136e90c391dfac6dde7fb8d9b44692114b878674"
+          "sha": "720fff2d84b52353e317b2d96c351be38a0a7000"
         },
         {
           "path": "CAPABILITIES.md",
@@ -8673,7 +8673,7 @@
         },
         {
           "path": "SKILL.md",
-          "sha": "ed6220bcf57e50d316fc2650c4ec18822e306254"
+          "sha": "e11f4b4a6f2acb8f163f2164128e00dd74d96722"
         },
         {
           "path": "SKILLCARD.yaml",
@@ -8689,11 +8689,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "cb83a37fb93e7f580d60e4370b7b02621866d784"
+          "sha": "23b80052bc5779be73e8179593d5bfafdc2751aa"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "2b8b9a38fe9767f4fe305b64963fd478fcfefcd8"
+          "sha": "34dbb0d402682c857863c3157c014f7fcdf2f8e2"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-doca/skills/doca-sta"
@@ -8743,11 +8743,11 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "plugins/nvidia-doca/skills/doca-telemetry-exporter",
-      "contentHash": "fcb30ece",
+      "contentHash": "66483ee7",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "4156aa8c80486b7561d2480e54ff0f8f977d4d19"
+          "sha": "dcabe6d5fbcf3c9024af54ca0ab729bf2647828c"
         },
         {
           "path": "CAPABILITIES.md",
@@ -8755,7 +8755,7 @@
         },
         {
           "path": "SKILL.md",
-          "sha": "471242a90945a320e6b448bcfea2f559adb35ca3"
+          "sha": "ed1181551d9949893391e9d84e2331099b949e21"
         },
         {
           "path": "SKILLCARD.yaml",
@@ -8771,11 +8771,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "94c0f98a6e15cdbefb724b3955a04580bb016e7c"
+          "sha": "aa5bce2a5bafe5b09296d913e5cc7f42b68c583e"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "af1b8e9bcab506ad53a800c274cba7476b6d4609"
+          "sha": "53659cc28d18fe143b8d9bd100c3834bb469a20d"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-doca/skills/doca-telemetry-exporter"
@@ -8788,11 +8788,11 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "plugins/nvidia-doca/skills/doca-telemetry-traceback-application",
-      "contentHash": "047efd3a",
+      "contentHash": "d64ef2f6",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "7c82540ef8b8f383dbb2248d7963f99a7941f13a"
+          "sha": "3f1d56d7a7f7f45cb8d5ce66cb116800597d82e9"
         },
         {
           "path": "CAPABILITIES.md",
@@ -8800,7 +8800,7 @@
         },
         {
           "path": "SKILL.md",
-          "sha": "416fada9f0863a5fd9e425123497c5e81be95523"
+          "sha": "d8df8c3572bc306ad33c7c334ebfddf4556289b8"
         },
         {
           "path": "SKILLCARD.yaml",
@@ -8816,11 +8816,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "7a4ad166990660af73c225565085226921fd396f"
+          "sha": "dde43001be1eddb02269b0d8fa4e6fe4cb1f0ca1"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "32e24d4e03dbef0aad68e204e183144f3f1d597d"
+          "sha": "decdd7a8c0ac0c532a5f1094ea50b2bfb4b6adfc"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-doca/skills/doca-telemetry-traceback-application"
@@ -8833,11 +8833,11 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "plugins/nvidia-doca/skills/doca-telemetry-utils",
-      "contentHash": "a668b624",
+      "contentHash": "85fc3cc0",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "9e4de45ae6df511b19f28444fb46c4d411e4ccdb"
+          "sha": "96352bb12f9daf6268dbf396bb467a87b0fe8afc"
         },
         {
           "path": "CAPABILITIES.md",
@@ -8845,7 +8845,7 @@
         },
         {
           "path": "SKILL.md",
-          "sha": "8f66d453a7932ad5070794e066e305babe88d967"
+          "sha": "9cf4f2eba515ba446a81372068d315f61df385bd"
         },
         {
           "path": "SKILLCARD.yaml",
@@ -8861,11 +8861,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "0db7b575147599d6e9d7484bef4c7b5f9f9f2e3d"
+          "sha": "817e155daa058841eb0ab452353b66b68c4c68b1"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "7cedd39e77b91d50bb006464787bc53957946606"
+          "sha": "351a9f513d6e356cf2c71345f2ccb8622a5a23b0"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-doca/skills/doca-telemetry-utils"
@@ -8878,11 +8878,11 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "plugins/nvidia-doca/skills/doca-telemetry",
-      "contentHash": "cc11b614",
+      "contentHash": "fc9f115b",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "cd80946be6e1a7b039c1d238c7d31bad5a68f007"
+          "sha": "2056a1a5f6cc09f54933710e7879d5825a103f37"
         },
         {
           "path": "CAPABILITIES.md",
@@ -8890,7 +8890,7 @@
         },
         {
           "path": "SKILL.md",
-          "sha": "3cabb5018344ea566b0dd42c6d8801c2fa5ab9f4"
+          "sha": "682386a1c9763342f9ddc846323f16f113f6a1be"
         },
         {
           "path": "SKILLCARD.yaml",
@@ -8910,11 +8910,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "8d8290addc234b111028230a027cc1a3e938a93a"
+          "sha": "79be10b1c2ae1b8425e0079f3626b8173265d444"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "19362b61e153915ab651184d9e148bd224da50f9"
+          "sha": "b964141aeb205aa6342c394e395e37c8948759e7"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-doca/skills/doca-telemetry"
@@ -9013,11 +9013,11 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "plugins/nvidia-doca/skills/doca-urom",
-      "contentHash": "ace78bd4",
+      "contentHash": "90e719cf",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "34bbbfe2ea77c2d6ebff47d75d6eb629c21ad21c"
+          "sha": "23ae35440bf6c51e4f6d317cb605d63e211e2c27"
         },
         {
           "path": "CAPABILITIES.md",
@@ -9025,7 +9025,7 @@
         },
         {
           "path": "SKILL.md",
-          "sha": "499b8c67a396b3dce2abab5b91092ae43cd60618"
+          "sha": "16567d504b339c62df2333bba6f92d31b7a8a8e0"
         },
         {
           "path": "SKILLCARD.yaml",
@@ -9041,11 +9041,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "10e49294154d085b6e2b61abc68d4771f5735acb"
+          "sha": "94b790877c0c77c4718ce9aa24d328d0e31557bd"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "3af525b254d1f1973de57a4c9da07a834c12a089"
+          "sha": "69e94dee091dd7d1664ef1381c62c4336b62e633"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-doca/skills/doca-urom"
@@ -9058,11 +9058,11 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "plugins/nvidia-doca/skills/doca-verbs",
-      "contentHash": "0ce433d9",
+      "contentHash": "f62abfc1",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "1a65507c95a8724d3044591acf65827143b9298f"
+          "sha": "890949c889fd99596b8e31f39c6bbc3610d97a55"
         },
         {
           "path": "CAPABILITIES.md",
@@ -9070,7 +9070,7 @@
         },
         {
           "path": "SKILL.md",
-          "sha": "57ebc6bf2c95c21958881b21f9a481d1dac0bf89"
+          "sha": "95761f4aabc4656e5764cd4abe3678b6e7b2b68a"
         },
         {
           "path": "SKILLCARD.yaml",
@@ -9110,11 +9110,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "942f23506a5b7d31eca03163f9367878f2ac2d3a"
+          "sha": "d37a084825716a9d5ef7ef09b5ee14223301998c"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "6a8eb92c6185dffa7d11f9719c934dc5287c20b7"
+          "sha": "ab8339981437cd40585721ce2eca397846614669"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-doca/skills/doca-verbs"
@@ -9123,15 +9123,15 @@
       "id": "NVIDIA/skills@doca-version",
       "trust": "trusted",
       "name": "doca-version",
-      "description": "DOCA version handling: detect the installed release and validate the four-way match across pkg-config doca-common, applications/VERSION, doca_caps --version, and bfver/mlnx-release on BlueField; reason about NGC tags; look up whether a capability exists on this release; diagnose build-vs-runtime drift. Use this skill alongside doca-debug when a symptom smells of version skew: \"built but nothing on the wire\", \"undefined reference to a symbol the docs claim exists\", \"DOCA_ERROR_NOT_SUPPORTED at runtime\", \"what does latest mean for this tag\", or \"is my LTS still supported\". Once all four sources match, the component's build / run workflow belongs to its own library, service or tool skill. Refuse install / package choice (doca-setup), per-library API questions (matching library skill), DOCA_ERROR_* taxonomy (doca-programming-guide), and the general debug ladder (doca-debug).",
+      "description": "DOCA version handling: detect the installed release and validate the four-way match across pkg-config doca-common, applications/VERSION, doca_caps --version, and bfver/mlnx-release on BlueField; reason about NGC tags; look up whether a capability exists on this release; diagnose build-vs-runtime drift. Use this skill alongside doca-debug when a symptom smells of version skew: \"built but nothing on the wire\", \"undefined reference to a symbol the docs claim exists\", \"DOCA_ERROR_NOT_SUPPORTED at runtime\", \"which NGC tag should I pull\", \"what does latest mean for this tag\", or \"is my LTS still supported\". Once all four sources match, the component's build / run workflow belongs to its own library, service or tool skill. Refuse install / package choice (doca-setup), per-library API questions (matching library skill), DOCA_ERROR_* taxonomy (doca-programming-guide), and the general debug ladder (doca-debug).",
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "plugins/nvidia-doca/skills/doca-version",
-      "contentHash": "1c9787d7",
+      "contentHash": "5429549e",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "ac7eeef371ed8cb3622e11bcb82c16ec4ba4af37"
+          "sha": "37361f94d35b183eb865169e817fa3a96a1a4bd3"
         },
         {
           "path": "CAPABILITIES.md",
@@ -9139,7 +9139,7 @@
         },
         {
           "path": "SKILL.md",
-          "sha": "94e9a82ce9ef002807ca01b505a9e6eb2c3d470f"
+          "sha": "88e194145377d886df80f20fb2fa04dd09103fac"
         },
         {
           "path": "TASKS.md",
@@ -9151,11 +9151,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "997749d8b6271185f2909b4ea81a05cb7de9bb01"
+          "sha": "df9c5fed69ebfed635bd168b67de238e45f75433"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "7d04e0a233c644d2c61b156040cdf708bb622d90"
+          "sha": "9572e928d582736cb26e6e2b24ff99955e9735b6"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-doca/skills/doca-version"
@@ -11045,11 +11045,11 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "plugins/nvidia-tao-toolkit/skills/tao-generate-anomalies",
-      "contentHash": "42ed23cd",
+      "contentHash": "178b4c33",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "f9e07f18e016163559fc4376ecf51b3706d35802"
+          "sha": "1c7722a51629727f50acf4496995ea60f1774720"
         },
         {
           "path": "assets/ag_config.yaml",
@@ -11069,7 +11069,7 @@
         },
         {
           "path": "references/docker.md",
-          "sha": "a51aafcab2bef091c9efd34a4d72ef6010ea665e"
+          "sha": "acd20ecdcb6639225228990c6a1798c995ada6c1"
         },
         {
           "path": "references/error-handling.md",
@@ -20703,15 +20703,15 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/doca-argp",
-      "contentHash": "a259c908",
+      "contentHash": "0972af9e",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "863c095677be1ad4e31b3ab0b5eac812107ece2f"
+          "sha": "0768332297c9cf83ec0d6e6e86ec210ee96e4be1"
         },
         {
           "path": "CAPABILITIES.md",
-          "sha": "d4877455941be6835de6fabac4795ae5cdbaac15"
+          "sha": "6db2786b20db83ba7959a6c058e920b67fcb9fa7"
         },
         {
           "path": "SKILL.md",
@@ -20723,7 +20723,7 @@
         },
         {
           "path": "TASKS.md",
-          "sha": "e97d73206ea7ab255136af55b36469767851993e"
+          "sha": "d2b9af7c517180c896b460cf5b3b78666568653c"
         },
         {
           "path": "evals/evals.json",
@@ -20731,11 +20731,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "3b139186603283dfe1aa0b12ed56f8c63833b0e9"
+          "sha": "231d51240a1d71e5104bc883ab318bfd2c435b19"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "1e5f4c7e06a50ddef5ae7b9d9014f05dbf795608"
+          "sha": "210852416239ac1eea97d2e0529570d85757305a"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/doca-argp"
@@ -21513,11 +21513,11 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/doca-dts",
-      "contentHash": "5b2c7018",
+      "contentHash": "b2b916e5",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "9eb4f492be262555d8b99def68a8df5346e712c7"
+          "sha": "db9e30887fdf2cb6780bdcfeb90f6c0be732eefd"
         },
         {
           "path": "CAPABILITIES.md",
@@ -21533,7 +21533,7 @@
         },
         {
           "path": "TASKS.md",
-          "sha": "6c90a5a84233eba32be74f3431934ee26e13eb94"
+          "sha": "b672a31364c318fa574d76f1167e32db3c193d0e"
         },
         {
           "path": "evals/evals.json",
@@ -21541,11 +21541,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "12045de1b06b0f2fad207e00104e4b31ed2e75c8"
+          "sha": "7c14751a4c7fbcc3b2fd4c081918d7c5e555d2ef"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "819a750175ff50a9a714a498d17f1a4768b8d405"
+          "sha": "6761d6ac3a7c89292f4e96655a342af17336f96e"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/doca-dts"
@@ -29030,6 +29030,140 @@
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/modelopt-quant-recipe-search"
     },
     {
+      "id": "NVIDIA/skills@nccl-build",
+      "trust": "trusted",
+      "name": "nccl-build",
+      "description": "Use to build NCCL, its repository examples, and optionally nccl-tests on a CUDA Linux host - guide environment detection, GPU architecture selection, Make builds, and safe execution.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "skills/nccl-build",
+      "contentHash": "a7c8bd0b",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "208d99878deaa38c6a29e2503037a6cb4ca05039"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "6ccc88c3156845dfa86664945104fbd3e93d6c7d"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "b3cfbd012ba8e68aa94a1e79f18979076ae204f6"
+        },
+        {
+          "path": "references/build_options.md",
+          "sha": "c6847b805d24906592c63bcb88942e4dc67482c9"
+        },
+        {
+          "path": "references/examples.md",
+          "sha": "b27923303d1d8f35b145868041812772b33ebe9b"
+        },
+        {
+          "path": "references/nccl_tests.md",
+          "sha": "99fc4363d2c3c8fcb10905ef8de7fb07bead6c56"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "71cbc303e469bd5d98e6bfdd156d92a539ad7d6c"
+        },
+        {
+          "path": "skill.oms.sig",
+          "sha": "e1edf553994bee81547d8ec4e8d66d822653e24a"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/nccl-build",
+      "version": "0.1.1"
+    },
+    {
+      "id": "NVIDIA/skills@nccl-docs",
+      "trust": "trusted",
+      "name": "nccl-docs",
+      "description": "Use for version-matched NCCL documentation and examples about APIs, configuration, diagnostics, optimization, and authoritative citations.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "skills/nccl-docs",
+      "contentHash": "786cd747",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "c37193594edb7bb89235fda39bc5e2cb135b135d"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "86df82d207da80c994ff31ce6981851dfeb3affe"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "6f34338263c71574ed417e27061df85367ffe0c5"
+        },
+        {
+          "path": "references/doc_archive.md",
+          "sha": "f02959098309b70e290df0be61fe77800e087db6"
+        },
+        {
+          "path": "references/docs_build.md",
+          "sha": "6511ebd09f0357f432d64953b838c0d6a708d745"
+        },
+        {
+          "path": "references/examples.md",
+          "sha": "902cff8d7d073b6b2a07e6f504c73d17a556cc5b"
+        },
+        {
+          "path": "references/runtime_detection.md",
+          "sha": "66cc133c9240bf95ea2cc787ac0471d69e9c535e"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "bd427eb8e92beb94823765196fe589131eefdc09"
+        },
+        {
+          "path": "skill.oms.sig",
+          "sha": "9e30b1de6432ab4e0fbc6dac42732eeac61429c3"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/nccl-docs",
+      "version": "0.1.1"
+    },
+    {
+      "id": "NVIDIA/skills@nccl-tutorial",
+      "trust": "trusted",
+      "name": "nccl-tutorial",
+      "description": "Teaches NCCL through guided learning and repository examples. Use for starting, resuming, or completing tutorial lessons.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "skills/nccl-tutorial",
+      "contentHash": "13e3e20d",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "f8af2ea55037b5ab26f09b45631a97cbaab3e490"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "91d55e2ae6c622bdc239cc4c977b0a3cfd61ca8f"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "35a97c05d9b7da99d0ea70bbb459894d9e9a79e2"
+        },
+        {
+          "path": "scripts/state.py",
+          "sha": "45006c7dd96fac063b15c94c4a35fc7f3b723854"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "beaf351f1d4b1fb611fd2f3af5d6842467def7b2"
+        },
+        {
+          "path": "skill.oms.sig",
+          "sha": "79a4111e6831e3e6f794a6ca4d1413d581c2a918"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/nccl-tutorial",
+      "version": "0.1.0"
+    },
+    {
       "id": "NVIDIA/skills@nemo-automodel-distributed-training",
       "trust": "trusted",
       "name": "nemo-automodel-distributed-training",
@@ -30578,11 +30712,11 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/nemo-relay-install",
-      "contentHash": "f2c63ad7",
+      "contentHash": "861d1b10",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "e951325a07a0022a547c51970a08b8b09d6dbae8"
+          "sha": "b0e66306e1d8b99658ce7d587456a2c09e18c10c"
         },
         {
           "path": "SKILL.md",
@@ -30598,7 +30732,7 @@
         },
         {
           "path": "references/cli-install.md",
-          "sha": "66ea8c57e03bb08780f6a8ac70d8f23fdfc78587"
+          "sha": "d41edb1ada5e464714eeee77532cc110f604730a"
         },
         {
           "path": "references/language-packages.md",
@@ -30610,11 +30744,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "e43b48c8d6f3130c74203afc6d568ac9d47bf906"
+          "sha": "e3f88c730371d51d8b98b6c67663c6e3661a2ab2"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "35ab0acd34182f40588f6026ebee247eaac32341"
+          "sha": "2fe517a197814d36f58b76689ad1157cfdbb4d56"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/nemo-relay-install"
@@ -40225,6 +40359,84 @@
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/skill-card-generator"
+    },
+    {
+      "id": "NVIDIA/skills@skillevaluator",
+      "trust": "trusted",
+      "name": "skillevaluator",
+      "description": "Run and interpret SkillEvaluator for agent skills. Use for any skill benchmark or eval - validating or scoring a SKILL.md, writing evals.json test cases or evals config, explaining benchmark reports, verdicts and exit codes, or gating skills in CI.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "skills/skillevaluator",
+      "contentHash": "2df4e9ce",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "7b622e359c90e5537445bb399561ae0d4f9e870b"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "caf3aeb821b1376de7ee1b243724dcb96e3f23f8"
+        },
+        {
+          "path": "evals/config.yml",
+          "sha": "4e5c19a6d60046e3bef00bb684812ef5f7153779"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "2d8ab7bf025cf1692962c4dc56bd2ca356d347f9"
+        },
+        {
+          "path": "references/commands-tier1.md",
+          "sha": "2821c17c401ecb77f189b54e54f15aa812b275bc"
+        },
+        {
+          "path": "references/commands-tier2-tier3.md",
+          "sha": "4b7fbffa649a01ee32e058366d93a30e5bee5d4c"
+        },
+        {
+          "path": "references/commands-validate.md",
+          "sha": "cc1dd57690ef7b01abdcee1a5665a1b715606df9"
+        },
+        {
+          "path": "references/custom-graders.md",
+          "sha": "cc4d8f1d873f2074621abf27c05d4c0d3afd4b8f"
+        },
+        {
+          "path": "references/providers.md",
+          "sha": "cd071bdd2b3f808ffbbd7514ee83c71a210fc1d4"
+        },
+        {
+          "path": "references/reports-and-ci.md",
+          "sha": "b393b24fd9be818fd511cda5a839cb31b2c216a3"
+        },
+        {
+          "path": "references/tier3-dataset-generation.md",
+          "sha": "3a29bd48ad5935a7d3811da99b657922d04625eb"
+        },
+        {
+          "path": "references/tier3-datasets.md",
+          "sha": "005a25855a8c18cffaf071632a59a911423073bc"
+        },
+        {
+          "path": "references/tier3-running.md",
+          "sha": "c1813c7dab236c634fa25302bac4937336caaa2f"
+        },
+        {
+          "path": "references/troubleshooting.md",
+          "sha": "47b0d1d9df481ee99f08d5c28ea6f3ec672a2520"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "a196f3eff0cf79a9c2017df2374958df52db6406"
+        },
+        {
+          "path": "skill.oms.sig",
+          "sha": "a5aafb9d31dfe1001325b3f681a99fd4d665159e"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/skillevaluator",
+      "version": "1.0.1"
     },
     {
       "id": "NVIDIA/skills@tao-analyze-changenet-rca",
@@ -50189,23 +50401,23 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "autoplan",
-      "contentHash": "3e197a2a",
+      "contentHash": "024fbd04",
       "files": [
         {
           "path": "DRIVER.md",
-          "sha": "47b2f60de04ed463ec1a50f999713eacfd3b0d06"
+          "sha": "86af7904a9e4b571736bff575a662d5cd89e05d6"
         },
         {
           "path": "DRIVER.md.tmpl",
-          "sha": "ca57708ca6e3f9e9a521f6fdaa7db9edaf8b51c8"
+          "sha": "eb04f7696b2e0ef20c914dd8f3b4489efb0fe9f4"
         },
         {
           "path": "SKILL.md",
-          "sha": "a8d8338daacf35220b1495c2b4930e37fcbad1bc"
+          "sha": "dc5be84e7a4557f465ed034fa7d6a726ea73186b"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "83b75795e70c2c8125e8ba7784452191a8ac6667"
+          "sha": "ec3383eb1fa56ad95241d8605788785e9a8c389b"
         },
         {
           "path": "bin/guard-journal.ts",
@@ -50241,11 +50453,11 @@
         },
         {
           "path": "sections/ceo-phase.md",
-          "sha": "29393d208891b38c188d435373a796dd2e1481d9"
+          "sha": "eaaf882c2ab991ce19b9140073d7508cfee9dc46"
         },
         {
           "path": "sections/ceo-phase.md.tmpl",
-          "sha": "151a737fe7fc147b67879465e2f28df1f63b1586"
+          "sha": "60e6a50c7cb7e4920de89eb8be244a39a37c8330"
         },
         {
           "path": "sections/design-phase.md",
@@ -50265,11 +50477,11 @@
         },
         {
           "path": "sections/eng-phase.md",
-          "sha": "7fab9f3453be1231a8ef3695904a4f1302823801"
+          "sha": "2679dffdca71900e6163cccf5c01dc162c70c321"
         },
         {
           "path": "sections/eng-phase.md.tmpl",
-          "sha": "9ee9534bf2888a4920e0f68b18fe235955203b12"
+          "sha": "22394068be56b829ad5d6c7cc38f304a97d32f8d"
         },
         {
           "path": "sections/manifest.json",
@@ -50297,15 +50509,15 @@
         },
         {
           "path": "sections/unattended.md",
-          "sha": "fffa3d9ac4f01a58b58cb0b99047621715ec3651"
+          "sha": "716aca898ca289fae4cd705dd9ae1add1c41dcb5"
         },
         {
           "path": "sections/unattended.md.tmpl",
-          "sha": "03407417f28f16930b672853a99a654a74f2f220"
+          "sha": "4af5fd673a287468c95067a5790dd97d94246d54"
         },
         {
           "path": "shadow-decider.md",
-          "sha": "aaafdfcbc4d4918534f16f9f427933c69c9a85da"
+          "sha": "b26bf91f0fd69a761030ca9ffe85dee204eeffcc"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/autoplan"
@@ -50372,7 +50584,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "browse",
-      "contentHash": "966d5799",
+      "contentHash": "af930269",
       "files": [
         {
           "path": "PLAN-snapshot-dropdown-interactive.md",
@@ -50416,7 +50628,7 @@
         },
         {
           "path": "src/activity.ts",
-          "sha": "b15eb45a1d1c2bf5ae57f832418a0d7aa40a0f52"
+          "sha": "ab994372b88b1224a0e47675cc6143a08390680c"
         },
         {
           "path": "src/address-guard.ts",
@@ -50492,7 +50704,7 @@
         },
         {
           "path": "src/commands.ts",
-          "sha": "f46bd13945977fe41eca106be0403faafc426c2a"
+          "sha": "be9212d142de8fc74820aedb6adfcf6a8e9ee7dd"
         },
         {
           "path": "src/config.ts",
@@ -50500,7 +50712,7 @@
         },
         {
           "path": "src/content-security.ts",
-          "sha": "a185764583f73aaa7b8d979d8ff5942bf63c25f7"
+          "sha": "e8640cb4ce57ff944d329cf357b72f1f2832aa71"
         },
         {
           "path": "src/cookie-auth-verification.ts",
@@ -50712,7 +50924,7 @@
         },
         {
           "path": "src/server.ts",
-          "sha": "3cb9c8b515f0e3922b96667bb884c06d59bef97b"
+          "sha": "9a580c9a09f7a14e1d00e718656d3e0493e49986"
         },
         {
           "path": "src/session-cookie-store.ts",
@@ -50812,7 +51024,7 @@
         },
         {
           "path": "test/activity.test.ts",
-          "sha": "1c061f2615b4de48b9e4b561bf7c9072cd7c3be9"
+          "sha": "dc1c4e774c186c193ab58e2151dd479471529b31"
         },
         {
           "path": "test/address-guard.test.ts",
@@ -51020,7 +51232,7 @@
         },
         {
           "path": "test/cookie-import-reliability.test.ts",
-          "sha": "6a029acf1ea94d02a8eed67659531f0da02737e7"
+          "sha": "a723ec391d358b1f951efc020b8a9dc251368fdc"
         },
         {
           "path": "test/cookie-import-transport.test.ts",
@@ -51420,7 +51632,7 @@
         },
         {
           "path": "test/security-adversarial-fixes.test.ts",
-          "sha": "256e204c7376fc1d929eda271715e1e2760d80ef"
+          "sha": "5a9f5c07683a6489f3b37cbb1d042e817023cf84"
         },
         {
           "path": "test/security-adversarial.test.ts",
@@ -51844,15 +52056,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "captain",
-      "contentHash": "677f3dad",
+      "contentHash": "f0a8da7f",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "d9cfe2f5332427dd1b5acc8341e1a1277ed0fd80"
+          "sha": "396e4925ff3c65ce831d222a90bad5e683a447cd"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "07592e86413af345ca26c6b80a6e8afe06ca8953"
+          "sha": "edb730e3a9f8218a0dee65091dad208182a90967"
         },
         {
           "path": "sections/preamble.md",
@@ -51864,7 +52076,7 @@
         },
         {
           "path": "templates/CREW.md",
-          "sha": "9387fb414f7ca2844ac4808cf2eba33d7c1ba94d"
+          "sha": "fb955139645b00f10bb43ce9da9c7a9937699ead"
         },
         {
           "path": "templates/DIGEST.md",
@@ -51911,8 +52123,20 @@
           "sha": "21d0cb6a6f60b51cbd61d9187e742896660488f3"
         },
         {
+          "path": "templates/self-audit.md",
+          "sha": "2f3a8128808afdb13ccd01fa549eacc0396eff8f"
+        },
+        {
           "path": "templates/slot-call.md",
           "sha": "36d70f1dbc6f1e0e7296117d6c9308a00e9e8f34"
+        },
+        {
+          "path": "templates/spend-audit.md",
+          "sha": "bc9297fd22bbdb7edd8f73136e5371fb495a8cbd"
+        },
+        {
+          "path": "templates/spend-ceiling.md",
+          "sha": "a4aff4ca262e8ed719676494d2a07641dd9c9cdd"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/captain"
@@ -51925,7 +52149,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "capy/skill/gstack",
-      "contentHash": "f20c016c",
+      "contentHash": "b66e9417",
       "files": [
         {
           "path": "SKILL.md",
@@ -51933,11 +52157,11 @@
         },
         {
           "path": "captain.md",
-          "sha": "ee53fde85c987f02a7fccbc2279d14551b3c614c"
+          "sha": "36d88728eb23fe0df7bbeac8079aece9a87a9257"
         },
         {
           "path": "factory.md",
-          "sha": "8029d3fcb6b6167decbe472b15bc7f11cc14e799"
+          "sha": "78d93a569fb064984ac0f5bfbabe144733810798"
         },
         {
           "path": "lane-card.md",
@@ -52532,15 +52756,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "eval-plan",
-      "contentHash": "392f8cef",
+      "contentHash": "be6e8bd4",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "ba4b58eafd98d853869c1beab379ca3ad96e45ca"
+          "sha": "bc1cda270b3cc8cc2739545c925e67d04a9b28c5"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "4e04504a7b1cef23de1d0b4f1bfcd74806eca4df"
+          "sha": "91a4d89695ea83ba113526e352ce06b4caaf0120"
         },
         {
           "path": "sections/preamble.md",
@@ -53617,15 +53841,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "plan-ceo-review",
-      "contentHash": "1c01885d",
+      "contentHash": "21bd4bb3",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "77ddfe6dbbea2d378d8ca3f1ee649fba6bdf51ec"
+          "sha": "26435ad4cd4288cc2c8a3937dbc5b43c8a5fd240"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "105928c95a4d069837e1e474827c691bcf7ce7fa"
+          "sha": "adb9386eafb76e2935fbd806ec329066689f9350"
         },
         {
           "path": "bin/mode-handoff-hook",
@@ -53653,11 +53877,11 @@
         },
         {
           "path": "sections/review-sections.md",
-          "sha": "3155f46342cd26a4905dfa1a7e751756e0298829"
+          "sha": "30d464549e96d5c6a3a9d0077e9710c329369b08"
         },
         {
           "path": "sections/review-sections.md.tmpl",
-          "sha": "fd32eeb6fbb2269cbb9984b284612924c73a9693"
+          "sha": "7d81182b963ef890f7f019ad2bbe4b78e5295e30"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/plan-ceo-review"
@@ -53670,11 +53894,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "plan-design-review",
-      "contentHash": "55fdcd03",
+      "contentHash": "4facd2bb",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "28d8c46732ff38fa06dd3adeace61b6c2a9dffaa"
+          "sha": "fec8b504927b51d658f443417ae172da408ee83d"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -53715,11 +53939,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "plan-devex-review",
-      "contentHash": "93549ffd",
+      "contentHash": "8ba14bfd",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "dd4b656430672484841d6608222b31709447d3af"
+          "sha": "8c728570f663a6ebdb375add01fa05645e46ffb5"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -53764,15 +53988,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "plan-eng-review",
-      "contentHash": "0294cdd7",
+      "contentHash": "3f13a6db",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "5230fab3250ce056109043ed2ee98f22c1ab2f4c"
+          "sha": "f6922f9445fdb0b778e1e28485da9250931dd68b"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "d258ce4d3d5bbf36da0660d275929997e3d2f35e"
+          "sha": "f9a9d292835116470ddbcd400a8365a70977b0ee"
         },
         {
           "path": "sections/checklist.md",
@@ -53792,11 +54016,11 @@
         },
         {
           "path": "sections/review-sections.md",
-          "sha": "cee0f4f8cda9b384fb7da8de21ffad4a06d121f4"
+          "sha": "b9f042241b2042df18c6cf31a32cdbb6859e8f30"
         },
         {
           "path": "sections/review-sections.md.tmpl",
-          "sha": "6e72a229d42b88e85f8bed5d3a90310a9fc441b8"
+          "sha": "8ff694c21ed3ef094a47d1d114a722dba9d8714a"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/plan-eng-review"
@@ -53988,11 +54212,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "qm/sandbox/skills/gstack-plan",
-      "contentHash": "a7f2b462",
+      "contentHash": "9ee6e880",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "b1b80dbeea586bf80dfdb4ee026299e3e91f774c"
+          "sha": "f2be61e4d23a7985d6c5b64bc420abf5bf5435c4"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/qm/sandbox/skills/gstack-plan"
@@ -54001,19 +54225,15 @@
       "id": "garrytan/gstack@gstack-review",
       "trust": "trusted",
       "name": "gstack-review",
-      "description": "Read before you review any diff, branch or PR, review-only requests included: find the bugs you would block a merge on, without false alarms. (gstack)",
+      "description": "ALWAYS read first for any branch, diff, or PR review — read-only, git diff, or custom output format included: find real bugs, skip false alarms. (gstack)",
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "qm/sandbox/skills/gstack-review",
-      "contentHash": "f6e98801",
+      "contentHash": "ae9f4cee",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "641fed3aa8e95c7d2349cd5cd8ada0f1c9bea45e"
-        },
-        {
-          "path": "scripts/diff-base.sh",
-          "sha": "3972c62aae010491edc36d1754e04ac40bdffb04"
+          "sha": "807e033d428abd9cee8f3c2a43366c5a374a8e91"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/qm/sandbox/skills/gstack-review"
@@ -54026,15 +54246,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "retro",
-      "contentHash": "3ac8f0c2",
+      "contentHash": "902ecff1",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "7ab8a94cf8a83f10a2502ac64e62393e46b27bcd"
+          "sha": "f0be3ef713adbf68745315486bab84bac521057c"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "cb77981dc39a05a6c71ecf199436037b1b36468b"
+          "sha": "f577b858977c3a83d9edb5d3b2f92f45b413e16c"
         },
         {
           "path": "sections/manifest.json",
@@ -54046,11 +54266,11 @@
         },
         {
           "path": "sections/report-format.md",
-          "sha": "8552952e6a27daf24cc94dc1fc26bd49e4bc6ec6"
+          "sha": "381accdb2ddff9a6633f2fd6d0db496a9d5d3321"
         },
         {
           "path": "sections/report-format.md.tmpl",
-          "sha": "3824b0e647aacd2b7edf0301c308b7d35158f967"
+          "sha": "37cd4d558eca3582a30f8c10f8ad61c304e1498c"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/retro"
@@ -54063,15 +54283,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "review",
-      "contentHash": "2be9ade2",
+      "contentHash": "c823e8d9",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "2e1890fdf60fe4ca2ba01fd751b5e7d9135daa1a"
+          "sha": "6525a28e66fdd562a7eed7640b1268cfc5a1069f"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "492644b135d0a059dce65dd9c56cba0ff53c5633"
+          "sha": "40a4de01bfd354f195a28890a154c0a15bd5243e"
         },
         {
           "path": "TODOS-format.md",
@@ -54155,7 +54375,7 @@
         },
         {
           "path": "specialists/security.md",
-          "sha": "de75865855bc900c35b9feace11fe728d3c22dbc"
+          "sha": "a9d74e89a43f5f6abb82980e054ccca97755c0c9"
         },
         {
           "path": "specialists/simplification.md",
@@ -54515,15 +54735,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "ubicloud",
-      "contentHash": "04bb1def",
+      "contentHash": "297c2eed",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "6ed392f7a6a9ec46e2e319926848d9130d488717"
+          "sha": "9a39a08c7dec56f187c29d1be13572409d21ba28"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "06893bddff510feef0eeb395cd35ee7c1e5043e8"
+          "sha": "5f5487db61f647e5ec8731f4df4bb297cdfe6d47"
         },
         {
           "path": "sections/preamble.md",
