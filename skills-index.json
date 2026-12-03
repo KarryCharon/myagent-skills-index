@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": 1796179357984,
+  "generatedAt": 1796283142997,
   "skills": [
     {
       "id": "anthropics/skills@academy-guide",
@@ -6227,23 +6227,6 @@
       "webUrl": "https://github.com/huggingface/skills/tree/HEAD/skills/hf-mem"
     },
     {
-      "id": "huggingface/skills@huggingface-best",
-      "trust": "trusted",
-      "name": "huggingface-best",
-      "description": "Use when the user asks about finding the best, top, or recommended model for a task, wants to know what AI model to use, or wants to compare models by benchmark scores. Triggers on: \"best model for X\", \"what model should I use for\", \"top models for [task]\", \"which model runs on my laptop/machine/device\", \"recommend a model for\", \"what LLM should I use for\", \"compare models for\", \"what's state of the art for\", or any question about choosing an AI model for a specific use case. Always use this skill when the user wants model recommendations or comparisons, even if they don't explicitly mention HuggingFace or benchmarks.",
-      "repo": "huggingface/skills",
-      "ref": "HEAD",
-      "path": "skills/huggingface-best",
-      "contentHash": "9b140270",
-      "files": [
-        {
-          "path": "SKILL.md",
-          "sha": "766c5d84ee8fa5e5b0dfc51411ea3e62cf0a8f9f"
-        }
-      ],
-      "webUrl": "https://github.com/huggingface/skills/tree/HEAD/skills/huggingface-best"
-    },
-    {
       "id": "huggingface/skills@huggingface-datasets",
       "trust": "trusted",
       "name": "huggingface-datasets",
@@ -6746,6 +6729,2420 @@
         }
       ],
       "webUrl": "https://github.com/huggingface/skills/tree/HEAD/skills/trl-training"
+    },
+    {
+      "id": "NVIDIA/skills@boltz2-nim",
+      "trust": "trusted",
+      "name": "boltz2-nim",
+      "description": "Use Boltz2 NIM for biomolecular structure prediction and binding affinity. Invoke for Boltz2, protein structures, protein-ligand/DNA/RNA complexes, SMILES or CCD ligands, pIC50/IC50 affinity scoring, mmCIF output, hosted NVIDIA API calls, or local Docker deployment.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "plugins/nvidia-bionemo/skills/boltz2-nim",
+      "contentHash": "64986f57",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "7cd091234a996829fe1c047ac1654c2ad64a411d"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "7db4a35da48235a1542c25c62bd6ddbb12f1ed59"
+        },
+        {
+          "path": "config/skillspector-baseline.yml",
+          "sha": "d659e413f187dcf7c3f2f448aeedf3978f7a67af"
+        },
+        {
+          "path": "evals/config.yml",
+          "sha": "88faf1373df10a08e264ba462e1da9f4c7d94c8d"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "1899a4bf13f105b248ed29e51094f6f94b881978"
+        },
+        {
+          "path": "evals/trigger_evals.json",
+          "sha": "5f9919f7d18aac6264ebbf7a249ed26e323ae78c"
+        },
+        {
+          "path": "references/api.md",
+          "sha": "fffa1bc09e9d5d2ada8ee14982cfe444f482ed53"
+        },
+        {
+          "path": "references/examples.md",
+          "sha": "215155db207fc48fd096fd1856219adfa5eec052"
+        },
+        {
+          "path": "references/parameters.md",
+          "sha": "24b736457a1da94c4b6e53fada964958983677c2"
+        },
+        {
+          "path": "references/science.md",
+          "sha": "5f165745fa045b8193f1de4287ff16e6801aedeb"
+        },
+        {
+          "path": "references/validation.md",
+          "sha": "c9f0bb5e2ad9c6ca882390f5a93dbe7b99674358"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "87b805a14528d9b2d1dcba6cc3cd468af506eb6a"
+        },
+        {
+          "path": "skill.oms.sig",
+          "sha": "ccdab9f49b16145f1ca5c2b6e0eeb124bbafc96d"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-bionemo/skills/boltz2-nim"
+    },
+    {
+      "id": "NVIDIA/skills@codonfm-embed",
+      "trust": "trusted",
+      "name": "codonfm-embed",
+      "description": "Validate coding-sequence CSVs, extract public CodonFM/Encodon embeddings, and choose checkpoints for downstream property modeling.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "plugins/nvidia-bionemo/skills/codonfm-embed",
+      "contentHash": "126ffd07",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha": "d13e0e4255deca0d8ee3969929f2f021945351e4"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "sha": "d3cb6e89a3c3804b365bfe79c56166ad73681453"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "dda3586ea56b38e0bd08b73a33b86d54174d1f2e"
+        },
+        {
+          "path": "evals/files/codonfm_source.LICENSE",
+          "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "path": "evals/files/codonfm_source.NOTICE.txt",
+          "sha": "029d020806b7f3e3d7963ea6120da05014318495"
+        },
+        {
+          "path": "evals/files/codonfm_source.zip",
+          "sha": "eb76611c865b4d3638307c06bf685f7a19c59f46"
+        },
+        {
+          "path": "evals/files/encodon_checkpoint.json",
+          "sha": "6c6230d6d4d6ce4923da2a7e105e048ff30fa1d1"
+        },
+        {
+          "path": "evals/files/sequences.csv",
+          "sha": "42af3f8f5c2ef1975ea71711e9dd72f31eeed532"
+        },
+        {
+          "path": "evals/files/sequences_edge_cases.csv",
+          "sha": "8c5554d1a2648fe0edaa281c0843c48222547713"
+        },
+        {
+          "path": "references/checkpoint-selection.md",
+          "sha": "3133f1a09e39456337d58db07f95992959842f99"
+        },
+        {
+          "path": "scripts/validate_inputs.py",
+          "sha": "b02442cfeaa02ae2dda3c25d75a0908fd7f878fc"
+        },
+        {
+          "path": "tests/test_validate_inputs.py",
+          "sha": "3a4d8fcff7c8a939fb92e8621ec50173b46420b3"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-bionemo/skills/codonfm-embed"
+    },
+    {
+      "id": "NVIDIA/skills@codonfm-finetune",
+      "trust": "trusted",
+      "name": "codonfm-finetune",
+      "description": "Fine-tune public CodonFM Encodon checkpoints on labeled coding-sequence or coding-variant data using LoRA, head-only, or full fine-tuning. Use when a user explicitly asks to fine-tune CodonFM or Encodon for regression or classification. Support generic public-v1 Encodon workflows only; reject Decodon, MissenseDataset, missense_synom_agg, and generation workflows.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "plugins/nvidia-bionemo/skills/codonfm-finetune",
+      "contentHash": "4a235b0c",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha": "9cdd898a468cb7517b0df76617872dbf5556ae88"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "sha": "0dafc778e3bb8f7e07fd524e96484019521e3c95"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "341166d4d7427e4861c527b3b78724ad8e8d56f5"
+        },
+        {
+          "path": "evals/files/codonfm_source.LICENSE",
+          "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "path": "evals/files/codonfm_source.NOTICE.txt",
+          "sha": "029d020806b7f3e3d7963ea6120da05014318495"
+        },
+        {
+          "path": "evals/files/codonfm_source.zip",
+          "sha": "eb76611c865b4d3638307c06bf685f7a19c59f46"
+        },
+        {
+          "path": "evals/files/encodon_checkpoint.json",
+          "sha": "6c6230d6d4d6ce4923da2a7e105e048ff30fa1d1"
+        },
+        {
+          "path": "evals/files/synthetic_te_smoke.provenance.json",
+          "sha": "3cc7280d0a108c80030689f43dcc49e55ed0e4a0"
+        },
+        {
+          "path": "evals/files/synthetic_te_smoke.tsv",
+          "sha": "8155580fd548a53897439b689fdce36695ba7c47"
+        },
+        {
+          "path": "evals/files/variants_labeled.csv",
+          "sha": "674222a139e5a1ca71f4e34706bf83299fe8be9d"
+        },
+        {
+          "path": "evals/files/variants_labeled.provenance.json",
+          "sha": "57b9e097fbe2e723bae601eff43c14d82e24c957"
+        },
+        {
+          "path": "evals/generate_synthetic_te.py",
+          "sha": "e37c9d642e91e93a19337486cb6bffbd2250bfef"
+        },
+        {
+          "path": "scripts/prepare_ribonn.py",
+          "sha": "ed6d76d76645de02b20bb8c868ac56d27b4bfc1a"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-bionemo/skills/codonfm-finetune"
+    },
+    {
+      "id": "NVIDIA/skills@codonfm-score",
+      "trust": "trusted",
+      "name": "codonfm-score",
+      "description": "Use for CodonFM/Encodon source audits and variant scoring. This includes public-source and CLI compatibility reviews and unsupported missense or synonymous-codon aggregation workflows. For generic variant scoring without established CodonFM/Encodon context, ask for the intended analysis first.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "plugins/nvidia-bionemo/skills/codonfm-score",
+      "contentHash": "d76d4947",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha": "4020ff59816e0c5baa9d5c09b1ed41b5b8e9e875"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "sha": "7dba4a43f59c5fc0d40e005f5ae64e2d1c2e8a2f"
+        },
+        {
+          "path": "evals/config.yml",
+          "sha": "31036d7187ab29e2bb1334a17f3e5969f10a7226"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "5614d84804ef004eda79746af4227d3aaad329af"
+        },
+        {
+          "path": "evals/files/codonfm_source.LICENSE",
+          "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "path": "evals/files/codonfm_source.NOTICE.txt",
+          "sha": "029d020806b7f3e3d7963ea6120da05014318495"
+        },
+        {
+          "path": "evals/files/codonfm_source.zip",
+          "sha": "eb76611c865b4d3638307c06bf685f7a19c59f46"
+        },
+        {
+          "path": "evals/files/encodon_checkpoint.json",
+          "sha": "6c6230d6d4d6ce4923da2a7e105e048ff30fa1d1"
+        },
+        {
+          "path": "evals/files/variants.csv",
+          "sha": "18ce7b55386bc0fec0178b3c4259ead7535f5ad2"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-bionemo/skills/codonfm-score"
+    },
+    {
+      "id": "NVIDIA/skills@codonfm-setup",
+      "trust": "trusted",
+      "name": "codonfm-setup",
+      "description": "Set up the public CodonFM v1 repository and download public Encodon checkpoints. Use for requests to build or launch the CodonFM development container, configure local data/checkpoint mounts, verify GPU access, or download public Encodon 80M, 600M, 1B, or Cdwt-1B weights. Do not use for Decodon, Encodon 5B/10B, missense-aggregation, or codon-optimization setup because those implementations are not in the public repository.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "plugins/nvidia-bionemo/skills/codonfm-setup",
+      "contentHash": "623095da",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha": "9cee52b43693cacf71cd3b5839768902f07ff03e"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "sha": "4c7925bbc7abdcd9082c776167b46bc61f6a21d1"
+        },
+        {
+          "path": "evals/config.yml",
+          "sha": "31036d7187ab29e2bb1334a17f3e5969f10a7226"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "e5ac5681680adcf2d0856451d8df3bcd80faf8c7"
+        },
+        {
+          "path": "evals/files/codonfm_source.LICENSE",
+          "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "path": "evals/files/codonfm_source.NOTICE.txt",
+          "sha": "029d020806b7f3e3d7963ea6120da05014318495"
+        },
+        {
+          "path": "evals/files/codonfm_source.zip",
+          "sha": "eb76611c865b4d3638307c06bf685f7a19c59f46"
+        },
+        {
+          "path": "evals/files/encodon_checkpoint.json",
+          "sha": "6c6230d6d4d6ce4923da2a7e105e048ff30fa1d1"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-bionemo/skills/codonfm-setup"
+    },
+    {
+      "id": "NVIDIA/skills@complexa-binder-design",
+      "trust": "trusted",
+      "name": "complexa-binder-design",
+      "description": "Plan, run or audit Proteina-Complexa binder co-design and independent Boltz2/OpenFold3 validation. Use for existing-design validation handoffs, hotspot-targeted campaigns and ranking on interface confidence and apo/holo stability; preserve the co-designed sequence without an MPNN redesign step.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "plugins/nvidia-bionemo/skills/complexa-binder-design",
+      "contentHash": "f8abd623",
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha": "834d9d9c16094a386cd9b5a6f9ced9a3a9b4e7fb"
+        },
+        {
+          "path": "NOTICE",
+          "sha": "ddb08d5c99347f793cb282a313a246cf5a4ca6be"
+        },
+        {
+          "path": "README.md",
+          "sha": "4cb34603e295f9f7d3d724944fa17d44d9ed459e"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "6bfc1ccb5312277c1496fd30f0f77fde70871e2f"
+        },
+        {
+          "path": "assets/targets.json",
+          "sha": "874447004ef8179ecd4a9416ad1ae9eb73565412"
+        },
+        {
+          "path": "config/skillspector-baseline.yml",
+          "sha": "9c338aa703b9cd8f7d30d06e51d7f89ae678d9af"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "fedd68659c9971c8b6193cdfe64cd98f29252074"
+        },
+        {
+          "path": "prompts/hotspot_paperclip.md",
+          "sha": "fb82bf4edd3ad1d3bfcae035dd330f673053d0e9"
+        },
+        {
+          "path": "references/complexa-cli.md",
+          "sha": "7fd0f4ab356add4ccce1956fc425a6a63c9ea973"
+        },
+        {
+          "path": "references/pipeline.md",
+          "sha": "b0f8810ba19e23667e20992fe3d6118aea8dcfc9"
+        },
+        {
+          "path": "references/setup.md",
+          "sha": "2daebb7254793b22096b95112f68b1d1d2f53c83"
+        },
+        {
+          "path": "references/target-and-hotspots.md",
+          "sha": "dafab2ec77ed7e1276c9c631747b1460550ce6ae"
+        },
+        {
+          "path": "references/validation.md",
+          "sha": "c89f31e4358164c8c1d02cbc41ab2a2df7e2780a"
+        },
+        {
+          "path": "scripts/boltz2_endpoint.py",
+          "sha": "ffb03fb800ebe20ddcaddadface9b0260122971d"
+        },
+        {
+          "path": "scripts/boltz2_refold.py",
+          "sha": "835d57f34d9f68957779c09d56476b2140ccebd3"
+        },
+        {
+          "path": "scripts/check_setup.sh",
+          "sha": "06d138f3e877f43df4ca100c7be298fc4fd021d1"
+        },
+        {
+          "path": "scripts/complexa_design.py",
+          "sha": "148c48f18c8addd2cfe3e7b10ab7ae358035e911"
+        },
+        {
+          "path": "scripts/fetch_ipsae.sh",
+          "sha": "babcaa32e060008082682232d10fe0ae87d4abad"
+        },
+        {
+          "path": "scripts/fetch_target_msa_colabfold.py",
+          "sha": "3cfedfc919d3f306a017304ac6fffe7f07b979a1"
+        },
+        {
+          "path": "scripts/hotspot_strategy.py",
+          "sha": "a6b56532503a6bb82e22f3ca31028a452c7972b6"
+        },
+        {
+          "path": "scripts/pdb_interface.py",
+          "sha": "d48191e1ea02ed57fdc2f3f73ad23cc7bb0d5ec5"
+        },
+        {
+          "path": "scripts/pdb_to_boltz_template_cif.py",
+          "sha": "1f310353b9f808b29c8de22bf76db310626a1649"
+        },
+        {
+          "path": "scripts/pipeline.py",
+          "sha": "983b42c28b88c85f2e4b927d5e9a2d220f03c449"
+        },
+        {
+          "path": "scripts/preflight_design.py",
+          "sha": "d4261fee1dcdb5a22c39cf88a7b194df73d115d3"
+        },
+        {
+          "path": "scripts/setup_af2_params.sh",
+          "sha": "5168bd584857612be91125340d8feef6bf75fe11"
+        },
+        {
+          "path": "scripts/validate_binders.py",
+          "sha": "c61b17d51803c62bc76d656b4aaedc241f6c8805"
+        },
+        {
+          "path": "tests/test_pdb_to_boltz_template_cif.py",
+          "sha": "35641cc6a03610318bd4cecdbee93248e9c61c3f"
+        },
+        {
+          "path": "vendor/ipsae/README.md",
+          "sha": "29602de7b5bdef2a37a152da5daf98b15a324e19"
+        },
+        {
+          "path": "vendor/ipsae/VENDOR.md",
+          "sha": "e39e94d79458cde71a4d93196897eaa30d0ba951"
+        },
+        {
+          "path": "vendor/science-skills/LICENSE",
+          "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+        },
+        {
+          "path": "vendor/science-skills/VENDOR.md",
+          "sha": "dba83a38e24212b4fe5087a25cfcf1d3557c926c"
+        },
+        {
+          "path": "vendor/science-skills/alphafold_database_fetch_and_analyze/README.md",
+          "sha": "30d33af630d6085159657cde2d00d9000782cec1"
+        },
+        {
+          "path": "vendor/science-skills/alphafold_database_fetch_and_analyze/scripts/analyze_pae.py",
+          "sha": "658c6b59caa10c234beb3f259cefabc3d02daa94"
+        },
+        {
+          "path": "vendor/science-skills/alphafold_database_fetch_and_analyze/scripts/analyze_plddt.py",
+          "sha": "f3fc0c744625916a0718d47188d740ab1d79fca1"
+        },
+        {
+          "path": "vendor/science-skills/alphafold_database_fetch_and_analyze/scripts/fetch_structure.py",
+          "sha": "04441da2d2ef75584b5d3c2fab9980b4c4b5e3d0"
+        },
+        {
+          "path": "vendor/science-skills/uniprot_database/README.md",
+          "sha": "52070ed03088200a948ce46dff77b8c7dd351e8c"
+        },
+        {
+          "path": "vendor/science-skills/uniprot_database/scripts/uniprot_tools.py",
+          "sha": "07574cabca09d58c8a4421f0b5e6196fc4b3de22"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-bionemo/skills/complexa-binder-design"
+    },
+    {
+      "id": "NVIDIA/skills@complexa-design",
+      "trust": "trusted",
+      "name": "complexa-design",
+      "description": "End-to-end Proteina-Complexa design pipeline driver. Reach for this skill whenever the user wants to \"design a binder\", \"design binders for X\", \"run complexa design\", \"de novo binder\", \"PDL1 binder\", \"TrkA binder\", \"design proteins for target\", \"protein binder design\", \"ligand binder\", \"design a small-molecule binder\", \"ATP-binding protein\", \"AME motif scaffolding\", \"scaffold a motif near a ligand\", \"motif + ligand design\", \"enzyme scaffolding\", \"flow matching protein design\", \"beam-search binder\", \"FK steering\", \"MCTS protein design\", \"refold with AF2\", \"refold with RF3\", or wants success rates, interface pAE, scRMSD, or FoldSeek diversity from a single command. This is the scientific anchor of the skill set: it drives `complexa design 'pipeline'` from target picking to manifest emission and tells the user how many designs passed.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "plugins/nvidia-bionemo/skills/complexa-design",
+      "contentHash": "68c66b7b",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha": "78ec23577d15b74741c9babfa3c9f84cd287e4ac"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "ef75f087b256f93e5388dbc6074e08964ff9d063"
+        },
+        {
+          "path": "reference/overrides.md",
+          "sha": "3e71a37837c4b1449314ecccf0014971e6e773d0"
+        },
+        {
+          "path": "reference/pipelines.md",
+          "sha": "362dddeea9e207bcad97d22b75d902147179a2bb"
+        },
+        {
+          "path": "reference/troubleshooting.md",
+          "sha": "0183c3662752d0d6298d005576051a97fa7febe2"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "2242a470dcb2238c9fd82159246520b256634281"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-bionemo/skills/complexa-design"
+    },
+    {
+      "id": "NVIDIA/skills@complexa-evaluate-pdbs",
+      "trust": "trusted",
+      "name": "complexa-evaluate-pdbs",
+      "description": "Evaluate existing PDB folders with Proteina-Complexa CLI refolding and analysis configs. Use for AF2/RF3/ESMFold/Boltz2 metrics, original-sequence codesignability, explicitly requested redesign-based designability, and replayable per-folder reports; this is a standalone analysis stage.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "plugins/nvidia-bionemo/skills/complexa-evaluate-pdbs",
+      "contentHash": "0f1134ea",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha": "cdcf96f2396ccfb93b98b9dd0f9c6dc85ef63e8b"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "948e6267f94f60c277d786096269d5c5f91593e1"
+        },
+        {
+          "path": "reference/eval_configs.md",
+          "sha": "419ddb0b9bcb244bb547b75657df9b244336a66a"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "647ece55010890ca1e48a7803daf7216eaf2bc6b"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-bionemo/skills/complexa-evaluate-pdbs"
+    },
+    {
+      "id": "NVIDIA/skills@complexa-setup",
+      "trust": "trusted",
+      "name": "complexa-setup",
+      "description": "First-time setup, environment configuration, and model-weight installation for Proteina-Complexa. Reach for this skill whenever the user says \"set up complexa\", \"install complexa\", \"configure my .env\", \"first-time setup\", \"what models do I have installed\", \"what's in my .env\", \"download model weights\", \"download Complexa / AF2 / RF3 / ProteinMPNN / LigandMPNN / ESM2 / ESMFold checkpoints\", \"preflight my GPU\", \"verify environment\", \"complexa init\", \"complexa download\", \"complexa download --status\", \"complexa validate env\", or any time a fresh checkout needs to be made runnable. This is the first skill to run on a new clone — it drives `complexa init`, `complexa download`, and `complexa validate env` end-to-end, edits the required `.env` keys, picks the right runtime (UV vs Docker), and emits a replayable setup artifact.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "plugins/nvidia-bionemo/skills/complexa-setup",
+      "contentHash": "f0d6b224",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha": "3a7ffe1aeba87d46927d85d677e1d0b52412e484"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "dbbb9783f76fe6d0ddcfa6eb74ca138dabd7d53e"
+        },
+        {
+          "path": "reference/downloads.md",
+          "sha": "12d3a44c95d58b48ce8c0907b5e046b7a1e4faf7"
+        },
+        {
+          "path": "reference/env_keys.md",
+          "sha": "2735ba69fd8a3525b823b410d54c3ae88c9d5b20"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "41ca079eaf46606b1cdfe80dee2a2e921b10d180"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-bionemo/skills/complexa-setup"
+    },
+    {
+      "id": "NVIDIA/skills@complexa-sweep",
+      "trust": "trusted",
+      "name": "complexa-sweep",
+      "description": "Use this skill whenever the user wants to run a parameter sweep over a Proteina-Complexa design pipeline — cartesian-product hyperparameter scans, Pareto search over generation/reward/evaluation knobs, or any \"compare configurations\" workflow. Trigger phrases include \"sweep beam width\", \"sweep nsteps\", \"hyperparameter sweep\", \"parameter scan\", \"scan beam_width and temperature\", \"compare configurations\", \"find the best generation params\", \"what's the optimal nsteps\", \"Pareto search for binder quality vs wall-clock\", \"complexa sweep\", \"tune Complexa\", \"ablate the reward weights\", \"configs/sweeps\", \"--sweeper\", \"run beam_width.yaml\". This is the only skill that owns sweeper YAML authoring, cartesian-product expansion, and per-config result ranking.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "plugins/nvidia-bionemo/skills/complexa-sweep",
+      "contentHash": "173c9cb2",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha": "95b91d9321d15cd6e691bbd908239fbd02fd8ca5"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "84f36ded9d671ce11a8fc84436f8c3189a31ddbf"
+        },
+        {
+          "path": "reference/CONFIGURATION_GUIDE.md",
+          "sha": "0bcbf6d114c935ef7b2c943b2c9fa56b52a0b6f1"
+        },
+        {
+          "path": "reference/EVALUATION_METRICS.md",
+          "sha": "b8e3686cbe46c85440438971fee47510a8d348e9"
+        },
+        {
+          "path": "reference/INFERENCE.md",
+          "sha": "91ccb24ce069e0c3bafe86a113c74899bb1cc8ac"
+        },
+        {
+          "path": "reference/SEARCH_METADATA.md",
+          "sha": "d770af6925b2516ba9b8e7afee6efbc3cf295443"
+        },
+        {
+          "path": "reference/SWEEP.md",
+          "sha": "6dbf2e8b24d2678d32d3f424bee1f83e23e89044"
+        },
+        {
+          "path": "reference/hardware.md",
+          "sha": "40579c528976e26b2ab66ffc851f1797a3a8eee2"
+        },
+        {
+          "path": "reference/sweep_axes.md",
+          "sha": "693d83878e51656fb3c4afe104fa919328eb8162"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "9cd61b24ca07cb6d51d10c32858a1d6f667cfa0b"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-bionemo/skills/complexa-sweep"
+    },
+    {
+      "id": "NVIDIA/skills@complexa-target",
+      "trust": "trusted",
+      "name": "complexa-target",
+      "description": "Use this skill whenever the user wants to add, register, edit, list, show, or validate a Proteina-Complexa design target for any pipeline — protein binder (default), ligand binder, or AME / enzyme scaffolding. Triggers include \"add a target\", \"define a new target for binder design\", \"register a hotspot\", \"set up a PDL1 binder target\", \"ligand binder pocket\", \"SMILES target\", \"AME task\", \"enzyme motif\", \"M0024_1nzy\", \"complexa target add\", \"complexa target show\", \"configure target X\", \"what targets are available\", \"where do hotspots live\", \"what does target_input mean\", \"chain-spec syntax\", \"binder length range\", or any question about `configs/targets/{,ligand_}targets_dict.yaml` and `configs/design_tasks/ame_dict_v2.yaml`. Also covers `complexa validate target`. This is the only skill that touches the three targets dict files.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "plugins/nvidia-bionemo/skills/complexa-target",
+      "contentHash": "0f52d3bf",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha": "c972857bdd24dd614f1b29e7e4f39583244a2da2"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "39ec9de9bff90e0bc5b0eb5c7be40c81393fae88"
+        },
+        {
+          "path": "reference/target_schema.md",
+          "sha": "fc7766de428a4de389535a71e620faca0f17a8e6"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "e00351b69983678c319ac19e872b167361d6f833"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-bionemo/skills/complexa-target"
+    },
+    {
+      "id": "NVIDIA/skills@cuequivariance-jax",
+      "trust": "trusted",
+      "name": "cuequivariance-jax",
+      "description": "Use when writing or debugging cuEquivariance JAX polynomials, irrep dictionaries, Flax NNX layers, or CPU/CUDA execution and layouts.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "plugins/nvidia-bionemo/skills/cuequivariance-jax",
+      "contentHash": "01294126",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "9712e366ed84f6750dd201ab59d0fe5bf0b672a2"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "fc5437bf982b42f1671c150aa887beac8ce3eac1"
+        },
+        {
+          "path": "evals/challenges.json",
+          "sha": "b0cc9ba9b83e6eaf7c59236f00985515d05134f4"
+        },
+        {
+          "path": "evals/config.yml",
+          "sha": "9133e9c43f5948b9ccd5a05aac24fb06c5120c6e"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "0b326f12c4685d3e9554d037e1675731d1599115"
+        },
+        {
+          "path": "scripts/requirements.txt",
+          "sha": "5ec8d5394f2b408a46ccadb5aac18296db3c6b3a"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "37202aa4c562ec6d80354031b00f80e9fe8cf9cc"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-bionemo/skills/cuequivariance-jax"
+    },
+    {
+      "id": "NVIDIA/skills@cuequivariance-torch",
+      "trust": "trusted",
+      "name": "cuequivariance-torch",
+      "description": "Use when building or debugging cuEquivariance PyTorch tensor products or equivariant GNNs, especially CPU references, layouts, indexing, and gradients.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "plugins/nvidia-bionemo/skills/cuequivariance-torch",
+      "contentHash": "6dd76f8e",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha": "dd03ab842a757a0e91e7bdb50f0b9dd6a14b0a19"
+        },
+        {
+          "path": "evals/challenges.json",
+          "sha": "b94ab69ae36efb888de5554144fb2b1781b61564"
+        },
+        {
+          "path": "evals/config.yml",
+          "sha": "dceb2680f5d9f3597de268c8a411aced9b78988c"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "9e777a5fa23fc4d9e3cb690f64fcb7333b625d82"
+        },
+        {
+          "path": "evals/harbor/dataset.toml",
+          "sha": "c7533a3c0c7f415b6be980a0536e4142fabd3bbb"
+        },
+        {
+          "path": "evals/harbor/torch-001/environment/Dockerfile",
+          "sha": "6181ea467d0cb4f268a1b1f3abe1b2d16c759ca5"
+        },
+        {
+          "path": "evals/harbor/torch-001/instruction.md",
+          "sha": "66b5e4f89ba2768a6f8a5699e1ca39086431bf13"
+        },
+        {
+          "path": "evals/harbor/torch-001/task.toml",
+          "sha": "c0b1a89da18693792bc6aa36fc4ac2675e91ddc6"
+        },
+        {
+          "path": "evals/harbor/torch-002/environment/Dockerfile",
+          "sha": "6181ea467d0cb4f268a1b1f3abe1b2d16c759ca5"
+        },
+        {
+          "path": "evals/harbor/torch-002/instruction.md",
+          "sha": "83e5ee1181d353d12ad32322c4584a3a4bcd1ed5"
+        },
+        {
+          "path": "evals/harbor/torch-002/task.toml",
+          "sha": "769a75b8a371215f6fb812e38cbf01a2333552c0"
+        },
+        {
+          "path": "evals/harbor/torch-003/environment/Dockerfile",
+          "sha": "6181ea467d0cb4f268a1b1f3abe1b2d16c759ca5"
+        },
+        {
+          "path": "evals/harbor/torch-003/instruction.md",
+          "sha": "00433b64814ca7a17b9e415ad5fd73095cc8c066"
+        },
+        {
+          "path": "evals/harbor/torch-003/task.toml",
+          "sha": "d063712279ce518d038a1cf7abbb0a0dcb64c0d8"
+        },
+        {
+          "path": "evals/harbor/torch-004/environment/Dockerfile",
+          "sha": "6181ea467d0cb4f268a1b1f3abe1b2d16c759ca5"
+        },
+        {
+          "path": "evals/harbor/torch-004/instruction.md",
+          "sha": "6c51859a3bed46ccfb45deb1ad10d9b8fbd45171"
+        },
+        {
+          "path": "evals/harbor/torch-004/task.toml",
+          "sha": "67e405bffd8df8fb505a7c45ba8e3bab5d49286f"
+        },
+        {
+          "path": "evals/harbor/torch-005/environment/Dockerfile",
+          "sha": "6181ea467d0cb4f268a1b1f3abe1b2d16c759ca5"
+        },
+        {
+          "path": "evals/harbor/torch-005/instruction.md",
+          "sha": "4bd5943a7a6d25f606d8fb12387513d6217e840b"
+        },
+        {
+          "path": "evals/harbor/torch-005/task.toml",
+          "sha": "2fa5ceb9d4b713c6c42ccd1e8e0ee18fb4664a1c"
+        },
+        {
+          "path": "evals/harbor/torch-006/environment/Dockerfile",
+          "sha": "6181ea467d0cb4f268a1b1f3abe1b2d16c759ca5"
+        },
+        {
+          "path": "evals/harbor/torch-006/instruction.md",
+          "sha": "db13cce7e3dfd49c9c2514449f8afb22de0de898"
+        },
+        {
+          "path": "evals/harbor/torch-006/task.toml",
+          "sha": "e9ab58320c4e4bd5bf1387c1cd33d3f94fa2586e"
+        },
+        {
+          "path": "evals/setup_cpu.sh",
+          "sha": "fd1a28ed4fd621dc1bbaa6d03dd1e6bbee350a38"
+        },
+        {
+          "path": "scripts/requirements.txt",
+          "sha": "90de0a329bf074a61835663bce4b9ee41aa33b45"
+        },
+        {
+          "path": "scripts/torch-cpu-wheels.txt",
+          "sha": "2ee03951660913b74cae0e8afdef6436320126b7"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-bionemo/skills/cuequivariance-torch"
+    },
+    {
+      "id": "NVIDIA/skills@cuequivariance",
+      "trust": "trusted",
+      "name": "cuequivariance",
+      "description": "Use for cuEquivariance group, irrep, layout and backend questions, including independently coded offline mul_ir/ir_mul checks. Define tensor products and NumPy segmented polynomials; consult the matching PyTorch or JAX skill for frontend execution and CPU/GPU selection.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "plugins/nvidia-bionemo/skills/cuequivariance",
+      "contentHash": "b976646a",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "845485ab49ecb1c69b13c08ba8da83b6e940fa63"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "0d19a70bf955b7bdd515344f904fd4a03e662a31"
+        },
+        {
+          "path": "evals/config.yml",
+          "sha": "7c9468f9c2e5872dea9dfb06c54bc4489f0f411a"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "977efc84af6cd2ce7c3cd6d923b1ae7673ca0483"
+        },
+        {
+          "path": "scripts/requirements.txt",
+          "sha": "3a1a557b69fbae06548dad24371d3a1c6b45fa2c"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "b1789a3ac5494f43510659b2f0fde1fee71685a0"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-bionemo/skills/cuequivariance"
+    },
+    {
+      "id": "NVIDIA/skills@cupotential-benchmark",
+      "trust": "trusted",
+      "name": "cupotential-benchmark",
+      "description": "Use whenever a user asks about cuPotential/OpenMM performance or interprets its timing data, including read-only analysis with no GPU run. Covers cold-start versus warm throughput, ns/day, break-even counts, empty test selections and regressions.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "plugins/nvidia-bionemo/skills/cupotential-benchmark",
+      "contentHash": "b4a574d6",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "8059745da6770cc4bca2c51fae4811f8d9014a9d"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "d6c0027def813f15b2cbbee9533fc68f07ef5b80"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "sha": "19eed247538069adf5482b7cb6f3509a6ac555f7"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "1c81c1ad0e74d66cb77a55690577e54d3c9e3c2d"
+        },
+        {
+          "path": "evals/files/benchmark-attempts.json",
+          "sha": "cc93a1486e103e960896f76e38daf14c32ebc4a4"
+        },
+        {
+          "path": "evals/files/benchmark-system.json",
+          "sha": "3d9bce64546b4dfacd7f387a065add3e1155e7ff"
+        },
+        {
+          "path": "evals/files/startup-timings.json",
+          "sha": "3ec8e904393c360df376962a320099e7169c3c84"
+        },
+        {
+          "path": "references/measurement.md",
+          "sha": "9a0625b984c884b2311e6dac2c6be1529c0a2b7b"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "1e2451e7236dda282f51337ff34568c5fb918dea"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-bionemo/skills/cupotential-benchmark",
+      "version": "0.1.0"
+    },
+    {
+      "id": "NVIDIA/skills@cupotential-custom-potentials",
+      "trust": "trusted",
+      "name": "cupotential-custom-potentials",
+      "description": "Use whenever a cuPotential user asks about custom-force support, alchemical parameter derivatives or estimator compatibility, including offline contract reviews. Also covers WCA, LJ-fusion and soft-core expression implementation and validation.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "plugins/nvidia-bionemo/skills/cupotential-custom-potentials",
+      "contentHash": "d9761ab0",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "5c102065a3a4f9d71f0b3afa293bb05b5e0d11d0"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "a9a2a9885666cba4a36557818be22da5307fbf83"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "sha": "83a7a4573e9b80dc072bae3fcaabaca2d5404ba0"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "9dfe36fa9b73ffee0a2ac300354f8a5e3a0552c5"
+        },
+        {
+          "path": "evals/files/derivative-contract.txt",
+          "sha": "5ffb874d771c3af3ba152a20d67e7cffca2cec38"
+        },
+        {
+          "path": "evals/files/fusion-model.json",
+          "sha": "48b2f43f6f86b5abecc60f95f51ed613e8e637e4"
+        },
+        {
+          "path": "evals/files/wca-model.json",
+          "sha": "1d45697e432e6a3918cd08950c6c15ba36d82719"
+        },
+        {
+          "path": "references/potentials.md",
+          "sha": "b1d52e4c2ed1b789195fb6a59fe0d95afd4ae9a6"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "f90725853afeb394e91b9b4adcb3db65b2482b64"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-bionemo/skills/cupotential-custom-potentials",
+      "version": "0.1.0"
+    },
+    {
+      "id": "NVIDIA/skills@cupotential-install",
+      "trust": "trusted",
+      "name": "cupotential-install",
+      "description": "Use whenever a user asks about cuPotential/OpenMM installation, nv_openmm_plugin imports or shared-library loading, including read-only support-report triage. Diagnose the selected interpreter's environment; offline assessment requires no installation or CUDA probe.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "plugins/nvidia-bionemo/skills/cupotential-install",
+      "contentHash": "16ca625e",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "d823918aba73b69acbdb683725a4906cf9dd4a5a"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "684f748b47ea43b5bd94ac180cd51b56b478b1bd"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "sha": "25fd783358cc3dde7689d1b2950c37117d1ea62b"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "defc491a032a9411968c61af858c540f31e4b9e9"
+        },
+        {
+          "path": "evals/files/loader-report.txt",
+          "sha": "f24ddcf984d0a93f17f0296b0bebf3fb42071468"
+        },
+        {
+          "path": "references/environment.md",
+          "sha": "a680184be6c36f4e1196ed1d89f6198e2854508f"
+        },
+        {
+          "path": "scripts/inspect_environment.py",
+          "sha": "2170b22ccd513ec9aa3eac68ba9c2df82ec5fe5d"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "f60607ee2d963c56ba8ebe6cc5640955aaa580be"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-bionemo/skills/cupotential-install",
+      "version": "0.1.0"
+    },
+    {
+      "id": "NVIDIA/skills@cupotential-openmm",
+      "trust": "trusted",
+      "name": "cupotential-openmm",
+      "description": "Use whenever a user asks to adapt an OpenMM simulation to cuPotential, including offline force-only conversion plans and checkpoint-validation plans. Preserve the force field, integrator, seeds and simulation settings; distinguish plans from executed NVT/NPT work.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "plugins/nvidia-bionemo/skills/cupotential-openmm",
+      "contentHash": "76249637",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "a72d98a6f2dcf6ae7460f1b5ace34efb7ea1bad2"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "9421fb85f095ffacb3bc8ea988579591289ffeef"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "sha": "4c29796e7268d97f688e378e079a32eeb2c49a02"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "31c9ccfa1ced55b368c96f274651b36357d376e7"
+        },
+        {
+          "path": "evals/files/system.json",
+          "sha": "9bebf2326476f3b1e6eccf491eb32e34e1172680"
+        },
+        {
+          "path": "references/simulation.md",
+          "sha": "5fc82fae8783355ccad23e2c5e1c114d2ca6e904"
+        },
+        {
+          "path": "scripts/run_cpu_reference.py",
+          "sha": "f814ac73e56207e12a7f5773cb5293a192dd2d21"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "29ef94ce4326dae7677788016ee73ee9b02420af"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-bionemo/skills/cupotential-openmm",
+      "version": "0.1.0"
+    },
+    {
+      "id": "NVIDIA/skills@cupotential-validate",
+      "trust": "trusted",
+      "name": "cupotential-validate",
+      "description": "Use whenever cuPotential/OpenMM energy or force results need checking, including read-only saved-array audits, model mismatches, finite differences and energy drift. Route simulation force-conversion plans to cupotential-openmm.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "plugins/nvidia-bionemo/skills/cupotential-validate",
+      "contentHash": "bf8e6d82",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "ddc938bd8ad02fa942c0c937f95800a28ae4f25a"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "ad0e3e8a24db8935d2c14f9ad7355cf9c487a507"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "sha": "e7dc39facfc73d233afd2eb5b56a4ab252c5c9e0"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "4962f90be18d1b83364aa64afa63851bf85a930b"
+        },
+        {
+          "path": "evals/files/different-box.json",
+          "sha": "e3f6f51e0f3257f6e0193ba23ee2b215600a7dbb"
+        },
+        {
+          "path": "evals/files/exception-comparison.json",
+          "sha": "1d845dde00f1033effe8e37503ed2cf9767d6548"
+        },
+        {
+          "path": "evals/files/nonfinite.json",
+          "sha": "245869ec5d7232f0867d416676aefa1cc28235ca"
+        },
+        {
+          "path": "evals/files/reference-refinement.json",
+          "sha": "bdf90c8f70dfd720a560442e9859867940b9bfde"
+        },
+        {
+          "path": "evals/files/reference.json",
+          "sha": "53d534ab0b2241f7181ea31a42c7fc72e59a86fc"
+        },
+        {
+          "path": "evals/files/zero-reference.json",
+          "sha": "2a3062db74e497c6832182874bd8ff9d5520cffb"
+        },
+        {
+          "path": "references/protocols.md",
+          "sha": "200841a691e8fea5e6ed3e1b69d73549ce0039af"
+        },
+        {
+          "path": "scripts/compare_snapshots.py",
+          "sha": "042627410aa964907173c7024c9e435260730784"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "17f05d4d93585a23aa6bd783b2808392f47c0e96"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-bionemo/skills/cupotential-validate",
+      "version": "0.1.0"
+    },
+    {
+      "id": "NVIDIA/skills@diffdock-nim",
+      "trust": "trusted",
+      "name": "diffdock-nim",
+      "description": "Run DiffDock molecular docking via NVIDIA NIM to predict small-molecule binding poses against protein targets. Use for DiffDock, molecular docking, ligand docking, blind docking, SMILES or SDF ligands, ranked poses, confidence scores, hosted NVIDIA API, or local Docker deployment.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "plugins/nvidia-bionemo/skills/diffdock-nim",
+      "contentHash": "52b4cc1d",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "47d16c476f803cfc10401fe1ad76aa73b6efd8f8"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "1a9c6397844879fc212daa56506f6bf58c8de8bf"
+        },
+        {
+          "path": "config/skillspector-baseline.yml",
+          "sha": "a822d63d978767135c72e78a3b771ee3f248b14b"
+        },
+        {
+          "path": "evals/config.yml",
+          "sha": "88faf1373df10a08e264ba462e1da9f4c7d94c8d"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "930ab12c81e9cf289b97406a80add59c66106803"
+        },
+        {
+          "path": "evals/files/protein.pdb",
+          "sha": "88b863c5f93f3b9138cce2e8f270259e89366147"
+        },
+        {
+          "path": "evals/trigger_evals.json",
+          "sha": "3c0ae92ba2ad8f12075c6900ca2adc894935cd89"
+        },
+        {
+          "path": "references/api.md",
+          "sha": "11e75bdae99e19ccfda9723f82bff77430e4ea14"
+        },
+        {
+          "path": "references/examples.md",
+          "sha": "8191d2958aa88e116067de4a783e1381e8d891b9"
+        },
+        {
+          "path": "references/parameters.md",
+          "sha": "f813573e687746e73e1f97350e6be3ebea1e0975"
+        },
+        {
+          "path": "references/science.md",
+          "sha": "1438f897dd9f6e4920479c63247b20dc3d3206f2"
+        },
+        {
+          "path": "references/validation.md",
+          "sha": "fe6f8d7b06008f4d37597e3179df1ea991c0410c"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "97fc2b1eb913ca114c2cbf2835cc0cbba8a1ef21"
+        },
+        {
+          "path": "skill.oms.sig",
+          "sha": "fb9992faebe1986209e45240d85b9996d7c7425d"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-bionemo/skills/diffdock-nim"
+    },
+    {
+      "id": "NVIDIA/skills@drug-discovery-pipeline",
+      "trust": "trusted",
+      "name": "drug-discovery-pipeline",
+      "description": "Use when a user wants to discover new drug-like molecules, dock a shortlist to a protein and rank binding affinity, including plan-only requests. Orchestrate GenMol → DiffDock → Boltz2, preserving filtering, budgets and missing-target handoffs. Use individual NIM skills for one service alone.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "plugins/nvidia-bionemo/skills/drug-discovery-pipeline",
+      "contentHash": "759fa94a",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "b5107d7112fd6268971944e8a79a8f3cfeba0e4a"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "04ea08e51f3d60fe71fdd9226ac58bde66a55b19"
+        },
+        {
+          "path": "evals/config.yml",
+          "sha": "88faf1373df10a08e264ba462e1da9f4c7d94c8d"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "1097f6ff5653aaed499f136753dbe9cbdfafe3c7"
+        },
+        {
+          "path": "evals/files/egfr.pdb",
+          "sha": "88b863c5f93f3b9138cce2e8f270259e89366147"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "f2fa80ff6d0f39392f5df71ad2bd6312753d7a4e"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-bionemo/skills/drug-discovery-pipeline"
+    },
+    {
+      "id": "NVIDIA/skills@evo2-nim",
+      "trust": "trusted",
+      "name": "evo2-nim",
+      "description": "Generate and analyze DNA sequences using NVIDIA's Evo 2 BioNeMo NIM microservice. Use for Evo2/Evo 2, DNA generation, genomic sequence generation, hosted generation, local Docker deployment, local forward passes, layer outputs, logits, sampled probabilities, and BioNeMo NIM workflows.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "plugins/nvidia-bionemo/skills/evo2-nim",
+      "contentHash": "f2614e8a",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "fc3e2fc32d54aaea873949b96f528a4c7187e82c"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "3a6912cc31b595bf328aafe26d2ac5761318ac5d"
+        },
+        {
+          "path": "config/skillspector-baseline.yml",
+          "sha": "c33b42790dce945b8339eca644a29c248c48169d"
+        },
+        {
+          "path": "evals/config.yml",
+          "sha": "88faf1373df10a08e264ba462e1da9f4c7d94c8d"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "81c471410dfe648c449677ce97dfc8fcf8619205"
+        },
+        {
+          "path": "evals/trigger_evals.json",
+          "sha": "00f33c86519a007dc81da283ef67f5ea86bfb4c4"
+        },
+        {
+          "path": "references/api.md",
+          "sha": "091ef22d6f614c8a6b2bbfc24ed0f575963e6ffa"
+        },
+        {
+          "path": "references/examples.md",
+          "sha": "fb44fb0c194da4f8890ddcd0dc86c714acac5662"
+        },
+        {
+          "path": "references/parameters.md",
+          "sha": "4df20c2233cb8648cdf11347edb270d8e004d219"
+        },
+        {
+          "path": "references/science.md",
+          "sha": "89df05db2dce516c674e20d395365435b970d1ab"
+        },
+        {
+          "path": "references/validation.md",
+          "sha": "55dbd0bc3e79a2e3f1adb5a789bf564c2f8d6ddf"
+        },
+        {
+          "path": "scripts/generate.py",
+          "sha": "85d0f5159f000a1691351d5f22b383a5d24544f0"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "9efd07fe6ca34613caee6475a90611b1c7bdb46a"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-bionemo/skills/evo2-nim"
+    },
+    {
+      "id": "NVIDIA/skills@genmol-nim",
+      "trust": "trusted",
+      "name": "genmol-nim",
+      "description": "Generate novel drug-like molecules using the GenMol NIM microservice. Use for de novo generation, scaffold decoration, motif extension, lead optimization, SAFE notation, QED or LogP ranking, hosted NVIDIA API calls, or local Docker deployment. GenMol takes SAFE notation in the smiles field, not ordinary SMILES.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "plugins/nvidia-bionemo/skills/genmol-nim",
+      "contentHash": "67ba7c2e",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "35a21dc77aebdf3be52764588ba2da592a05962b"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "f0aaa591093772b97fe582c529f80f40aedd1350"
+        },
+        {
+          "path": "config/skillspector-baseline.yml",
+          "sha": "253fa518c6823ee8074cb2eccc6198ef3f5836b8"
+        },
+        {
+          "path": "evals/config.yml",
+          "sha": "88faf1373df10a08e264ba462e1da9f4c7d94c8d"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "ac9e5998421b025a995288152714711862bcd9d7"
+        },
+        {
+          "path": "evals/trigger_evals.json",
+          "sha": "c2d4f826c608da6ef78b5c887680bd3651be0b7d"
+        },
+        {
+          "path": "references/api.md",
+          "sha": "04d76c099986d4165436482d9f2c42638a292264"
+        },
+        {
+          "path": "references/examples.md",
+          "sha": "75d7ce7e0a5e9c8ab2ad9482a1b3fc7a2ce13fb2"
+        },
+        {
+          "path": "references/parameters.md",
+          "sha": "1e09f7f3a7c88b6ee4ae5a6a200178b8eccc6e82"
+        },
+        {
+          "path": "references/science.md",
+          "sha": "2af481fcd33dc90619aab226f8ede827357e3476"
+        },
+        {
+          "path": "references/validation.md",
+          "sha": "786dd6ed50a5b1f79356f4c0fbc649e8408c2e0b"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "f096d8b234e8a9b208dddd281f04f9ed763750e3"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-bionemo/skills/genmol-nim"
+    },
+    {
+      "id": "NVIDIA/skills@genomics-workflow-acceleration",
+      "trust": "trusted",
+      "name": "genomics-workflow-acceleration",
+      "description": "Use whenever a user wants to audit or accelerate an existing genomics workflow with Parabricks, including report-only CPU-to-GPU stage mapping and timing bounds. Propose optional GPU branches and compare outputs, with acceleration default off. Individual pbrun command templates use parabricks.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "plugins/nvidia-bionemo/skills/genomics-workflow-acceleration",
+      "contentHash": "8f3a8caa",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "0e8efd636f253b9a947319721120e31495a108fb"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "e080e19c49da1180344734836e4df2f6c362d5eb"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "dcf58bbda332f9ba549d5f7b047e460233366e68"
+        },
+        {
+          "path": "references/comparison-checklist.md",
+          "sha": "e664b2a5b2ae5386e7c639017dae67ca30561d32"
+        },
+        {
+          "path": "references/nf-core-parabricks-map.md",
+          "sha": "469df68d5a2573ecdc93013e42613e4f6ac6b5c0"
+        },
+        {
+          "path": "references/parabricks-runtime-readiness.md",
+          "sha": "4a64a013517fdcedcb295ab200e0d5d8c491231f"
+        },
+        {
+          "path": "references/parabricks-tool-map.md",
+          "sha": "76e75d9a859c191dda2bd3f14a5a7b1cb08048ef"
+        },
+        {
+          "path": "references/step-consolidation.md",
+          "sha": "8f8cb2caf59beccc3e571e996d08ec1c9632abeb"
+        },
+        {
+          "path": "references/workflow-frameworks.md",
+          "sha": "40a6828b6a048de0617851f861385892ea1e0374"
+        },
+        {
+          "path": "references/workflow-layout.md",
+          "sha": "a400be0953ae65e5e0c52081baa3b69902859d85"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "a3ffbde750fea87e385f4e370147295486d21c2b"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-bionemo/skills/genomics-workflow-acceleration",
+      "version": "1.1.0"
+    },
+    {
+      "id": "NVIDIA/skills@kermt-add-cmim-pretrain",
+      "trust": "trusted",
+      "name": "kermt-add-cmim-pretrain",
+      "description": "Convert a grover_base checkpoint (encoder-only or encoder + vocab heads) into a hybrid checkpoint by adding a randomly-initialized cMIM decoder + latent_dist, then continue pretraining on the user's corpus as hybrid (vocab + contrast). Effectively kermt-continue-pretrain with a one-time ckpt-conversion step prepended.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "plugins/nvidia-bionemo/skills/kermt-add-cmim-pretrain",
+      "contentHash": "f952f265",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha": "69b96a81b7b664e1fc31dd64064cfc2889dd6bac"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "e45a6a7955a1a37a46b064fcedbf1257fb52cc1a"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "c25a69849ac6ca1795d76e8854636bc996778322"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-bionemo/skills/kermt-add-cmim-pretrain"
+    },
+    {
+      "id": "NVIDIA/skills@kermt-continue-pretrain",
+      "trust": "trusted",
+      "name": "kermt-continue-pretrain",
+      "description": "Continue pretraining from an existing KERMT checkpoint. The skill validates the user's checkpoint and pretrain CSV, prepares the data into shard/vocab/features form, then launches pretrain_ddp.py inside the kermt container (detached for long runs). Auto-dispatches `--pretrain_mode` based on the checkpoint type (grover_base vocab-only, cmim, or hybrid).",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "plugins/nvidia-bionemo/skills/kermt-continue-pretrain",
+      "contentHash": "f8f19aa3",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha": "735507605708c544e85ca94e52eca035be4e5dc4"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "c91d23ac146a1e6fe490112866ec38214c392eae"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "50489db5df661c5e0f0bbc2f91cc29694c60df28"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-bionemo/skills/kermt-continue-pretrain"
+    },
+    {
+      "id": "NVIDIA/skills@kermt-embed",
+      "trust": "trusted",
+      "name": "kermt-embed",
+      "description": "Plan or run molecular embedding extraction from an encoder-bearing KERMT checkpoint. Use for offline CSV/checkpoint-report audits, clean-only preparation plans and per-readout embeddings from grover_base, cmim, hybrid or finetuned checkpoints.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "plugins/nvidia-bionemo/skills/kermt-embed",
+      "contentHash": "0b52400e",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha": "ba8b91c1ad6bfafd2093745ebf26ddc62a865974"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "7f740952da2e2cf01526dd991d23ceade2eb43f8"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "38be64d7c47e668aab8b4fd247d97ca834c00620"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-bionemo/skills/kermt-embed"
+    },
+    {
+      "id": "NVIDIA/skills@kermt-finetune",
+      "trust": "trusted",
+      "name": "kermt-finetune",
+      "description": "Finetune a pretrained KERMT encoder on a labeled CSV. The skill validates the input checkpoint (must be a pretrain ckpt — grover_base / cmim / hybrid), validates the labeled CSV, prepares the data (clean + features + optional split), then launches main.py finetune inside the kermt container (detached for hours-scale runs). Hyperparameters come from agent/config/defaults_finetune.json with per-flag CLI override.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "plugins/nvidia-bionemo/skills/kermt-finetune",
+      "contentHash": "1ee0237e",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha": "9850096cdb9261efa3e5a0f97fc11cf07aafabfd"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "e285e1324a23958406f89c974e5c3136b6ca1039"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "a9db2f8762cf962084c59695529981d05ec33ac0"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-bionemo/skills/kermt-finetune"
+    },
+    {
+      "id": "NVIDIA/skills@kermt-infer",
+      "trust": "trusted",
+      "name": "kermt-infer",
+      "description": "Assess KERMT checkpoint compatibility or run trained property predictions on a SMILES CSV. Use for encoder-only checkpoint blockers, report-only go/no-go assessments and finetuned inference; property prediction requires compatible task FFN heads.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "plugins/nvidia-bionemo/skills/kermt-infer",
+      "contentHash": "a8ba3c2b",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha": "799556295a0e0a04e435de7750cdba2d41379458"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "5eb16b83517c283fe10f6a99cecaa667ed63c496"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "443f191e8990485fc865c3fa0e660f53a2f99a08"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-bionemo/skills/kermt-infer"
+    },
+    {
+      "id": "NVIDIA/skills@kermt-monitor",
+      "trust": "trusted",
+      "name": "kermt-monitor",
+      "description": "Check progress for a detached KERMT run (pretrain, finetune, or any kermt_run_detached invocation). Reads run.json, queries docker for container state, tails the pretrain/finetune log, and parses progress lines (epoch, step, val loss).",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "plugins/nvidia-bionemo/skills/kermt-monitor",
+      "contentHash": "73bf10dd",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha": "9adea8bb48d3895bf1321b1c6a163f35d2ace824"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "48a6bd8848c169bcadcae5b4045b72232921a7fd"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "84e12f12fd64843cb747f89b2189ab85b5ec09c4"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-bionemo/skills/kermt-monitor"
+    },
+    {
+      "id": "NVIDIA/skills@kermt-pretrain-scratch",
+      "trust": "trusted",
+      "name": "kermt-pretrain-scratch",
+      "description": "Pretrain a fresh KERMT model from scratch on a user-provided corpus. Builds a new vocabulary from the corpus, instantiates the model architecture from defaults, and launches pretrain_ddp.py inside the kermt container (detached for long runs). Unlike kermt-continue-pretrain, no starting checkpoint is loaded — the model is randomly initialized.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "plugins/nvidia-bionemo/skills/kermt-pretrain-scratch",
+      "contentHash": "13bffc51",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha": "c0b3509b13307d379ccbdfa42389e11ed5e6a904"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "6e2fe1b57806171a009cf4b2a67785ac9971e8ab"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "46705812559c3c458491c500580564d5f3e3bad8"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-bionemo/skills/kermt-pretrain-scratch"
+    },
+    {
+      "id": "NVIDIA/skills@kermt-setup",
+      "trust": "trusted",
+      "name": "kermt-setup",
+      "description": "Bootstrap the KERMT agent environment — verify host docker + nvidia-container-toolkit, build the kermt:latest image from the repo's Dockerfile if it doesn't yet exist, and run a GPU smoke test inside the container. Every other kermt-* skill depends on this; invoke it first.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "plugins/nvidia-bionemo/skills/kermt-setup",
+      "contentHash": "b6cae729",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha": "2649eb5efb3b327e9eb1282ea6ad68dff3fc37a2"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "75d57684ef6efb77bc11a70cf82a043050acc644"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "076d32382d159100590ef15e9ad0a9468540d762"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-bionemo/skills/kermt-setup"
+    },
+    {
+      "id": "NVIDIA/skills@molmim-nim",
+      "trust": "trusted",
+      "name": "molmim-nim",
+      "description": "Use this skill for MolMIM, NVIDIA's BioNeMo NIM microservice for small-molecule latent-space generation and optimization. Invoke for MolMIM, molecular embeddings, hidden states, latent decoding, sampling around a seed SMILES, CMA-ES guided molecule generation, QED or plogP optimization, hosted NVIDIA API calls, or local Docker deployment.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "plugins/nvidia-bionemo/skills/molmim-nim",
+      "contentHash": "2c8451fa",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "8fbc91ff2ed72e77c5ed012b8837a80dd4f46e0d"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "8ce6e5402a019a285815ce92b5a5b63d690f1061"
+        },
+        {
+          "path": "config/skillspector-baseline.yml",
+          "sha": "96c67a4b438fe66f1cbc675f43014655fb115de5"
+        },
+        {
+          "path": "evals/config.yml",
+          "sha": "88faf1373df10a08e264ba462e1da9f4c7d94c8d"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "b0c8201ce772b3ca4156e2c83a104ef289337e68"
+        },
+        {
+          "path": "evals/trigger_evals.json",
+          "sha": "1e67e14b55b5c6c567961db302cbf7c10f3a7977"
+        },
+        {
+          "path": "references/api.md",
+          "sha": "3b57f7e4296ddcb1fdd816aa1247d9a811001840"
+        },
+        {
+          "path": "references/examples.md",
+          "sha": "5ac8c3e2e694523026e08a2373783236ddd27b43"
+        },
+        {
+          "path": "references/parameters.md",
+          "sha": "8bf7730900a3664eab168480b6ec370e6828f8c5"
+        },
+        {
+          "path": "references/science.md",
+          "sha": "0877901e7cac5715eb2bb3fc5bf9e8a531586052"
+        },
+        {
+          "path": "references/validation.md",
+          "sha": "52db2056de1e42fd840fe87b79411387ca9613d6"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "f9ed01d5429b985c20e0e68168d945bcc7b79f31"
+        },
+        {
+          "path": "skill.oms.sig",
+          "sha": "b8e1c58421c9d7e6552c346f920e5af9ed864eb4"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-bionemo/skills/molmim-nim"
+    },
+    {
+      "id": "NVIDIA/skills@msa-search-nim",
+      "trust": "trusted",
+      "name": "msa-search-nim",
+      "description": "Generate multiple sequence alignments (MSAs) for protein sequences using the ColabFold MSA-Search NIM. Use for homolog search, UniRef30/ColabFold env searches, A3M or FASTA alignments, paired MSA search for complexes, PDB70 structural templates, hosted NVIDIA API calls, or local Docker deployment. For local deployment, download the databases in parallel with aria2c and launch via NIM_MODEL_NAME (the recommended default fast path, ~14 min vs over 80 min for the built-in downloader); a plain docker run uses the slow built-in downloader.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "plugins/nvidia-bionemo/skills/msa-search-nim",
+      "contentHash": "3d2876e2",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "65887959812f55a0f79bfd4b2b424154d2eb82f7"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "efa9ef44d297ad544c6e371fbb1d4b9186bca312"
+        },
+        {
+          "path": "config/skillspector-baseline.yml",
+          "sha": "c575fb87fab333f6e225b152f4b201764e65e746"
+        },
+        {
+          "path": "evals/config.yml",
+          "sha": "88faf1373df10a08e264ba462e1da9f4c7d94c8d"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "442b83c7a7f85448d8ca5671617bd4c8b2faaf0f"
+        },
+        {
+          "path": "evals/trigger_evals.json",
+          "sha": "9b334e26acfa5a3ab8f7d95d795a91114ffcac06"
+        },
+        {
+          "path": "references/api.md",
+          "sha": "4aca3789db000f1eff78d2bdd153bc4363a6f3e1"
+        },
+        {
+          "path": "references/examples.md",
+          "sha": "18a27025934b26b18b525b16a6cd870395cdd487"
+        },
+        {
+          "path": "references/parameters.md",
+          "sha": "dc02a046601a49f67377be4ef0bb436fd059bce7"
+        },
+        {
+          "path": "references/science.md",
+          "sha": "5d5d16c3501145c3d24e9c1dacc0b92e020b65c4"
+        },
+        {
+          "path": "references/validation.md",
+          "sha": "06d62b08b64f7e14ac9eedb76d748c939c479c7f"
+        },
+        {
+          "path": "scripts/hosted_search.py",
+          "sha": "c05c3e8d9e1a24029172b46634f564dabe00acb8"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "88f7d61d4c019c0a34916f33cfca58e659e388a6"
+        },
+        {
+          "path": "tests/test_hosted_search.py",
+          "sha": "9d41b1aab94d37048cef893d18b14af09aeb8a9d"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-bionemo/skills/msa-search-nim"
+    },
+    {
+      "id": "NVIDIA/skills@msa-structure-prediction-pipeline",
+      "trust": "trusted",
+      "name": "msa-structure-prediction-pipeline",
+      "description": "Plan or run MSA-Search → OpenFold3 structure prediction, including sequence validation and A3M-to-folding handoff checks without service execution. Use for the combined homology-search and folding workflow; use an individual NIM skill for a request involving only that service.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "plugins/nvidia-bionemo/skills/msa-structure-prediction-pipeline",
+      "contentHash": "693c9904",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "f737f39e53d55f1b32e321070f4e92b3977459cf"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "5f465609176c8e05ddd5443f2d32ee31abc31d00"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "60ce107bd313ef443e96d4c896c14e53b7235f54"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "337fa20775e30e7a374feadb64072122891a3317"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-bionemo/skills/msa-structure-prediction-pipeline"
+    },
+    {
+      "id": "NVIDIA/skills@nvmolkit-usage",
+      "trust": "trusted",
+      "name": "nvmolkit-usage",
+      "description": "Use when writing or debugging nvMolKit Python code for GPU-accelerated RDKit fingerprints, similarity, conformers, clustering, and molecular searches.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "plugins/nvidia-bionemo/skills/nvmolkit-usage",
+      "contentHash": "39f35ad4",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "600671e964a6febbf73616c0d4c31a432960851b"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "20339a09e80eb0fbd82e3b6cc8ba72a154a050ac"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "ab19963204b148f75f14bc11cf0a0ee73a5e8a5e"
+        },
+        {
+          "path": "evals/trigger_evals.json",
+          "sha": "0741947020183c33848bede9f576b9dc3dfee993"
+        },
+        {
+          "path": "references/advanced-usage.md",
+          "sha": "caff65f2ed3dc8015726e1d8b993cf6f4abee5c8"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "cf39425a3c9d28a6bb40376d5be7f80f8edb5551"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-bionemo/skills/nvmolkit-usage"
+    },
+    {
+      "id": "NVIDIA/skills@openfold2-nim",
+      "trust": "trusted",
+      "name": "openfold2-nim",
+      "description": "Use this skill for OpenFold2, NVIDIA's BioNeMo NIM microservice for monomer protein structure prediction. Invoke whenever the user mentions OpenFold2, AlphaFold2-like monomer folding, protein sequence-to-structure prediction, A3M MSAs, mmCIF templates, hosted NVIDIA API calls, or local Docker deployment.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "plugins/nvidia-bionemo/skills/openfold2-nim",
+      "contentHash": "3c1b3d11",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "23f9cdee773bce2b973e16a048434f655624e4a9"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "53dbd09cb2efbfc97d524fc0801b83bc53587d97"
+        },
+        {
+          "path": "config/skillspector-baseline.yml",
+          "sha": "46b7a492132cfbc744684d4c9ac9bea968c91e3c"
+        },
+        {
+          "path": "evals/config.yml",
+          "sha": "88faf1373df10a08e264ba462e1da9f4c7d94c8d"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "7fb6d3e8d8132dd3455399d68ddaab98aa58d7de"
+        },
+        {
+          "path": "evals/trigger_evals.json",
+          "sha": "4a41346260c3bbfc41ed5992426d7f95cf0830e9"
+        },
+        {
+          "path": "references/api.md",
+          "sha": "fb2f881df1bd659c8ee358cc54e3f3865f7ffb06"
+        },
+        {
+          "path": "references/examples.md",
+          "sha": "e417463466932c6c20d3953e7ca2c8296b65a5d3"
+        },
+        {
+          "path": "references/parameters.md",
+          "sha": "fcabe6d164fb7f4265ee3b1094969d8bd27552c9"
+        },
+        {
+          "path": "references/science.md",
+          "sha": "25b282278d2a4c4e3f16fc175e43fa773f755d80"
+        },
+        {
+          "path": "references/validation.md",
+          "sha": "c8172c7f05cbecc723e9345c4912ee94f7c1fff1"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "06b25ca037cb71c1e6ab5cd6bfe5a0c2c5567705"
+        },
+        {
+          "path": "skill.oms.sig",
+          "sha": "12ba6b1ad9a7f48a1c1d3357822aeac6ecfb2a7b"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-bionemo/skills/openfold2-nim"
+    },
+    {
+      "id": "NVIDIA/skills@openfold3-nim",
+      "trust": "trusted",
+      "name": "openfold3-nim",
+      "description": "Use this skill for OpenFold3, NVIDIA's BioNeMo NIM microservice for biomolecular structure prediction. Invoke whenever the user mentions OpenFold3 or needs protein, protein-ligand, protein-DNA/RNA, or multi-chain complex prediction with the hosted NVIDIA API or local Docker NIM. Covers endpoint choice, auth, request payloads, output artifacts, confidence scores, and local container setup.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "plugins/nvidia-bionemo/skills/openfold3-nim",
+      "contentHash": "c496ab77",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "358c26d9f593f5f3f35700d439903fe8e0aef717"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "4b2e1c07277c69cacc80058d8909abf25e44628c"
+        },
+        {
+          "path": "config/skillspector-baseline.yml",
+          "sha": "db5e7b3a7b58284cf5b44be317d284224c10937f"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "f0c5e6214ebe55b9a98a0496cb317c306c670a17"
+        },
+        {
+          "path": "evals/trigger_evals.json",
+          "sha": "58c7c5e7d473e6dca840ae0d3f94aad41c73cec8"
+        },
+        {
+          "path": "references/api.md",
+          "sha": "cd050c72bac576c647867a829271c5d399ceca7d"
+        },
+        {
+          "path": "references/examples.md",
+          "sha": "d9e1dc6591d04eea711e397c384658cdb8ec90fe"
+        },
+        {
+          "path": "references/parameters.md",
+          "sha": "b93bd70a022230e81fa607fc1f1c0972c82a1fa1"
+        },
+        {
+          "path": "references/science.md",
+          "sha": "df8c2c775050983d64b781bdbed37e0ab812dd0b"
+        },
+        {
+          "path": "references/validation.md",
+          "sha": "79cfac46ae63ee6dd5ef1bf2b48957ac66a7bd53"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "86241672a446373cd53296f3ccc5b619f75b9573"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-bionemo/skills/openfold3-nim"
+    },
+    {
+      "id": "NVIDIA/skills@parabricks",
+      "trust": "trusted",
+      "name": "parabricks",
+      "description": "Prepare Parabricks pbrun DNA/RNA commands, including offline RNA-seq Docker templates, STAR option translation and runtime checks. Use for individual tools and planning-only requests; whole-workflow audits use genomics-workflow-acceleration.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "plugins/nvidia-bionemo/skills/parabricks",
+      "contentHash": "a60c802b",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "5e7a0d7f60b94a3f405cebeeedb2bbf0650438e9"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "5cd3ba98280bd1a40f5fa1c6c7b83800822bd008"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "55ca38ee4b7914a1b47a0bc40a8289e7db39ec53"
+        },
+        {
+          "path": "evals/files/rna-batch.json",
+          "sha": "1a178b4d72ceebacb2287b1ab6f7aaa82bebf236"
+        },
+        {
+          "path": "evals/files/rna-contracts.json",
+          "sha": "79cd5feb1dac3b9df411029c7f8d3fbed89fffad"
+        },
+        {
+          "path": "references/command-conventions.md",
+          "sha": "0d69b46b303b1913fa5063d0ea533f974d306cae"
+        },
+        {
+          "path": "references/minimap2-controls.md",
+          "sha": "9d8c73dc75146f2563819fbaef80bd44ebcfd518"
+        },
+        {
+          "path": "references/pbrun-applybqsr.md",
+          "sha": "179fd1728489a5d83035b9609fbe2d4c86f565e1"
+        },
+        {
+          "path": "references/pbrun-bam2fq.md",
+          "sha": "b66525d122d28a0dfe3297bd033c9412bc70fb7b"
+        },
+        {
+          "path": "references/pbrun-bammetrics.md",
+          "sha": "fb1a0e6f9627e09ab206d68a76e646b6f0f2159e"
+        },
+        {
+          "path": "references/pbrun-bamsort.md",
+          "sha": "bdd67823d805e7304f86f6661df299a5301e956f"
+        },
+        {
+          "path": "references/pbrun-bqsr.md",
+          "sha": "a8b74e6619ebf69bc50bbbb9a752125ad57f48d4"
+        },
+        {
+          "path": "references/pbrun-collectmultiplemetrics.md",
+          "sha": "ab53f92748cd7ee6eb436965882d95c12a5f9783"
+        },
+        {
+          "path": "references/pbrun-dbsnp.md",
+          "sha": "8190909b120e1c8db0bd49ad41dfba667314a122"
+        },
+        {
+          "path": "references/pbrun-deepsomatic.md",
+          "sha": "6852d3f46fdbfb4ce9dc3364ac664177d0338f8b"
+        },
+        {
+          "path": "references/pbrun-deepvariant.md",
+          "sha": "e659902f820c7df3d268a8f3c071e0cfef03f1a1"
+        },
+        {
+          "path": "references/pbrun-deepvariant_germline.md",
+          "sha": "dade383c5a0cb8e9fcdf591fa1e1cb81f4205fe2"
+        },
+        {
+          "path": "references/pbrun-fq2bam.md",
+          "sha": "1072d7c6778d37a608dcfd003d5031e0f36849be"
+        },
+        {
+          "path": "references/pbrun-fq2bam_meth.md",
+          "sha": "ad8798c0c9c00250f79e0aaed73318228c8f3fdc"
+        },
+        {
+          "path": "references/pbrun-genotypegvcf.md",
+          "sha": "15fbd47a92e6539459ed5b0b6a4a4cdc7e1403b9"
+        },
+        {
+          "path": "references/pbrun-germline.md",
+          "sha": "c5234371f7369bb0de832d2399ebb940c2d3882d"
+        },
+        {
+          "path": "references/pbrun-giraffe.md",
+          "sha": "be70182de5ee738ae1fc5ecff42d99c8dbd6c136"
+        },
+        {
+          "path": "references/pbrun-haplotypecaller.md",
+          "sha": "a1656028d5f2275bd583a899a11665fb3a455a43"
+        },
+        {
+          "path": "references/pbrun-indexgvcf.md",
+          "sha": "bb228ea74093e0bf49815a0b7b4d8c55a08c2b40"
+        },
+        {
+          "path": "references/pbrun-markdup.md",
+          "sha": "c325aec2b329795fab3143ee7dca8af2afb8b046"
+        },
+        {
+          "path": "references/pbrun-minimap2.md",
+          "sha": "daf635a5447d041cfdf87f109b445d2c67dd374e"
+        },
+        {
+          "path": "references/pbrun-mutectcaller.md",
+          "sha": "d6963d2fdfa7d183b2a3e46e171a33402e0911f7"
+        },
+        {
+          "path": "references/pbrun-ont_germline.md",
+          "sha": "4205ec57c260b0ebee4aff29e8b412f1b94ed47f"
+        },
+        {
+          "path": "references/pbrun-pacbio_germline.md",
+          "sha": "5f423954a3de358eee0fb1247a36232779b3fea0"
+        },
+        {
+          "path": "references/pbrun-pangenome_aware_deepvariant.md",
+          "sha": "5b3d9c817b73e3729fa6aad13ecf26b4a06a4977"
+        },
+        {
+          "path": "references/pbrun-pangenome_germline.md",
+          "sha": "3ac6412718094d2c2de5d17d0ec048ee5074c0d6"
+        },
+        {
+          "path": "references/pbrun-postpon.md",
+          "sha": "9e9d7dfbfad64eb23dccf26eb3218d5bfef21d87"
+        },
+        {
+          "path": "references/pbrun-prepon.md",
+          "sha": "e72980fff0ddb0ce676575cbe64ae2ec3ff53c12"
+        },
+        {
+          "path": "references/pbrun-rna_fq2bam.md",
+          "sha": "c6d9f48342474b383a48a9803dc4023e27c558f3"
+        },
+        {
+          "path": "references/pbrun-somatic.md",
+          "sha": "80b92cb25c1b2c3b3105a986d553bdf9f584e084"
+        },
+        {
+          "path": "references/pbrun-starfusion.md",
+          "sha": "ddf1b8d514bb14127c61f3736c609fbcc85e7e3c"
+        },
+        {
+          "path": "references/performance.md",
+          "sha": "40d531345c60b2ae2dfd74a3fe27b10841b0fe6b"
+        },
+        {
+          "path": "references/rna-translation.md",
+          "sha": "558a331935fc62755eddb237c392001880fb97ed"
+        },
+        {
+          "path": "references/runtime-environment.md",
+          "sha": "508e1e409e707e708db00a3a1de84dc511748379"
+        },
+        {
+          "path": "references/shared-options.md",
+          "sha": "1e63ceb304869756a6f6f03383bb20220b7acb74"
+        },
+        {
+          "path": "references/tool-index.md",
+          "sha": "ffd37893a0952e48d4bb5443749c16cffca5ef1f"
+        },
+        {
+          "path": "scripts/check_parabricks_runtime.py",
+          "sha": "e6ecedbb1ff8e81e1bbe5c6d856b8885b9710868"
+        },
+        {
+          "path": "scripts/check_parabricks_runtime.sh",
+          "sha": "a155d9edb3ae6a72a02f8c56bd4e378481750347"
+        },
+        {
+          "path": "scripts/translate_star_to_parabricks.py",
+          "sha": "1016df66bf22afce03599310f29e103d7fc45ff8"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "f89b71bcc0c64641b6d34e3c1d484305f2748788"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-bionemo/skills/parabricks",
+      "version": "1.4.0"
+    },
+    {
+      "id": "NVIDIA/skills@protein-binder-design",
+      "trust": "trusted",
+      "name": "protein-binder-design",
+      "description": "Use whenever a user plans or runs an RFdiffusion → ProteinMPNN → Boltz2/OpenFold3 binder workflow, including preparation-only backbone/sequence/refold handoffs, lineage and validation criteria. RFD4 and Proteina-Complexa co-design use their own workflows.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "plugins/nvidia-bionemo/skills/protein-binder-design",
+      "contentHash": "946b9892",
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha": "834d9d9c16094a386cd9b5a6f9ced9a3a9b4e7fb"
+        },
+        {
+          "path": "README.md",
+          "sha": "282aaa0cbc5bb1d4fe7987172e792f987e81e0d2"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "719bb70fe6ec310aa00016126e755f49e9850ef9"
+        },
+        {
+          "path": "assets/targets.json",
+          "sha": "03ff59f9a78eb10341c944b4de8fcb12ba63a070"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "d8e914888eaa910e8ad511e77eae80a903e4e32e"
+        },
+        {
+          "path": "evals/trigger_evals.json",
+          "sha": "8895e3ea4c048a653bed61b8657e983b6fa37aeb"
+        },
+        {
+          "path": "references/local-nim-setup.md",
+          "sha": "434fec956984e188af1fe929e16afac0dabf2db7"
+        },
+        {
+          "path": "references/manifest.md",
+          "sha": "0f520e00fc72724a4970b69c7560c9d33199650b"
+        },
+        {
+          "path": "references/pipeline.md",
+          "sha": "d2af20a6d05694599ace600c5d0817b109c49695"
+        },
+        {
+          "path": "references/validation.md",
+          "sha": "a1e9441b78fba1d7115f3400dfb615b4803cbd39"
+        },
+        {
+          "path": "scripts/controls.py",
+          "sha": "d79e1553933de381ad3d2a1cda4ae681fa05de28"
+        },
+        {
+          "path": "scripts/manifest.py",
+          "sha": "0da4bed2c70001b4bb4a19481bde0dc01899deb6"
+        },
+        {
+          "path": "scripts/metrics.py",
+          "sha": "dbe69e2f666abd0a9418321ade16f8bf7cd46ebf"
+        },
+        {
+          "path": "scripts/pdb_utils.py",
+          "sha": "6c5c6c82cc30a89a2fd17930f24555a2caf12728"
+        },
+        {
+          "path": "scripts/registry.py",
+          "sha": "0bfd5dd9ab8dfd46949ed2cf7451da25d22200fd"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-bionemo/skills/protein-binder-design"
+    },
+    {
+      "id": "NVIDIA/skills@proteinmpnn-nim",
+      "trust": "trusted",
+      "name": "proteinmpnn-nim",
+      "description": "Run ProteinMPNN inverse folding via NVIDIA NIM to design protein sequences for a target backbone. Sends user-provided PDB files and design parameters to NVIDIA's hosted API, authenticated with an environment API key, or to a user-selected local NIM. Use for sequence design, backbone redesign, fixed chains and residues, omit_AAs, sampling temperature, soluble model, local Docker, and multi-FASTA output.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "plugins/nvidia-bionemo/skills/proteinmpnn-nim",
+      "contentHash": "26159837",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha": "a041dc141e1cf358fee06811695d2e04d9537c29"
+        },
+        {
+          "path": "config/skillspector-baseline.yml",
+          "sha": "081978b93954fc55ebaa309b28d85d402b8e14de"
+        },
+        {
+          "path": "evals/README.md",
+          "sha": "605a9c5395af3a5d1142c55e400a16cf243b35c2"
+        },
+        {
+          "path": "evals/config.yml",
+          "sha": "5ca1049fc0895ac45a90e63f6438a5e597078a6f"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "924fb07549ca7df5061e3dd07a290ab60aa8e86a"
+        },
+        {
+          "path": "evals/files/1R42.pdb",
+          "sha": "8c4ce658f3de0884ca879fe19195a9466a503c0c"
+        },
+        {
+          "path": "evals/harbor/dataset.toml",
+          "sha": "34e254bd7fe8fc94ffba135948ac1489852777f9"
+        },
+        {
+          "path": "evals/harbor/proteinmpnn-local-design/environment/Dockerfile",
+          "sha": "80750aaa497b82a0fa6a5b65e34c9fda35012542"
+        },
+        {
+          "path": "evals/harbor/proteinmpnn-local-design/environment/input/1R42.pdb",
+          "sha": "8c4ce658f3de0884ca879fe19195a9466a503c0c"
+        },
+        {
+          "path": "evals/harbor/proteinmpnn-local-design/instruction.md",
+          "sha": "ff5b9927c9816509c681ea49379b61a14f1f0f72"
+        },
+        {
+          "path": "evals/harbor/proteinmpnn-local-design/task.toml",
+          "sha": "6b3b6a2846ea4e0a47a1d6caa29c62ad9cd66873"
+        },
+        {
+          "path": "evals/harbor/proteinmpnn-local-design/tests/grader.py",
+          "sha": "ae6bf901f65aad426671f7822225afcfc8fd2cc5"
+        },
+        {
+          "path": "evals/harbor/proteinmpnn-local-design/tests/test.sh",
+          "sha": "b56cf0ca2ba8e512d0d66e21fc021772cc5bb519"
+        },
+        {
+          "path": "evals/trigger_evals.json",
+          "sha": "12286dc329db1956cb2e159ce3e1003fe0cb0a5d"
+        },
+        {
+          "path": "references/api.md",
+          "sha": "980beda3ccae4e662f08debb179d0f434d3c1ee9"
+        },
+        {
+          "path": "references/examples.md",
+          "sha": "d357b541969a929afbd93d2c33622bf8a52c2ed6"
+        },
+        {
+          "path": "references/parameters.md",
+          "sha": "334bcc9e624ae93df98746ad574db7e38e10b9aa"
+        },
+        {
+          "path": "references/science.md",
+          "sha": "bfaa3cfe8d6874debe4a90651f1bde9087d42588"
+        },
+        {
+          "path": "references/validation.md",
+          "sha": "029a46da61e6683bf630fd0aa5976508fc6752f9"
+        },
+        {
+          "path": "scripts/design.py",
+          "sha": "7f5456343c4e93a2c9a4dc385ef453300cbcdb1c"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-bionemo/skills/proteinmpnn-nim"
+    },
+    {
+      "id": "NVIDIA/skills@rfd4-proteina-nim",
+      "trust": "trusted",
+      "name": "rfd4-proteina-nim",
+      "description": "Run RFD4-Proteina NIM for joint protein structure and sequence design, conditioned generation, and reward-guided search using the NVIDIA hosted API or a self-hosted NIM. Not for the older RFdiffusion contigs API.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "plugins/nvidia-bionemo/skills/rfd4-proteina-nim",
+      "contentHash": "7e597a83",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "baba1f0202c9eba326791ec5def1cd815c887f5c"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "62038554da79b45897ab9719960a128a5e260e05"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "sha": "8f4334abc7f5b7e3f9ff905c2962c8f2297a4c99"
+        },
+        {
+          "path": "assets/requests/16_ppi_binder.json",
+          "sha": "0c5109df4edef49e7d4f373157dc349d9ee13a3c"
+        },
+        {
+          "path": "assets/source-manifest.json",
+          "sha": "b35a581871131cf5a4bd64aff5a52e76633d145c"
+        },
+        {
+          "path": "config/skillspector-baseline.yml",
+          "sha": "40463b8c3bd0ce660915fd1645c9893eee19118c"
+        },
+        {
+          "path": "evals/config.yml",
+          "sha": "98e7030677b7a2b1eab539a5670b66d5a8e6064d"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "5fea56c06d7e8f47bccd037843b37dd40e89a126"
+        },
+        {
+          "path": "evals/trigger_evals.json",
+          "sha": "f463e0babd6a0e1c4c78dc99c07565a2ddd873b4"
+        },
+        {
+          "path": "evals/validation-results.json",
+          "sha": "40c59b32b4acd611100a1fe4d354c5f5a00da674"
+        },
+        {
+          "path": "references/deployment.md",
+          "sha": "801b3fb4f979ad729a4b3dbeaa7a77fa55710e9e"
+        },
+        {
+          "path": "references/examples.md",
+          "sha": "5ce95ab40597fc0bc71769b8dd56d2413d418710"
+        },
+        {
+          "path": "references/parameters.md",
+          "sha": "05c7e9791938a126b481fbe0d66d143f94666d6e"
+        },
+        {
+          "path": "references/request-api.md",
+          "sha": "ee87542734d478056c3e94582a6502cc310c1fb1"
+        },
+        {
+          "path": "references/science.md",
+          "sha": "97cf4eae5587fc310fac6cbfbc98ba5c5a0f98ab"
+        },
+        {
+          "path": "references/sources.md",
+          "sha": "15465079c7ff3d2adc58612e8bd763af0debfe5b"
+        },
+        {
+          "path": "references/validation.md",
+          "sha": "13ab42b6b29bbfaa18574b3952f2f0974d56ea43"
+        },
+        {
+          "path": "scripts/design.py",
+          "sha": "c679de17169d84948bd137a717aaa9fb550ce81c"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "f3ff51be89a12fa22ecc10be3ca5d012988e94fd"
+        },
+        {
+          "path": "tests/requirements.txt",
+          "sha": "28c9de2794da4e399ddf38cf22e772636ef0bd52"
+        },
+        {
+          "path": "tests/test_design.py",
+          "sha": "4582b9925e3026bbd5879f46aaee13fd2f20faaf"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-bionemo/skills/rfd4-proteina-nim"
+    },
+    {
+      "id": "NVIDIA/skills@rfdiffusion-nim",
+      "trust": "trusted",
+      "name": "rfdiffusion-nim",
+      "description": "Run RFDiffusion protein backbone design via NVIDIA NIM. Use for de novo protein backbones, motif scaffolding, binder design, hotspot residues, contigs syntax, diffusion steps, hosted NVIDIA API calls, local Docker deployment, and PDB backbone outputs for ProteinMPNN sequence design.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "plugins/nvidia-bionemo/skills/rfdiffusion-nim",
+      "contentHash": "74aa5c03",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "923189bdd0b308dfe64ffc4443a9f1c62b14f659"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "36500547396199931c22a5b5df63ec8fcf513c33"
+        },
+        {
+          "path": "config/skillspector-baseline.yml",
+          "sha": "96dc1ec30974944d5aa37ad7723548ed53c48dc9"
+        },
+        {
+          "path": "evals/config.yml",
+          "sha": "88faf1373df10a08e264ba462e1da9f4c7d94c8d"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "3739773302e94e03b06e7b6a850dcfab8c50a2fc"
+        },
+        {
+          "path": "evals/trigger_evals.json",
+          "sha": "00cd3edbad4730832fa122646e05069b78f6b0f5"
+        },
+        {
+          "path": "references/api.md",
+          "sha": "e906f0c3745e3d3a5f6f280536dd3a6ec527fd87"
+        },
+        {
+          "path": "references/examples.md",
+          "sha": "7770f0037e56ab5f323a52d446a1e9952ec899af"
+        },
+        {
+          "path": "references/parameters.md",
+          "sha": "a03664a313d2bb222a901becd027fec2b7d4c935"
+        },
+        {
+          "path": "references/science.md",
+          "sha": "c3a2ea41b3e07b1c01eed140f599e9e85cc5ea6e"
+        },
+        {
+          "path": "references/validation.md",
+          "sha": "bf6367afb0f69e2b9fa368e24519c64b4c534513"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "d683bf70f186568c95c02bcc2b85fd1c3f58a884"
+        },
+        {
+          "path": "skill.oms.sig",
+          "sha": "3852f34612bc171ba200038a560fecd301048b00"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-bionemo/skills/rfdiffusion-nim"
     },
     {
       "id": "NVIDIA/skills@doca-aes-gcm",
@@ -16412,6 +18809,122 @@
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/accelerated-computing-cugraph"
+    },
+    {
+      "id": "NVIDIA/skills@aisim-deployment-search",
+      "trust": "trusted",
+      "name": "aisim-deployment-search",
+      "description": "Ranks serving configs for one model on a GPU type and budget already chosen, simulated on CPU with AISim. Not for sizing (how many GPUs a load needs, or whether a GPU count can carry it); use aisim-gpu-selection-and-sizing. Not for published recipes or running deployments.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "skills/aisim-deployment-search",
+      "contentHash": "e482e962",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "4f693dcaddf8421b8d1d121b5c21915988bcc3fd"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "fb84ae082a084b306c0f0a9922e8b70b3b30feb2"
+        },
+        {
+          "path": "evals/config.yml",
+          "sha": "ad6229d06d8cbd3dc17761181f33243c14039b59"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "ec60477580a93e24b5c6a649faa4c60d6fd2523d"
+        },
+        {
+          "path": "evals/fixtures/generate_mixed_lengths.py",
+          "sha": "1bc9fb504cfc91de9fb4860e4328bed72316c75d"
+        },
+        {
+          "path": "evals/fixtures/mixed-lengths.jsonl",
+          "sha": "601eaea507a198f22ee316d6182737175a3663bb"
+        },
+        {
+          "path": "evals/fixtures/mixed-lengths.summary.json",
+          "sha": "6449eedd94225c6aa569fa2a5fd298b20cb62e94"
+        },
+        {
+          "path": "references/config-templates.md",
+          "sha": "040c27b2bf1b8d88958475a4452ee704a0beaebe"
+        },
+        {
+          "path": "references/gpu-spot-check.md",
+          "sha": "9ec0b698285e269cebf941eaddb5331792beaa01"
+        },
+        {
+          "path": "references/install-and-support.md",
+          "sha": "721f8e6b5daf4eebb097f71c47f1d1651d01899b"
+        },
+        {
+          "path": "scripts/summarize_recommendation.py",
+          "sha": "92dd49a878b0b1a1136cb978ea8e1e0fe887f79b"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "1b9bc6a09139690f9a0a8bfc71a396bd36b011e8"
+        },
+        {
+          "path": "skill.oms.sig",
+          "sha": "84fdb69db0e8baba483d23ab10eef93b90dbb5f7"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/aisim-deployment-search",
+      "version": "0.1.0"
+    },
+    {
+      "id": "NVIDIA/skills@aisim-gpu-selection-and-sizing",
+      "trust": "trusted",
+      "name": "aisim-gpu-selection-and-sizing",
+      "description": "Sizes how many GPUs of which type serve a model's inference request rate within a latency SLA (AISim on CPU). Not for tuning a GPU budget already chosen (use aisim-deployment-search) and not for training jobs.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "skills/aisim-gpu-selection-and-sizing",
+      "contentHash": "b1ca2c43",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "8a674419d02a7b7849ccd70a970c5950d4c05495"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "1b96e1fcd371541275f6ba1b695efa3c229f21d1"
+        },
+        {
+          "path": "evals/config.yml",
+          "sha": "20ca30eb372567c5999e982a35289029fbace8cc"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "0b2792689d7fb7b78b3fac9c6912219cd9d40e43"
+        },
+        {
+          "path": "scripts/headroom_scan.py",
+          "sha": "c6982d19565b03785e3fdf1a27fe07f238c23558"
+        },
+        {
+          "path": "scripts/size_ladder.py",
+          "sha": "9e7aafa4e3a609fcb35346341f743ebdea4db857"
+        },
+        {
+          "path": "scripts/summarize_recommendation.py",
+          "sha": "92dd49a878b0b1a1136cb978ea8e1e0fe887f79b"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "390c86324a47d851161bc8084803e949dca9c031"
+        },
+        {
+          "path": "skill.oms.sig",
+          "sha": "d242c12caa1aed9a79cdb295df8e0888878089d6"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/aisim-gpu-selection-and-sizing",
+      "version": "0.1.0"
     },
     {
       "id": "NVIDIA/skills@ambient-healthcare-agent-with-nemotron-voice-agent",
@@ -29356,11 +31869,11 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/nemo-fabric-integrate",
-      "contentHash": "c2f9b847",
+      "contentHash": "8f7811e0",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "fcd123c33bbb16ceacfed9923aaf1086f7b1190c"
+          "sha": "c9ffbb5f4e976e7078223380ae0c252b1b7b7604"
         },
         {
           "path": "SKILL.md",
@@ -29372,7 +31885,7 @@
         },
         {
           "path": "references/config-mapping.md",
-          "sha": "ee0f6e2297760971831a4572b10922807390b2e4"
+          "sha": "198ca630561b33678fabec7dc4477886ded32b7c"
         },
         {
           "path": "references/results-and-errors.md",
@@ -29384,11 +31897,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "0cb370bd8bc1ec52884fec8ac72ee4fe0c691f3a"
+          "sha": "7d3cb4c3657ca2f3da0491763156e45cef1f4454"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "389f092c1925c9f85e81234517cb1110c74d717b"
+          "sha": "aac70497006b8dd7d4579d1e58bbd46b8ea8490f"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/nemo-fabric-integrate"
@@ -33060,6 +35573,84 @@
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/nixl-docs",
       "version": "1.0.0"
+    },
+    {
+      "id": "NVIDIA/skills@nixl-install",
+      "trust": "trusted",
+      "name": "nixl-install",
+      "description": "Investigate NIXL installation, integration, configuration, and runtime issues in software that uses NIXL, such as vLLM or SGLang. Use for setup, compatibility, backend, or transfer-path problems. Do not use for developing or testing NIXL itself.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "skills/nixl-install",
+      "contentHash": "0843d5ac",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "0fc179ed882c77ed4043ae60d89f55858c3a1d61"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "295dba52dabbcafd475e866f1c0841e1f8c4a722"
+        },
+        {
+          "path": "evals/config.yml",
+          "sha": "572fc695a9d7261b4ae6569762b20c04385766a6"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "f1369cffad71e216a12c8cd2f44162b1190057be"
+        },
+        {
+          "path": "references/routing/custom-artifact.md",
+          "sha": "94e93e4fc4f99ee54de581fb7f1215d3f1ef0b08"
+        },
+        {
+          "path": "references/routing/framework-supported.md",
+          "sha": "befe228f884a5002cc18c8ee452d4e7d652acedd"
+        },
+        {
+          "path": "references/routing/libfabric-efa.md",
+          "sha": "c44133c00ead19b4c7868991374407b73babe607"
+        },
+        {
+          "path": "references/routing/transfer-path.md",
+          "sha": "96533051a6d9cf7315a51fa64af057692d5e35b1"
+        },
+        {
+          "path": "references/shared/report-template.md",
+          "sha": "1644f5f54db1c38dbebcf3e0895d81619ed8b8a0"
+        },
+        {
+          "path": "references/shared/runtime-validation.md",
+          "sha": "69b1714d1ca62a93dd33dba4feabd32268c815c6"
+        },
+        {
+          "path": "references/solutions/custom-artifact.md",
+          "sha": "adc50a39d27b39ca4b15ef964a05dc0538356e17"
+        },
+        {
+          "path": "references/solutions/framework-supported.md",
+          "sha": "afec7bcf0eb6cf88d0912dd0c597de239a18186f"
+        },
+        {
+          "path": "references/solutions/libfabric-efa.md",
+          "sha": "61b577b43359bdbfaae14d9f73df0ec193352fae"
+        },
+        {
+          "path": "references/solutions/transfer-path.md",
+          "sha": "ecd07b5a5f3f4a4a0fedb1249fe8fad80e27fa70"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "f71005b221f398ce66c4de79ea1d6a9e157a566e"
+        },
+        {
+          "path": "skill.oms.sig",
+          "sha": "ed26cab447b9d4ba53037248f4557f3ee60826db"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/nixl-install",
+      "version": "0.1.0"
     },
     {
       "id": "NVIDIA/skills@nsight-port-cpu-to-gpu",
@@ -40290,6 +42881,105 @@
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/sdm-tabular-prediction"
+    },
+    {
+      "id": "NVIDIA/skills@sionna-bench-paper2sionna",
+      "trust": "trusted",
+      "name": "sionna-bench-paper2sionna",
+      "description": "Reimplement, debug, tune, or refactor algorithms from academic papers for Sionna-style benchmarks and paper2sionna workflows. Use when working on paper-to-code implementation plans, estimator/decoder/detector implementations, Sionna benchmark harnesses, underperforming paper methods, hyperparameter tuning, smoke tests, benchmark curve sanity checks, or simplifying overcomplicated research-code architecture.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "skills/sionna-bench-paper2sionna",
+      "contentHash": "516c521d",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "5dc6cf87de7b816cd123d8b9340137268e75c726"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "222dd23ca6b4bbc0c19f7fff3620cefdce587530"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "8b0bd86ace4e5a4ad2f3c0e86a5941575e818511"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "a14d7d173887e01c4d8332d5323b02b6a3ad76e4"
+        },
+        {
+          "path": "skill.oms.sig",
+          "sha": "31e1afc1637fd3000921265e337f5d87fada52a7"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/sionna-bench-paper2sionna"
+    },
+    {
+      "id": "NVIDIA/skills@sionna-install",
+      "trust": "trusted",
+      "name": "sionna-install",
+      "description": "Use for installing, verifying, or troubleshooting Sionna PHY, SYS, or RT. Covers PyPI and source installs, dependencies, Python environments, and CPU or CUDA setups.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "skills/sionna-install",
+      "contentHash": "99b614a4",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "ab3b628bc039d3c45807ee9eb094257215cdaa18"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "21fd5519695e52b65daa3728b85fd207bed08720"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "38de3b540ae585b4f2d76f303c764a50455f0eff"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "9d44ac2f1d0ff5feac7e94dc086bed197e7dd2f2"
+        },
+        {
+          "path": "skill.oms.sig",
+          "sha": "6fe14634240a985a96621a7d648ffe80a1aa8f2d"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/sionna-install"
+    },
+    {
+      "id": "NVIDIA/skills@sionna-rt-install",
+      "trust": "trusted",
+      "name": "sionna-rt-install",
+      "description": "Use for installing, verifying, or troubleshooting standalone Sionna RT from PyPI or source on CPU LLVM or NVIDIA CUDA. Excludes PHY/SYS setup.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "skills/sionna-rt-install",
+      "contentHash": "3a280dbe",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "49d9cfa2fb39f9629b9cc9f73bb0d937820f9a47"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "2bfc4ecf4499ab348aafdcd9d0a3f01c75d1dd65"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "3ee966aad23d0650bda49a4e4396a4be062aa4ac"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "76150bbe9473c64210ffd0eb7140638d58f42674"
+        },
+        {
+          "path": "skill.oms.sig",
+          "sha": "62e3edcf9025f11b8bb2d38964e0e8fc9ebf598a"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/sionna-rt-install"
     },
     {
       "id": "NVIDIA/skills@skill-card-generator",
@@ -50401,23 +53091,23 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "autoplan",
-      "contentHash": "024fbd04",
+      "contentHash": "249a35b4",
       "files": [
         {
           "path": "DRIVER.md",
-          "sha": "86af7904a9e4b571736bff575a662d5cd89e05d6"
+          "sha": "92993c0fc7fea63c9dfce3ec8607f72f422285f5"
         },
         {
           "path": "DRIVER.md.tmpl",
-          "sha": "eb04f7696b2e0ef20c914dd8f3b4489efb0fe9f4"
+          "sha": "b006ac558f333773b8eb230d8f00650bd56f9d21"
         },
         {
           "path": "SKILL.md",
-          "sha": "dc5be84e7a4557f465ed034fa7d6a726ea73186b"
+          "sha": "e733c69035a07e02666c6820ba0f704c51a457a0"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "ec3383eb1fa56ad95241d8605788785e9a8c389b"
+          "sha": "f04e872f94b14ea9c5be32440381f4f7781e1133"
         },
         {
           "path": "bin/guard-journal.ts",
@@ -50453,7 +53143,7 @@
         },
         {
           "path": "sections/ceo-phase.md",
-          "sha": "eaaf882c2ab991ce19b9140073d7508cfee9dc46"
+          "sha": "650612aa3a42853b3e5fbfc57682a507ada18e16"
         },
         {
           "path": "sections/ceo-phase.md.tmpl",
@@ -50461,7 +53151,7 @@
         },
         {
           "path": "sections/design-phase.md",
-          "sha": "dcb75dec1eca51eb74fb912545bb3bc8fc29830e"
+          "sha": "348dc59d4a83eaa91b1ae15585657bac7ee26f97"
         },
         {
           "path": "sections/design-phase.md.tmpl",
@@ -50469,7 +53159,7 @@
         },
         {
           "path": "sections/dx-phase.md",
-          "sha": "6736d54abe208d469fde70c5cf67a6a550e219e7"
+          "sha": "ffccff8deaaf6ee76717c3f58cb2ce749e396fad"
         },
         {
           "path": "sections/dx-phase.md.tmpl",
@@ -50477,15 +53167,31 @@
         },
         {
           "path": "sections/eng-phase.md",
-          "sha": "2679dffdca71900e6163cccf5c01dc162c70c321"
+          "sha": "3ca6c4703c908bce7ca7961e0c2f5a2135a1c3fe"
         },
         {
           "path": "sections/eng-phase.md.tmpl",
           "sha": "22394068be56b829ad5d6c7cc38f304a97d32f8d"
         },
         {
+          "path": "sections/gate-and-completion.md",
+          "sha": "84b98fe618da5a2acdfd7fc05decaac60c9c7a9d"
+        },
+        {
+          "path": "sections/gate-and-completion.md.tmpl",
+          "sha": "329a92a7c9c0ba1d251a4587835ef27c6712f6a0"
+        },
+        {
+          "path": "sections/intake-and-preflight.md",
+          "sha": "1acc029166b229d85a4fc19e969e787909717589"
+        },
+        {
+          "path": "sections/intake-and-preflight.md.tmpl",
+          "sha": "09ef136e5c7c8ad5872b684f68b885355f91320b"
+        },
+        {
           "path": "sections/manifest.json",
-          "sha": "74071ed662e2d88c746911bf7429f44d8b68fffd"
+          "sha": "a7d3022f890e3d7e42e5bed39e8b7d2ecfc31576"
         },
         {
           "path": "sections/phase-close.md",
@@ -50497,7 +53203,7 @@
         },
         {
           "path": "sections/preamble.md",
-          "sha": "01d4805a03bcd6a2438b37149df28237d05c7f36"
+          "sha": "5585e9afd8bffc40404725baa614f4bd9371b223"
         },
         {
           "path": "sections/tasks-aggregator.md",
@@ -50530,11 +53236,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "benchmark-models",
-      "contentHash": "c3e3bee5",
+      "contentHash": "a4f40835",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "69aca7e09f9da0ae655b6eacebfe1196265871fb"
+          "sha": "78763cf839bcc1c4d0080e9c4427ca890bc3846e"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -50551,11 +53257,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "benchmark",
-      "contentHash": "40c284bb",
+      "contentHash": "39f440e1",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "324ca0ef0e4a05e3345b035e2187e13fd145febe"
+          "sha": "9a70531b062f58693b2eb284f1e7beee8596b597"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -50584,7 +53290,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "browse",
-      "contentHash": "af930269",
+      "contentHash": "29e396ea",
       "files": [
         {
           "path": "PLAN-snapshot-dropdown-interactive.md",
@@ -50592,7 +53298,7 @@
         },
         {
           "path": "SKILL.md",
-          "sha": "84f5eefc2ed76eeff89a44cee5a515abe23fc630"
+          "sha": "d3834e527b39e88eacfd116f453b942a2ab7656b"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -50704,7 +53410,7 @@
         },
         {
           "path": "src/commands.ts",
-          "sha": "be9212d142de8fc74820aedb6adfcf6a8e9ee7dd"
+          "sha": "054dea5a3b5a99fc7bf47f6bbf0b28fbaa389f33"
         },
         {
           "path": "src/config.ts",
@@ -50924,7 +53630,7 @@
         },
         {
           "path": "src/server.ts",
-          "sha": "9a580c9a09f7a14e1d00e718656d3e0493e49986"
+          "sha": "0bbb711e534609060f0eda7e0b07324fc1a69bf3"
         },
         {
           "path": "src/session-cookie-store.ts",
@@ -51204,7 +53910,7 @@
         },
         {
           "path": "test/cookie-fixture-delete-lease.test.ts",
-          "sha": "1bb90ff31a33f601612da397f780427280e8af00"
+          "sha": "58b0cd9f0ae23b756594b6cfe0f4538b3e160952"
         },
         {
           "path": "test/cookie-import-browser.test.ts",
@@ -51212,7 +53918,7 @@
         },
         {
           "path": "test/cookie-import-native-job.test.ts",
-          "sha": "c835f37514dc48ba46d994e77b0ff2aed10b922e"
+          "sha": "a38c44e6be72cdf505e3dd1c55ff91c10587916b"
         },
         {
           "path": "test/cookie-import-native-qualification.ts",
@@ -51380,7 +54086,7 @@
         },
         {
           "path": "test/fixtures/native-cookie-delete-lease.ts",
-          "sha": "f1b1d1d83fb6fa71fb015d32d5339d6a63796eb1"
+          "sha": "0ad2a8f152bb578afba4687ef5bd3ccab721154a"
         },
         {
           "path": "test/fixtures/native-cookie-file-owners.ts",
@@ -51632,7 +54338,7 @@
         },
         {
           "path": "test/security-adversarial-fixes.test.ts",
-          "sha": "5a9f5c07683a6489f3b37cbb1d042e817023cf84"
+          "sha": "a1eae9bfb6ced56497af2811e9fd6efaafd32d19"
         },
         {
           "path": "test/security-adversarial.test.ts",
@@ -52010,11 +54716,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "build-check",
-      "contentHash": "2ebbd4b7",
+      "contentHash": "c85a4603",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "b0aa9f0b7e7c73be6bb55d8aff2ea06d280e1e5b"
+          "sha": "ec28d2c6c3d294c9ac9ceb4dc7486a4eaac54750"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -52031,11 +54737,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "canary",
-      "contentHash": "0f1648fb",
+      "contentHash": "ccbef30e",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "a89221293ce46c0ae9a49e76c8510cddf5c9745b"
+          "sha": "e9c82c8951d51f5255a98eeb7b72368e0c955f8c"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -52043,7 +54749,7 @@
         },
         {
           "path": "sections/preamble.md",
-          "sha": "01d4805a03bcd6a2438b37149df28237d05c7f36"
+          "sha": "5585e9afd8bffc40404725baa614f4bd9371b223"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/canary"
@@ -52056,11 +54762,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "captain",
-      "contentHash": "f0a8da7f",
+      "contentHash": "9917cd38",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "396e4925ff3c65ce831d222a90bad5e683a447cd"
+          "sha": "7e8101aac2276b6f15c29f1a8969a07fbbfd18b3"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -52068,7 +54774,7 @@
         },
         {
           "path": "sections/preamble.md",
-          "sha": "01d4805a03bcd6a2438b37149df28237d05c7f36"
+          "sha": "5585e9afd8bffc40404725baa614f4bd9371b223"
         },
         {
           "path": "templates/AGENTS.md",
@@ -52149,7 +54855,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "capy/skill/gstack",
-      "contentHash": "b66e9417",
+      "contentHash": "4122f37f",
       "files": [
         {
           "path": "SKILL.md",
@@ -52157,11 +54863,11 @@
         },
         {
           "path": "captain.md",
-          "sha": "36d88728eb23fe0df7bbeac8079aece9a87a9257"
+          "sha": "c9c1aa4513b05fd63b4df5a95078a178d37e5895"
         },
         {
           "path": "factory.md",
-          "sha": "78d93a569fb064984ac0f5bfbabe144733810798"
+          "sha": "6b963bd1150bda644d3ffa2b77dc59f5735edc63"
         },
         {
           "path": "lane-card.md",
@@ -52215,11 +54921,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "codex",
-      "contentHash": "c3871f90",
+      "contentHash": "6f662942",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "26425ebc04ec781905a50780eeb947212077f144"
+          "sha": "b8aedb4f557f5e3ed9a765b9475893039ae5de13"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -52227,7 +54933,7 @@
         },
         {
           "path": "sections/challenge-mode.md",
-          "sha": "e0256727a6e193a3228ceab5db391a64790e2314"
+          "sha": "0dd1abdb7d8cbc69b6d2b4a2b0ad7d8307af0d7d"
         },
         {
           "path": "sections/challenge-mode.md.tmpl",
@@ -52235,7 +54941,7 @@
         },
         {
           "path": "sections/consult-mode.md",
-          "sha": "8367232c9e69f9911d3f6b7cf7cc4d7fb0ccb251"
+          "sha": "b9c44f3ce76289b3c53a6af46b57cd352787cee2"
         },
         {
           "path": "sections/consult-mode.md.tmpl",
@@ -52247,11 +54953,11 @@
         },
         {
           "path": "sections/preamble.md",
-          "sha": "01d4805a03bcd6a2438b37149df28237d05c7f36"
+          "sha": "5585e9afd8bffc40404725baa614f4bd9371b223"
         },
         {
           "path": "sections/review-mode.md",
-          "sha": "76365dd6c894844346eb11432c0190334dd44905"
+          "sha": "14914382882bbd7d79146000f33172df7807d872"
         },
         {
           "path": "sections/review-mode.md.tmpl",
@@ -52268,11 +54974,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "context-restore",
-      "contentHash": "f8d078d0",
+      "contentHash": "72cb95dd",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "634e9117f12edd1ff83c745a55de5cf2197a94bb"
+          "sha": "ab96a0e822afe6d7813ba958d78ad3b7dd081d02"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -52284,7 +54990,7 @@
         },
         {
           "path": "sections/preamble.md",
-          "sha": "01d4805a03bcd6a2438b37149df28237d05c7f36"
+          "sha": "5585e9afd8bffc40404725baa614f4bd9371b223"
         },
         {
           "path": "sections/transcripts.md",
@@ -52305,11 +55011,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "context-save",
-      "contentHash": "fbc142d3",
+      "contentHash": "6de34c6b",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "405772dcfd22508a2bcfab3a17ea776a6c36f33d"
+          "sha": "27b8a16b25d408a82531e9f77332ffe745c81e1f"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -52317,7 +55023,7 @@
         },
         {
           "path": "sections/preamble.md",
-          "sha": "01d4805a03bcd6a2438b37149df28237d05c7f36"
+          "sha": "5585e9afd8bffc40404725baa614f4bd9371b223"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/context-save"
@@ -52330,11 +55036,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "design-consultation",
-      "contentHash": "367fab62",
+      "contentHash": "755d3909",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "ab49e2d93609fe759020e8ad1072fa523b00567f"
+          "sha": "c7e419969f9f181568dd06211c58391d0e7ace50"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -52346,7 +55052,7 @@
         },
         {
           "path": "sections/preamble.md",
-          "sha": "01d4805a03bcd6a2438b37149df28237d05c7f36"
+          "sha": "5585e9afd8bffc40404725baa614f4bd9371b223"
         },
         {
           "path": "sections/proposal-and-preview.md",
@@ -52367,11 +55073,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "design-html",
-      "contentHash": "b28b7d75",
+      "contentHash": "2ff80c19",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "ec811598771a4876b21cab72bb492420cd064aa8"
+          "sha": "9190be72f2ef95376da42cb645865a36d6e0d7fc"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -52407,7 +55113,7 @@
         },
         {
           "path": "sections/preamble.md",
-          "sha": "01d4805a03bcd6a2438b37149df28237d05c7f36"
+          "sha": "5585e9afd8bffc40404725baa614f4bd9371b223"
         },
         {
           "path": "sections/pretext-patterns.md",
@@ -52436,11 +55142,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "design-motion",
-      "contentHash": "6e34abfa",
+      "contentHash": "3d4e13d6",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "323a2c71f59369cf4095809b55a65f96d2afd1d4"
+          "sha": "d3f4b1dabdbebf7a4bcda1e181aa7cf7c78f2a8e"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -52476,7 +55182,7 @@
         },
         {
           "path": "sections/preamble.md",
-          "sha": "01d4805a03bcd6a2438b37149df28237d05c7f36"
+          "sha": "5585e9afd8bffc40404725baa614f4bd9371b223"
         },
         {
           "path": "sections/product-motion.md",
@@ -52497,11 +55203,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "design-review",
-      "contentHash": "e0b277a4",
+      "contentHash": "b825dee9",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "33ced257d442b0f56dcba9dfcccb815c53b2fd5d"
+          "sha": "65132232239596a7393ffc326cb57ca3a81197b9"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -52545,11 +55251,11 @@
         },
         {
           "path": "sections/preamble.md",
-          "sha": "01d4805a03bcd6a2438b37149df28237d05c7f36"
+          "sha": "5585e9afd8bffc40404725baa614f4bd9371b223"
         },
         {
           "path": "sections/test-bootstrap.md",
-          "sha": "c05e7e3b0fe539cd829feab713395d554d3504bf"
+          "sha": "e401ac11ebb65835b8c96ccc635d4394acdd1773"
         },
         {
           "path": "sections/test-bootstrap.md.tmpl",
@@ -52570,11 +55276,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "design-shotgun",
-      "contentHash": "32312327",
+      "contentHash": "d7034e03",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "f5dd5b94066c86c1f7617f64fdd1c0f6ec0dcdbd"
+          "sha": "3f4292c2ed4e6553a7db11d71b0731f3c7d051e3"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -52606,7 +55312,7 @@
         },
         {
           "path": "sections/preamble.md",
-          "sha": "01d4805a03bcd6a2438b37149df28237d05c7f36"
+          "sha": "5585e9afd8bffc40404725baa614f4bd9371b223"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/design-shotgun"
@@ -52640,11 +55346,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "devex-review",
-      "contentHash": "9504b8cf",
+      "contentHash": "b10dd2ba",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "799aa68d2ba383facea917d79b3b4c9f650f12fa"
+          "sha": "07c97d413541a9bec0b68d41ec23b14b3136fa0c"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -52652,7 +55358,7 @@
         },
         {
           "path": "sections/preamble.md",
-          "sha": "01d4805a03bcd6a2438b37149df28237d05c7f36"
+          "sha": "5585e9afd8bffc40404725baa614f4bd9371b223"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/devex-review"
@@ -52665,11 +55371,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "diagram",
-      "contentHash": "3cc28896",
+      "contentHash": "cec4d46a",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "6a710610368126fabee046d824201eaebc41d538"
+          "sha": "9a4b3fb576e9f270b3844c4ef011fa7aed872739"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -52679,6 +55385,35 @@
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/diagram"
     },
     {
+      "id": "garrytan/gstack@digital-twin",
+      "trust": "trusted",
+      "name": "digital-twin",
+      "description": "Headless end-to-end tests with local, contract-checked fakes of external APIs (Stripe, Slack, GitHub, OAuth). Use for: mock stripe, test webhooks. (gstack)",
+      "repo": "garrytan/gstack",
+      "ref": "HEAD",
+      "path": "digital-twin",
+      "contentHash": "9608e65a",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha": "ce58823a799ca73d722fce3a311b54cf4eeca8a8"
+        },
+        {
+          "path": "SKILL.md.tmpl",
+          "sha": "fd7c687fa62f6baf6153b2d97752dfa0f5f5fa1d"
+        },
+        {
+          "path": "references/contract-honesty.md",
+          "sha": "d3060780c60dfd738c4c87d7e904e7ccf260a9c7"
+        },
+        {
+          "path": "references/tool-recipes.md",
+          "sha": "a82f6180cf047dfbaaf33b0d9e601dbc5d46a4dd"
+        }
+      ],
+      "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/digital-twin"
+    },
+    {
       "id": "garrytan/gstack@document-generate",
       "trust": "trusted",
       "name": "document-generate",
@@ -52686,11 +55421,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "document-generate",
-      "contentHash": "415cdc7c",
+      "contentHash": "5d336d79",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "c54c11eb2ad7159ecd410cb9640e69352b854fe0"
+          "sha": "01efd6623ab05b0cf8283d4c84d1d6cfbcf868ec"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -52698,7 +55433,7 @@
         },
         {
           "path": "sections/preamble.md",
-          "sha": "01d4805a03bcd6a2438b37149df28237d05c7f36"
+          "sha": "5585e9afd8bffc40404725baa614f4bd9371b223"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/document-generate"
@@ -52711,11 +55446,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "document-release",
-      "contentHash": "fe70fd66",
+      "contentHash": "a46fc4ee",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "65dd9d8116505dc1c1ef57581b71f36168286688"
+          "sha": "51205d53b19ed4caafca9ffd7ee7677ad3cc5b0d"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -52735,7 +55470,7 @@
         },
         {
           "path": "sections/preamble.md",
-          "sha": "01d4805a03bcd6a2438b37149df28237d05c7f36"
+          "sha": "5585e9afd8bffc40404725baa614f4bd9371b223"
         },
         {
           "path": "sections/release-body.md",
@@ -52756,11 +55491,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "eval-plan",
-      "contentHash": "be6e8bd4",
+      "contentHash": "1372ac1f",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "bc1cda270b3cc8cc2739545c925e67d04a9b28c5"
+          "sha": "98d78efac56639a0bf8c3cafa68514d7951ce555"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -52768,7 +55503,7 @@
         },
         {
           "path": "sections/preamble.md",
-          "sha": "01d4805a03bcd6a2438b37149df28237d05c7f36"
+          "sha": "5585e9afd8bffc40404725baa614f4bd9371b223"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/eval-plan"
@@ -52916,11 +55651,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "health",
-      "contentHash": "86931501",
+      "contentHash": "e9410e08",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "e261965ba6cb0216f875a4aa82fb303657888cf7"
+          "sha": "9043a129882a38d5404c68a8634daa3ee5058cac"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -52928,7 +55663,7 @@
         },
         {
           "path": "sections/preamble.md",
-          "sha": "01d4805a03bcd6a2438b37149df28237d05c7f36"
+          "sha": "5585e9afd8bffc40404725baa614f4bd9371b223"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/health"
@@ -52941,11 +55676,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "ios-clean",
-      "contentHash": "e9a34357",
+      "contentHash": "81371289",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "1911a555bce141a728775f137a7af2e124d7fb87"
+          "sha": "957b803cf8748dd9bf80e0fe8fe0defae17e4d92"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -52953,7 +55688,7 @@
         },
         {
           "path": "sections/preamble.md",
-          "sha": "01d4805a03bcd6a2438b37149df28237d05c7f36"
+          "sha": "5585e9afd8bffc40404725baa614f4bd9371b223"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/ios-clean"
@@ -52966,11 +55701,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "ios-design-review",
-      "contentHash": "7ca97d94",
+      "contentHash": "e3d108c6",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "869834701e8242222a36b44e778bfb35e80bee33"
+          "sha": "703144274a9f3d507e9c6720242b74968ed37e02"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -52978,7 +55713,7 @@
         },
         {
           "path": "sections/preamble.md",
-          "sha": "01d4805a03bcd6a2438b37149df28237d05c7f36"
+          "sha": "5585e9afd8bffc40404725baa614f4bd9371b223"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/ios-design-review"
@@ -52991,11 +55726,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "ios-fix",
-      "contentHash": "278f3ee6",
+      "contentHash": "9fd9adeb",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "e4782d05addf6ce96750cf52cf72a428973410d5"
+          "sha": "88f344f9e5cb8b211c16d827bb42ccd1c6c0cc87"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -53003,7 +55738,7 @@
         },
         {
           "path": "sections/preamble.md",
-          "sha": "01d4805a03bcd6a2438b37149df28237d05c7f36"
+          "sha": "5585e9afd8bffc40404725baa614f4bd9371b223"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/ios-fix"
@@ -53016,11 +55751,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "ios-qa",
-      "contentHash": "144082a7",
+      "contentHash": "7d88297b",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "eee138419ba63d932d39484445ca3e6f955bbd42"
+          "sha": "cdef10f193bc72d4619fe1a4f6a7a287435af85b"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -53160,7 +55895,7 @@
         },
         {
           "path": "sections/preamble.md",
-          "sha": "01d4805a03bcd6a2438b37149df28237d05c7f36"
+          "sha": "5585e9afd8bffc40404725baa614f4bd9371b223"
         },
         {
           "path": "templates/Bridges.swift.template",
@@ -53209,11 +55944,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "ios-sync",
-      "contentHash": "f0a8fc51",
+      "contentHash": "b45decab",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "4f34089768e01576d9590ecf316ba3b6c77b5503"
+          "sha": "4b822ca41b6afbcd49e9723b46141fc0d8d18f31"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -53221,7 +55956,7 @@
         },
         {
           "path": "sections/preamble.md",
-          "sha": "01d4805a03bcd6a2438b37149df28237d05c7f36"
+          "sha": "5585e9afd8bffc40404725baa614f4bd9371b223"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/ios-sync"
@@ -53234,11 +55969,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "land-and-deploy",
-      "contentHash": "49886809",
+      "contentHash": "de374e92",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "7297adef16083c669843e6e8f91b01013c574eeb"
+          "sha": "aff7916d5ecb44c33c49fd5bfe915c897f734edd"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -53274,7 +56009,7 @@
         },
         {
           "path": "sections/preamble.md",
-          "sha": "01d4805a03bcd6a2438b37149df28237d05c7f36"
+          "sha": "5585e9afd8bffc40404725baa614f4bd9371b223"
         },
         {
           "path": "sections/readiness-gate.md",
@@ -53295,11 +56030,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "landing-report",
-      "contentHash": "cb1a223f",
+      "contentHash": "901357df",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "e62df76d0db9dd79eb88c894c4d9ff5a0f7088a2"
+          "sha": "baefcb36d0e161a24d5b1acdf8cfdda2393dfd0c"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -53307,7 +56042,7 @@
         },
         {
           "path": "sections/preamble.md",
-          "sha": "01d4805a03bcd6a2438b37149df28237d05c7f36"
+          "sha": "5585e9afd8bffc40404725baa614f4bd9371b223"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/landing-report"
@@ -53320,11 +56055,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "learn",
-      "contentHash": "bae53ae0",
+      "contentHash": "90ec6790",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "dad8457730299b58a0357338d6e76416c13af8ac"
+          "sha": "7404fd0d85af98c4c761216c6b112381dba58f3f"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -53336,7 +56071,7 @@
         },
         {
           "path": "sections/preamble.md",
-          "sha": "01d4805a03bcd6a2438b37149df28237d05c7f36"
+          "sha": "5585e9afd8bffc40404725baa614f4bd9371b223"
         },
         {
           "path": "sections/taste.md",
@@ -53357,11 +56092,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "make-pdf",
-      "contentHash": "0cd66477",
+      "contentHash": "501b95e2",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "650ad0a29a3781c0b01fc707bfbaa386326e9f1e"
+          "sha": "1009f204dff65ed5c32149e51a9a432143499969"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -53634,11 +56369,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "modernize",
-      "contentHash": "1aa09443",
+      "contentHash": "263b3f8f",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "4a904ab5d96e5335b9a2e85db5019d21c72d835e"
+          "sha": "695aa5c9949b58520efd0dcb8db7b0037bf2310c"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -53646,7 +56381,7 @@
         },
         {
           "path": "sections/preamble.md",
-          "sha": "01d4805a03bcd6a2438b37149df28237d05c7f36"
+          "sha": "5585e9afd8bffc40404725baa614f4bd9371b223"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/modernize"
@@ -53659,51 +56394,59 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "office-hours",
-      "contentHash": "ecfd888e",
+      "contentHash": "ea40f2c7",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "88317b15c0b59eaba72edb766a8163d9d4e0ef00"
+          "sha": "4049e33f8c39e248ada4f92b4a7e3cfc455118fc"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "c4bc58d9229ead19776ac05792f8ab9aebce316d"
+          "sha": "612e7bec94203bef029619cba52bec3e39b08458"
+        },
+        {
+          "path": "sections/alternatives.md",
+          "sha": "662cc6505962dbf1198751000b4230dfbb08dc11"
+        },
+        {
+          "path": "sections/alternatives.md.tmpl",
+          "sha": "234ae2582a4129b88e93dc77589df0ce39571189"
         },
         {
           "path": "sections/design-and-handoff.md",
-          "sha": "ed8b3c53c0916b75a1a9e96b754349ea3f81c305"
+          "sha": "e994602f7e138b51242e6248af480844c40a2c33"
         },
         {
           "path": "sections/design-and-handoff.md.tmpl",
-          "sha": "2e46a286d3c576afb9afbd25c1b5a04d088e01b0"
+          "sha": "ad3e1309b44585a5f4b1a84a0cffdc5a477352ac"
         },
         {
           "path": "sections/landscape.md",
-          "sha": "889deb4949b51503e5d304c365db468b11b15159"
+          "sha": "72658897077227720a01f4f4110dae628af8d349"
         },
         {
           "path": "sections/landscape.md.tmpl",
-          "sha": "942440bb2a2c2f7b8454d2b85a9f2da7521ee78c"
+          "sha": "1e598001488809c9459fd473d64e45ac8f8fc7e8"
         },
         {
           "path": "sections/manifest.json",
-          "sha": "eb68189ce110ef6e5d46e5f7684071f58d30b0ba"
+          "sha": "e4831ed9f6fa9bf5c33a03416cedda2a910d0ea1"
         },
         {
           "path": "sections/phase-2a-startup-diagnostic.md",
-          "sha": "399bf3bdfb21b844320c5e651faf286da42e87cc"
+          "sha": "51b108fc331c4d575f1d049187152c66564235b2"
         },
         {
           "path": "sections/phase-2a-startup-diagnostic.md.tmpl",
-          "sha": "a837278aa5ce1bd955c29d1f64874b654a13c370"
+          "sha": "d2d6b82f05b5b675d4f6c50fbc378cb38778c2a3"
         },
         {
           "path": "sections/phase-2b-builder-brainstorm.md",
-          "sha": "544c7a480b40b66330bfd1fdca92de52d8f2989b"
+          "sha": "9671fe2c8a542fa752e8ea7e3b174762a5c1192b"
         },
         {
           "path": "sections/phase-2b-builder-brainstorm.md.tmpl",
-          "sha": "5b8d5ddaa56459ab0cb8ca0aaf42c6e6719174cd"
+          "sha": "3b7e9c0053b8f3128822a85296f96378d83c7368"
         },
         {
           "path": "sections/phase-2c-pivot-discovery.md",
@@ -53715,7 +56458,23 @@
         },
         {
           "path": "sections/preamble.md",
-          "sha": "01d4805a03bcd6a2438b37149df28237d05c7f36"
+          "sha": "5585e9afd8bffc40404725baa614f4bd9371b223"
+        },
+        {
+          "path": "sections/preflight.md",
+          "sha": "49c1edf48cb394e656669ca2ef9595689ab0762c"
+        },
+        {
+          "path": "sections/preflight.md.tmpl",
+          "sha": "6156cc52f99ce35230612fa5c4eb6110ca0ff58a"
+        },
+        {
+          "path": "sections/premises.md",
+          "sha": "17b038ab6bbfb1321b4bb41cb5fa37af44ef0489"
+        },
+        {
+          "path": "sections/premises.md.tmpl",
+          "sha": "65928d67cd33df90d55c2733149f755fcc12f061"
         },
         {
           "path": "sections/second-opinion.md",
@@ -53724,6 +56483,14 @@
         {
           "path": "sections/second-opinion.md.tmpl",
           "sha": "a71070840d6a978bd324b3208f0d9ae6334ba59e"
+        },
+        {
+          "path": "sections/third-party-actions.md",
+          "sha": "12b7245b78a82189c180bd14b014d2f169a965e3"
+        },
+        {
+          "path": "sections/third-party-actions.md.tmpl",
+          "sha": "06f83ab182803add205e3c81a641036fb7a82018"
         },
         {
           "path": "sections/visual-design.md",
@@ -53744,11 +56511,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "open-gstack-browser",
-      "contentHash": "43ab6e1f",
+      "contentHash": "3dc38d15",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "6477d448158fde13d5683997a0680171ea3554df"
+          "sha": "4a62c811588baed9d13eed3dd7c067a250d50f6d"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -53816,11 +56583,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "pair-agent",
-      "contentHash": "65977aeb",
+      "contentHash": "30d5e2de",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "ee84a5e9ab7851c7376a5e3527368ab4379981f5"
+          "sha": "059a4c5dc28722ea6b4fe8e161bf0f8780665be5"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -53828,7 +56595,7 @@
         },
         {
           "path": "sections/preamble.md",
-          "sha": "01d4805a03bcd6a2438b37149df28237d05c7f36"
+          "sha": "5585e9afd8bffc40404725baa614f4bd9371b223"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/pair-agent"
@@ -53841,15 +56608,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "plan-ceo-review",
-      "contentHash": "21bd4bb3",
+      "contentHash": "975cee27",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "26435ad4cd4288cc2c8a3937dbc5b43c8a5fd240"
+          "sha": "88918d15fcc5a79cb9d9de341a16b79b9f98c55c"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "adb9386eafb76e2935fbd806ec329066689f9350"
+          "sha": "47f86b04f14704e24387d6e6a98285f3f199b2b3"
         },
         {
           "path": "bin/mode-handoff-hook",
@@ -53869,19 +56636,19 @@
         },
         {
           "path": "sections/manifest.json",
-          "sha": "4e9c673f197b254118eaa3fe75c43b0c69496b3f"
+          "sha": "11634bd32bfe919f0769c97ec39a9467447ab404"
         },
         {
           "path": "sections/preamble.md",
-          "sha": "01d4805a03bcd6a2438b37149df28237d05c7f36"
+          "sha": "5585e9afd8bffc40404725baa614f4bd9371b223"
         },
         {
           "path": "sections/review-sections.md",
-          "sha": "30d464549e96d5c6a3a9d0077e9710c329369b08"
+          "sha": "b0c799689183cf849d39ed5690dc8153a8d06b07"
         },
         {
           "path": "sections/review-sections.md.tmpl",
-          "sha": "7d81182b963ef890f7f019ad2bbe4b78e5295e30"
+          "sha": "f2023cb6f296fee709733ebfd2081e0e712f473f"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/plan-ceo-review"
@@ -53894,11 +56661,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "plan-design-review",
-      "contentHash": "4facd2bb",
+      "contentHash": "ed6ecec4",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "fec8b504927b51d658f443417ae172da408ee83d"
+          "sha": "4c3a5e5862485148abca46cfca7055f1ac48a50b"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -53918,7 +56685,7 @@
         },
         {
           "path": "sections/preamble.md",
-          "sha": "01d4805a03bcd6a2438b37149df28237d05c7f36"
+          "sha": "5585e9afd8bffc40404725baa614f4bd9371b223"
         },
         {
           "path": "sections/review-sections.md",
@@ -53939,11 +56706,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "plan-devex-review",
-      "contentHash": "8ba14bfd",
+      "contentHash": "a845688f",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "8c728570f663a6ebdb375add01fa05645e46ffb5"
+          "sha": "a451473dcc5ef7ab15d82b352f2cb48aefb9a2cf"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -53967,7 +56734,7 @@
         },
         {
           "path": "sections/preamble.md",
-          "sha": "01d4805a03bcd6a2438b37149df28237d05c7f36"
+          "sha": "5585e9afd8bffc40404725baa614f4bd9371b223"
         },
         {
           "path": "sections/review-sections.md",
@@ -53984,19 +56751,19 @@
       "id": "garrytan/gstack@plan-eng-review",
       "trust": "trusted",
       "name": "plan-eng-review",
-      "description": "Use when you plan a feature before building it, or review a plan: locks in architecture, data flow, diagrams, edge cases, test coverage and performance. Use for: plan a feature, review architecture, eng plan review. (gstack)",
+      "description": "Use when planning a feature or reviewing a plan: locks in architecture, data flow, edge cases, tests and performance. Use for: plan a feature, review architecture, eng plan review. (gstack)",
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "plan-eng-review",
-      "contentHash": "3f13a6db",
+      "contentHash": "7991dc8d",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "f6922f9445fdb0b778e1e28485da9250931dd68b"
+          "sha": "36176eaabe648c838c561c6c9cc1cd53273767d5"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "f9a9d292835116470ddbcd400a8365a70977b0ee"
+          "sha": "2297e8f602449008d5fddfb03fdcd46d1a71d2b0"
         },
         {
           "path": "sections/checklist.md",
@@ -54008,19 +56775,19 @@
         },
         {
           "path": "sections/manifest.json",
-          "sha": "d20e348757f01aa216f499d093c5479d3aaf21e7"
+          "sha": "f88093d66d435997d89790742d97755ad13b4fc9"
         },
         {
           "path": "sections/preamble.md",
-          "sha": "01d4805a03bcd6a2438b37149df28237d05c7f36"
+          "sha": "5585e9afd8bffc40404725baa614f4bd9371b223"
         },
         {
           "path": "sections/review-sections.md",
-          "sha": "b9f042241b2042df18c6cf31a32cdbb6859e8f30"
+          "sha": "74a05044b2dd5ffd4d2f374ac10ddbff3b520b6c"
         },
         {
           "path": "sections/review-sections.md.tmpl",
-          "sha": "8ff694c21ed3ef094a47d1d114a722dba9d8714a"
+          "sha": "4dfc8692ecde9a704a2d096a6e0804a6e4fed7e4"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/plan-eng-review"
@@ -54033,11 +56800,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "plan-tune",
-      "contentHash": "bb6de356",
+      "contentHash": "80b5049b",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "433aa0622fc072dd04f0e4d2e8908d456eb355b4"
+          "sha": "8ba5f70a6af5be9607827fefddf81f6832a1dcd5"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -54045,7 +56812,7 @@
         },
         {
           "path": "sections/preamble.md",
-          "sha": "01d4805a03bcd6a2438b37149df28237d05c7f36"
+          "sha": "5585e9afd8bffc40404725baa614f4bd9371b223"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/plan-tune"
@@ -54058,11 +56825,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "qa-only",
-      "contentHash": "39ecf017",
+      "contentHash": "a3ecc602",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "2f046f86c09dc33a5fa7321ff42d69f797d99de3"
+          "sha": "94def65cf08d5ffbf37b44678d90cc259c0f0411"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -54082,7 +56849,7 @@
         },
         {
           "path": "sections/preamble.md",
-          "sha": "01d4805a03bcd6a2438b37149df28237d05c7f36"
+          "sha": "5585e9afd8bffc40404725baa614f4bd9371b223"
         },
         {
           "path": "sections/reporting.md",
@@ -54103,15 +56870,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "qa",
-      "contentHash": "bc7e2c32",
+      "contentHash": "26e9b0e2",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "ade13deb0807191a91b6b8ebf3d1c4a73b09cc89"
+          "sha": "542b600fbd4c20eefea1b1b25780c21aa40da133"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "37ee0c7898c032effa21c7cee925f3012b2e7319"
+          "sha": "9d5ea6babe18c6c0f2dd839c6db096ebce2b8eee"
         },
         {
           "path": "references/issue-taxonomy.md",
@@ -54131,11 +56898,11 @@
         },
         {
           "path": "sections/browser-verify.md",
-          "sha": "61758c2db90692aeb272f39d22b832f7b3742a51"
+          "sha": "9ba247fc1945e2a1964c691a4a231658e9f7f422"
         },
         {
           "path": "sections/browser-verify.md.tmpl",
-          "sha": "86922c31a589a3a618ec814dd389a93817db0baf"
+          "sha": "909c614c0d48b4ff21bc02d6ab8676658be97b05"
         },
         {
           "path": "sections/exploratory.md",
@@ -54146,12 +56913,20 @@
           "sha": "9cd5576ee3b9d7f8b220500ecbd84bfbc500de1d"
         },
         {
+          "path": "sections/fix-loop-and-report.md",
+          "sha": "0cb8d6f1527360f235ff0174fe18e453826544d7"
+        },
+        {
+          "path": "sections/fix-loop-and-report.md.tmpl",
+          "sha": "808d667712a409584531d5c3a6487cc72a7e4d31"
+        },
+        {
           "path": "sections/manifest.json",
-          "sha": "5b974d9d3f3d7bda095b4f49a5876b6632d39506"
+          "sha": "f6611fe61bbefdc0bc0485ecb9c0f9d9b40e8420"
         },
         {
           "path": "sections/preamble.md",
-          "sha": "01d4805a03bcd6a2438b37149df28237d05c7f36"
+          "sha": "5585e9afd8bffc40404725baa614f4bd9371b223"
         },
         {
           "path": "sections/qa-patterns.md",
@@ -54187,11 +56962,11 @@
         },
         {
           "path": "sections/worst-case.md",
-          "sha": "4eb43d2b0fd6727af51a8eb2a55d0515ca5f28b8"
+          "sha": "b5e592c71b054698b44a3874b02e59ef50afe60e"
         },
         {
           "path": "sections/worst-case.md.tmpl",
-          "sha": "e4a8ecfb998e850899a6804f25766693eaa4a54f"
+          "sha": "d435e719344b2e7af7cf187e822af178f2cd362d"
         },
         {
           "path": "templates/functional-report-template.md",
@@ -54212,11 +56987,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "qm/sandbox/skills/gstack-plan",
-      "contentHash": "9ee6e880",
+      "contentHash": "20207644",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "f2be61e4d23a7985d6c5b64bc420abf5bf5435c4"
+          "sha": "b1ac862fd692ecd1ce28cbe1ba7ffc403b584e50"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/qm/sandbox/skills/gstack-plan"
@@ -54229,11 +57004,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "qm/sandbox/skills/gstack-review",
-      "contentHash": "ae9f4cee",
+      "contentHash": "aa018db8",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "807e033d428abd9cee8f3c2a43366c5a374a8e91"
+          "sha": "0586daae59f803bfab24417216912772c6d30264"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/qm/sandbox/skills/gstack-review"
@@ -54246,11 +57021,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "retro",
-      "contentHash": "902ecff1",
+      "contentHash": "2a6d993e",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "f0be3ef713adbf68745315486bab84bac521057c"
+          "sha": "2f85c2f8fada088aae544d067ea21ce414142258"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -54262,7 +57037,7 @@
         },
         {
           "path": "sections/preamble.md",
-          "sha": "01d4805a03bcd6a2438b37149df28237d05c7f36"
+          "sha": "5585e9afd8bffc40404725baa614f4bd9371b223"
         },
         {
           "path": "sections/report-format.md",
@@ -54283,15 +57058,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "review",
-      "contentHash": "c823e8d9",
+      "contentHash": "ecf3f990",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "6525a28e66fdd562a7eed7640b1268cfc5a1069f"
+          "sha": "c76641c4e9b569a00d3f3baf9639868e896f6da5"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "40a4de01bfd354f195a28890a154c0a15bd5243e"
+          "sha": "1861b06b462cfaa3af9349c1a269500392bb1600"
         },
         {
           "path": "TODOS-format.md",
@@ -54299,7 +57074,7 @@
         },
         {
           "path": "checklist.md",
-          "sha": "074ff3d8208cd5c352b0000aee07d377ffae3ed5"
+          "sha": "c69bda9608478bba0526709c2644261e9f9e2356"
         },
         {
           "path": "design-checklist.md",
@@ -54314,6 +57089,18 @@
           "sha": "1c5812b8c6b8ba6d2f1d1310eeb62fe733c60118"
         },
         {
+          "path": "references/blocker-gate.md",
+          "sha": "8d223cdf703c26c1965bce945f88d336ee8e3b33"
+        },
+        {
+          "path": "references/secondary-flows.md",
+          "sha": "44aa82baa07eba6f9cb57739f628cc576baa29f6"
+        },
+        {
+          "path": "references/specialist-dispatch.md",
+          "sha": "de708a2b23c947c2e51e0409231f95d70ec7921a"
+        },
+        {
           "path": "sections/adversarial.md",
           "sha": "dd334ad1937cbadb63bd788b60abd251e38e60a1"
         },
@@ -54322,20 +57109,28 @@
           "sha": "dd691cd575866f466e48ce0ce8f858c9619e03c0"
         },
         {
+          "path": "sections/full-workflow.md",
+          "sha": "0071c73062ff4294da6a553724843d731961d448"
+        },
+        {
+          "path": "sections/full-workflow.md.tmpl",
+          "sha": "3fc2b0bfdfff3e92ce36e73564c9ca5d8cc45e78"
+        },
+        {
           "path": "sections/manifest.json",
-          "sha": "179e20e760b4ffd1900c40b19cebbcdcc4b4877c"
+          "sha": "b960fda16db668d4fda8c9018a374a7e9694f679"
         },
         {
           "path": "sections/plan-completion.md",
-          "sha": "46861e5ac16ce586cada27242aa659ee5197e81e"
+          "sha": "d57121efc90999f0e5a1893d232cb6ea3587a54e"
         },
         {
           "path": "sections/plan-completion.md.tmpl",
-          "sha": "0faa30190d9bf97d0666f7bdd136ad2316babefe"
+          "sha": "65a63a263cffb92d7d716b531c77571c7320384f"
         },
         {
           "path": "sections/preamble.md",
-          "sha": "01d4805a03bcd6a2438b37149df28237d05c7f36"
+          "sha": "5585e9afd8bffc40404725baa614f4bd9371b223"
         },
         {
           "path": "sections/review-army.md",
@@ -54347,11 +57142,11 @@
         },
         {
           "path": "sections/shared-code-reuse.md",
-          "sha": "9aca55812a2998114e6a101c6d9e3141ec906e92"
+          "sha": "46f61ee679fd9ed76f2664b9961cfc7757cda8a5"
         },
         {
           "path": "sections/shared-code-reuse.md.tmpl",
-          "sha": "cfd1ea30e4dea93090ac067867db55b315fb383b"
+          "sha": "c26aba9e480da4a78e5cc06104218fff43f94a5f"
         },
         {
           "path": "specialists/api-contract.md",
@@ -54404,11 +57199,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "runaway-stopper",
-      "contentHash": "6c7d173c",
+      "contentHash": "aa07f68d",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "72322db704d92df12898ad910c6949a32da5db91"
+          "sha": "d00e6c6f5a4964eb8a05240af1a39b33a6780d59"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -54433,11 +57228,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "scrape",
-      "contentHash": "eecf81e7",
+      "contentHash": "ba5e2b3f",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "473019b6d0f38919b16b4a4107b9caffe93a95ac"
+          "sha": "4f5e8f45611c9db5d9b3adf929beab703d3f730a"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -54454,11 +57249,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "setup-browser-cookies",
-      "contentHash": "0eb40695",
+      "contentHash": "6d573b79",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "7f7187581c2daca025dec93d205c9381b781ac5c"
+          "sha": "fa7dcabcdd2172f922ad4a9819df2821f648f2b4"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -54475,11 +57270,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "setup-deploy",
-      "contentHash": "6c634d0d",
+      "contentHash": "cb5ccd8c",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "a0f60252df89805f0585cad21547690bd0793122"
+          "sha": "77c8f0580d3b8581310167821c662c56e90641b9"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -54487,7 +57282,7 @@
         },
         {
           "path": "sections/preamble.md",
-          "sha": "01d4805a03bcd6a2438b37149df28237d05c7f36"
+          "sha": "5585e9afd8bffc40404725baa614f4bd9371b223"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/setup-deploy"
@@ -54500,15 +57295,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "setup-gbrain",
-      "contentHash": "c668bc60",
+      "contentHash": "a8ae4f55",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "0fe4227035784974a0afcb4dc0cc915b39a6b3e0"
+          "sha": "9ede187a132cb98ab2fcaf0972efc765c8b707d8"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "05775428c03e452eb1962d8b51c9b3500c825938"
+          "sha": "8429e79a113565581553acc95dc9c95a51827c1d"
         },
         {
           "path": "memory.md",
@@ -54552,7 +57347,7 @@
         },
         {
           "path": "sections/preamble.md",
-          "sha": "01d4805a03bcd6a2438b37149df28237d05c7f36"
+          "sha": "5585e9afd8bffc40404725baa614f4bd9371b223"
         },
         {
           "path": "sections/transcript-gate.md",
@@ -54573,11 +57368,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "skillify",
-      "contentHash": "22534fd5",
+      "contentHash": "34423592",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "e4fb012f73d4f0723098170ba8c4e4c9a7c3ca1a"
+          "sha": "abb9089d86e9104345daf33996634e53e6dad04f"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -54585,7 +57380,7 @@
         },
         {
           "path": "sections/preamble.md",
-          "sha": "01d4805a03bcd6a2438b37149df28237d05c7f36"
+          "sha": "5585e9afd8bffc40404725baa614f4bd9371b223"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/skillify"
@@ -54598,11 +57393,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "spec",
-      "contentHash": "98749bf8",
+      "contentHash": "9a587ddc",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "323065ae9ef2d962a3f71e3f7be09f167c9d19cb"
+          "sha": "8b60e8c59446065e521c86a281c455231c96bdb6"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -54622,7 +57417,7 @@
         },
         {
           "path": "sections/preamble.md",
-          "sha": "01d4805a03bcd6a2438b37149df28237d05c7f36"
+          "sha": "5585e9afd8bffc40404725baa614f4bd9371b223"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/spec"
@@ -54635,11 +57430,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "sync-gbrain",
-      "contentHash": "79b3b793",
+      "contentHash": "cec73f6e",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "afa05b5e5883e0083e5cd3a3cb0a7a4863397d7d"
+          "sha": "fd672261033191068010b493e337512ef46cc817"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -54647,7 +57442,7 @@
         },
         {
           "path": "sections/preamble.md",
-          "sha": "01d4805a03bcd6a2438b37149df28237d05c7f36"
+          "sha": "5585e9afd8bffc40404725baa614f4bd9371b223"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/sync-gbrain"
@@ -54660,11 +57455,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "test-audit",
-      "contentHash": "1e834f22",
+      "contentHash": "ba834ffd",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "348b8627170cb5d0c19bf143fe0cc0a9c41f3a08"
+          "sha": "48ec8b05344c816408a13dd9bbedb36a679c4a80"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -54672,7 +57467,7 @@
         },
         {
           "path": "sections/preamble.md",
-          "sha": "01d4805a03bcd6a2438b37149df28237d05c7f36"
+          "sha": "5585e9afd8bffc40404725baa614f4bd9371b223"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/test-audit"
@@ -54735,11 +57530,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "ubicloud",
-      "contentHash": "297c2eed",
+      "contentHash": "e05917f4",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "9a39a08c7dec56f187c29d1be13572409d21ba28"
+          "sha": "3272d705a7aedbd6e54b351ca755140fffcc0740"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -54747,7 +57542,7 @@
         },
         {
           "path": "sections/preamble.md",
-          "sha": "01d4805a03bcd6a2438b37149df28237d05c7f36"
+          "sha": "5585e9afd8bffc40404725baa614f4bd9371b223"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/ubicloud"
@@ -54781,11 +57576,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "write-skill",
-      "contentHash": "188e06df",
+      "contentHash": "0106e6cc",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "a86adbe270ee85e47e732410188e87508260f2ab"
+          "sha": "645eb5f35c8a69bbc1f14572057d8d69272aa235"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -54797,7 +57592,7 @@
         },
         {
           "path": "sections/preamble.md",
-          "sha": "01d4805a03bcd6a2438b37149df28237d05c7f36"
+          "sha": "5585e9afd8bffc40404725baa614f4bd9371b223"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/write-skill"
