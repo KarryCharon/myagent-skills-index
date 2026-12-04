@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": 1796283142997,
+  "generatedAt": 1796371181052,
   "skills": [
     {
       "id": "anthropics/skills@academy-guide",
@@ -7406,7 +7406,7 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "plugins/nvidia-bionemo/skills/cuequivariance-torch",
-      "contentHash": "6dd76f8e",
+      "contentHash": "d93ae5d7",
       "files": [
         {
           "path": "SKILL.md",
@@ -7502,7 +7502,7 @@
         },
         {
           "path": "evals/setup_cpu.sh",
-          "sha": "fd1a28ed4fd621dc1bbaa6d03dd1e6bbee350a38"
+          "sha": "3e677849e35064cc8cc1523be82e6968165dafbe"
         },
         {
           "path": "scripts/requirements.txt",
@@ -21596,6 +21596,59 @@
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/cuml"
+    },
+    {
+      "id": "NVIDIA/skills@cuopt-mip-algorithm-discovery",
+      "trust": "trusted",
+      "name": "cuopt-mip-algorithm-discovery",
+      "description": "Run an autonomous research loop to find the best cuOpt solve strategy for MIP instances from the same family, improving feasible solution quality and reducing optimality gaps.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "skills/cuopt-mip-algorithm-discovery",
+      "contentHash": "66501e24",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "ca143568bfb83e235fbc5fd764c75ba0e2e99f1b"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "fca0031b6c68fd48ea5b9b9e975e0f87d24e8858"
+        },
+        {
+          "path": "assets/dashboard.html",
+          "sha": "d61aca82df5d714efde6b751577ef6b284c81f11"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "9cf38416e80e2ebb9ba88a650ad8569bcbc5bbe3"
+        },
+        {
+          "path": "scripts/check_feasibility.py",
+          "sha": "c22d5ebfdd3a031f088d55cad3e48fe480263462"
+        },
+        {
+          "path": "scripts/check_modifications.py",
+          "sha": "9ceaa0220265fa38964094faf1040385c26cf636"
+        },
+        {
+          "path": "scripts/evaluate.py",
+          "sha": "73d05707ea41c2bfbd96a0501ae401bd068de8f1"
+        },
+        {
+          "path": "scripts/solve.py",
+          "sha": "0340c29d5280f812c6808f2f5fe91d67dd2b8382"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "7570cf63cb63f397b8342a95651c4953964b6f14"
+        },
+        {
+          "path": "skill.oms.sig",
+          "sha": "0f28c4c612393a78d012c73abd2688822575827d"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/cuopt-mip-algorithm-discovery"
     },
     {
       "id": "NVIDIA/skills@cuopt-multi-objective-exploration",
@@ -38003,11 +38056,11 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/nvidia-ontology-management",
-      "contentHash": "fe637c64",
+      "contentHash": "d8b3a7e7",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "85e0123c851852e96d1db79563a137c18736eb5c"
+          "sha": "68d1541c24be165395533e1899d50522ac7b992a"
         },
         {
           "path": "SKILL.md",
@@ -38031,15 +38084,15 @@
         },
         {
           "path": "references/write-api.md",
-          "sha": "707d893842dbd0295588cc9f4a2281b144a51589"
+          "sha": "4cf606305eb345098c6f7908209c903243282444"
         },
         {
           "path": "skill-card.md",
-          "sha": "268c28836e94432450a7d96aabc43f9f7cc3e575"
+          "sha": "1c626908145e4ffc41210db3026e126647cb5478"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "2fa6c3811f32d4eb121823fa866b969364c7c43e"
+          "sha": "83271c49224bcafa5fb445496a88cc1d55339d60"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/nvidia-ontology-management",
@@ -53087,27 +53140,27 @@
       "id": "garrytan/gstack@autoplan",
       "trust": "trusted",
       "name": "autoplan",
-      "description": "Auto-review pipeline — runs the CEO, design, eng and DX reviews in order (lean run: one reviewer), auto-deciding. Use for: run all reviews, automatic review pipeline. (gstack)",
+      "description": "Auto-review pipeline: runs CEO, design, eng and DX reviews in order, auto-deciding. Use for: run all reviews, automatic review pipeline. (gstack)",
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "autoplan",
-      "contentHash": "249a35b4",
+      "contentHash": "55d554bf",
       "files": [
         {
           "path": "DRIVER.md",
-          "sha": "92993c0fc7fea63c9dfce3ec8607f72f422285f5"
+          "sha": "fc12a32353236493d0b58761ff195ab16ed42ad1"
         },
         {
           "path": "DRIVER.md.tmpl",
-          "sha": "b006ac558f333773b8eb230d8f00650bd56f9d21"
+          "sha": "0e7291005fde90c0fe95cb11513f5d64341077c8"
         },
         {
           "path": "SKILL.md",
-          "sha": "e733c69035a07e02666c6820ba0f704c51a457a0"
+          "sha": "0bd87b00c272c1d163a6fb6fb038977d44792697"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "f04e872f94b14ea9c5be32440381f4f7781e1133"
+          "sha": "d8aef6ccb1c6bed700befd204825c12fb45327e3"
         },
         {
           "path": "bin/guard-journal.ts",
@@ -53183,11 +53236,11 @@
         },
         {
           "path": "sections/intake-and-preflight.md",
-          "sha": "1acc029166b229d85a4fc19e969e787909717589"
+          "sha": "3436427c763dcfda23de61db8d7023d17552fc95"
         },
         {
           "path": "sections/intake-and-preflight.md.tmpl",
-          "sha": "09ef136e5c7c8ad5872b684f68b885355f91320b"
+          "sha": "850fb558958319efe90a64c1cf4b49262f864236"
         },
         {
           "path": "sections/manifest.json",
@@ -53286,11 +53339,11 @@
       "id": "garrytan/gstack@browse",
       "trust": "trusted",
       "name": "browse",
-      "description": "Drive a real browser through Aside: open a page, read it, click through a flow, take screenshots, check console errors. Use for: browse a page, open this url, take page screenshot. (gstack)",
+      "description": "Drive a real browser via Aside: open pages, click flows, take screenshots, check console. Use for: browse a page, open this url, take page screenshot. (gstack)",
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "browse",
-      "contentHash": "29e396ea",
+      "contentHash": "1b9b9993",
       "files": [
         {
           "path": "PLAN-snapshot-dropdown-interactive.md",
@@ -53298,11 +53351,11 @@
         },
         {
           "path": "SKILL.md",
-          "sha": "d3834e527b39e88eacfd116f453b942a2ab7656b"
+          "sha": "d53cd5d120f7372d6f50df60467234c203ef1f5e"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "5aacf9e70f341ec0f1f9644bcc6ea95ec04a48eb"
+          "sha": "5874625c878115f9f9111785e298d2215f54d784"
         },
         {
           "path": "bin/find-browse",
@@ -53410,7 +53463,7 @@
         },
         {
           "path": "src/commands.ts",
-          "sha": "054dea5a3b5a99fc7bf47f6bbf0b28fbaa389f33"
+          "sha": "8dc427ca6947580e288fdf266667479ae73765b0"
         },
         {
           "path": "src/config.ts",
@@ -53630,7 +53683,7 @@
         },
         {
           "path": "src/server.ts",
-          "sha": "0bbb711e534609060f0eda7e0b07324fc1a69bf3"
+          "sha": "6f08b4cc3a671dfa0d46d95cf05154a563301d0d"
         },
         {
           "path": "src/session-cookie-store.ts",
@@ -54338,7 +54391,7 @@
         },
         {
           "path": "test/security-adversarial-fixes.test.ts",
-          "sha": "a1eae9bfb6ced56497af2811e9fd6efaafd32d19"
+          "sha": "9e1bc0d18aeb353631f0dc21aea3476f637f2748"
         },
         {
           "path": "test/security-adversarial.test.ts",
@@ -54758,19 +54811,19 @@
       "id": "garrytan/gstack@captain",
       "trust": "trusted",
       "name": "captain",
-      "description": "Run a crew of coding agents from one controller (also /crew): lanes send READY blocks and never merge; the controller merges through trains, keeps the digest, relays approvals, fixes flakes daily. Use for: captain, crew. (gstack)",
+      "description": "Control a crew of coding agents (/crew): lanes send READY; controller merges trains, keeps the digest, and fixes flakes. Use for: captain, crew. (gstack)",
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "captain",
-      "contentHash": "9917cd38",
+      "contentHash": "37a072f9",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "7e8101aac2276b6f15c29f1a8969a07fbbfd18b3"
+          "sha": "f731133292d4af3f851e0fc0ae6a51b281074d27"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "edb730e3a9f8218a0dee65091dad208182a90967"
+          "sha": "190c807d65d31a1de26b3fa74ac784534dbbb0f8"
         },
         {
           "path": "sections/preamble.md",
@@ -54855,7 +54908,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "capy/skill/gstack",
-      "contentHash": "4122f37f",
+      "contentHash": "6892e92c",
       "files": [
         {
           "path": "SKILL.md",
@@ -54863,11 +54916,11 @@
         },
         {
           "path": "captain.md",
-          "sha": "c9c1aa4513b05fd63b4df5a95078a178d37e5895"
+          "sha": "fdef257d1e9695be35c28d1652a34b33baf21c26"
         },
         {
           "path": "factory.md",
-          "sha": "6b963bd1150bda644d3ffa2b77dc59f5735edc63"
+          "sha": "fa51d4a47f76e7456667477a138616899e07fad2"
         },
         {
           "path": "lane-card.md",
@@ -54888,7 +54941,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "careful",
-      "contentHash": "ec2c41ae",
+      "contentHash": "4eabdc3a",
       "files": [
         {
           "path": "SKILL.md",
@@ -54900,7 +54953,7 @@
         },
         {
           "path": "bin/check-careful.sh",
-          "sha": "d9a0c12ea69011a07c76c031b20e604158bd8864"
+          "sha": "b805e9cc7482aab29f8cb257b43661a598b39acf"
         },
         {
           "path": "bin/hook-extract.sh",
@@ -55032,19 +55085,19 @@
       "id": "garrytan/gstack@design-consultation",
       "trust": "trusted",
       "name": "design-consultation",
-      "description": "Design consultation: understands your product, researches the landscape, proposes a complete design system (aesthetic, typography, color, layout, spacing, motion), and generates font+color preview... (gstack)",
+      "description": "Design consultation: researches your space, proposes a complete design system, and previews fonts and colors. Use for: design system, create a brand. (gstack)",
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "design-consultation",
-      "contentHash": "755d3909",
+      "contentHash": "bda49b54",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "c7e419969f9f181568dd06211c58391d0e7ace50"
+          "sha": "25e8979587b1cec275f4d12ef283726eb6597f17"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "33385b4ed8acc1ebd6da11a030a04393f78dcce0"
+          "sha": "6e262bacac82d61dc0c53db8875fb6f5320a0dd2"
         },
         {
           "path": "sections/manifest.json",
@@ -55199,19 +55252,19 @@
       "id": "garrytan/gstack@design-review",
       "trust": "trusted",
       "name": "design-review",
-      "description": "Designer's eye QA: finds visual inconsistency, spacing issues, hierarchy problems, AI slop patterns, and slow interactions — then fixes them; --build checks UI while you build it. Use for: visual design audit, design qa. (gstack)",
+      "description": "Designer's eye QA: finds and fixes visual, spacing, hierarchy issues; --build checks UI while you build it. Use for: visual design audit, design qa. (gstack)",
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "design-review",
-      "contentHash": "b825dee9",
+      "contentHash": "ae2d2abe",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "65132232239596a7393ffc326cb57ca3a81197b9"
+          "sha": "3f563fedc9b40c008d558ba46ad759c15a50bedb"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "33867a4488b6a1f640ceff00144cae6ea072f284"
+          "sha": "35bef1f650d7233c030fd87218e1341ef86ff833"
         },
         {
           "path": "sections/build-loop.md",
@@ -55272,19 +55325,19 @@
       "id": "garrytan/gstack@design-shotgun",
       "trust": "trusted",
       "name": "design-shotgun",
-      "description": "Design shotgun: generate multiple AI design variants, open a comparison board, collect structured feedback, and iterate. Use for: explore design variants, build working versions. (gstack)",
+      "description": "Design shotgun: generate AI design variants, open a comparison board, get feedback, iterate. Use for: explore design variants, build working versions. (gstack)",
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "design-shotgun",
-      "contentHash": "d7034e03",
+      "contentHash": "12bb7cc9",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "3f4292c2ed4e6553a7db11d71b0731f3c7d051e3"
+          "sha": "bd9c9e97630db7237fed4b8f4d834b3dd03db4c3"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "6b2551dd9137d9b664bfd5af4577719ad7918fa2"
+          "sha": "4873f0287391bdc99330829d7d1805739897a750"
         },
         {
           "path": "assets/variant-switcher.js",
@@ -55367,19 +55420,19 @@
       "id": "garrytan/gstack@diagram",
       "trust": "trusted",
       "name": "diagram",
-      "description": "Turn an English description (or mermaid source) into a diagram triplet: the source, an editable .excalidraw file you can open on excalidraw.com, and rendered SVG + PNG. Use for: make a diagram, draw a diagram. (gstack)",
+      "description": "Turn English or mermaid into a diagram triplet: source, editable .excalidraw file, and rendered SVG + PNG. Use for: make a diagram, draw a diagram. (gstack)",
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "diagram",
-      "contentHash": "cec4d46a",
+      "contentHash": "98343eba",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "9a4b3fb576e9f270b3844c4ef011fa7aed872739"
+          "sha": "2172940db63402546954bd7609ea39ebe518fbb5"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "e44afe0e052600c03560b7bd23ef9c0b4c4a74a2"
+          "sha": "cee9379b2bc976620d94a65dc6315c8740dfa240"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/diagram"
@@ -55388,19 +55441,19 @@
       "id": "garrytan/gstack@digital-twin",
       "trust": "trusted",
       "name": "digital-twin",
-      "description": "Headless end-to-end tests with local, contract-checked fakes of external APIs (Stripe, Slack, GitHub, OAuth). Use for: mock stripe, test webhooks. (gstack)",
+      "description": "Use when testing or verifying external APIs, webhooks, OAuth, billing, email, multi-service workers without live keys or mocks. Use for: digital twin. (gstack)",
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "digital-twin",
-      "contentHash": "9608e65a",
+      "contentHash": "a4453c12",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "ce58823a799ca73d722fce3a311b54cf4eeca8a8"
+          "sha": "2083b61cbe97c3e15e235b748f8f925f6ce3336c"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "fd7c687fa62f6baf6153b2d97752dfa0f5f5fa1d"
+          "sha": "73ea6a375f39391c0d4e1150c5fd0fc88beae3b2"
         },
         {
           "path": "references/contract-honesty.md",
@@ -56030,15 +56083,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "landing-report",
-      "contentHash": "901357df",
+      "contentHash": "07859d45",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "baefcb36d0e161a24d5b1acdf8cfdda2393dfd0c"
+          "sha": "af5207f14144a653473d69c9e0e7c47b4d4970ef"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "0c19223911c9cdf619a65288b3c539aa98109310"
+          "sha": "a8aa6e9817985af8fdfe08316d15f168366e7cd5"
         },
         {
           "path": "sections/preamble.md",
@@ -56055,15 +56108,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "learn",
-      "contentHash": "90ec6790",
+      "contentHash": "b4894e0a",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "7404fd0d85af98c4c761216c6b112381dba58f3f"
+          "sha": "de7b0ede8ac431f3891bbe94489479906ec6a438"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "e0f3a430e31c4ceb16210519202df9859330f628"
+          "sha": "cbb584efca526f5cdc5712d48a36100d1de6c69a"
         },
         {
           "path": "sections/manifest.json",
@@ -56088,19 +56141,19 @@
       "id": "garrytan/gstack@make-pdf",
       "trust": "trusted",
       "name": "make-pdf",
-      "description": "Always read first before any PDF (letters, essays, reports, resumes); don't hand-code ReportLab, WeasyPrint or fpdf: one command turns markdown into a finished PDF, faster. Use for: create pdf, write pdf, export pdf. (gstack)",
+      "description": "Read first before any PDF — skip ReportLab, WeasyPrint or fpdf: one command turns markdown into a PDF. Use for: create pdf, write pdf, export pdf. (gstack)",
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "make-pdf",
-      "contentHash": "501b95e2",
+      "contentHash": "05c4d7af",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "1009f204dff65ed5c32149e51a9a432143499969"
+          "sha": "02c8420a12741b888a9c996c22a2038ff603b412"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "0a7debabac61ba31a5951fed271d2ecd5f4fc2e9"
+          "sha": "2c97eebbc3cc06172a7bf642443d51ac15898fef"
         },
         {
           "path": "src/asideClient.ts",
@@ -56751,19 +56804,19 @@
       "id": "garrytan/gstack@plan-eng-review",
       "trust": "trusted",
       "name": "plan-eng-review",
-      "description": "Use when planning a feature or reviewing a plan: locks in architecture, data flow, edge cases, tests and performance. Use for: plan a feature, review architecture, eng plan review. (gstack)",
+      "description": "Use when planning a feature or reviewing a plan: locks in architecture, data flow, edge cases, tests. Use for: plan a feature, review architecture. (gstack)",
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "plan-eng-review",
-      "contentHash": "7991dc8d",
+      "contentHash": "14680adb",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "36176eaabe648c838c561c6c9cc1cd53273767d5"
+          "sha": "2316f90972fa031813603c8d2bdd92743aaec154"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "2297e8f602449008d5fddfb03fdcd46d1a71d2b0"
+          "sha": "1cbd67b447090da62a81dd7be6f758bd7791e6a0"
         },
         {
           "path": "sections/checklist.md",
@@ -57291,19 +57344,19 @@
       "id": "garrytan/gstack@setup-gbrain",
       "trust": "trusted",
       "name": "setup-gbrain",
-      "description": "Set up gbrain for this coding agent: install the CLI, initialize a local PGLite or Supabase brain, register MCP, capture per-remote trust policy. Use for: setup gbrain, install gbrain, connect gbrain. (gstack)",
+      "description": "Set up gbrain: install the CLI, initialize a PGLite or Supabase brain, register MCP and trust. Use for: setup gbrain, install gbrain, connect gbrain. (gstack)",
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "setup-gbrain",
-      "contentHash": "a8ae4f55",
+      "contentHash": "41bee1f4",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "9ede187a132cb98ab2fcaf0972efc765c8b707d8"
+          "sha": "00902d80c71a58c010230e5b90ea07aa2ac79c32"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "8429e79a113565581553acc95dc9c95a51827c1d"
+          "sha": "f8015bcfe4e95c3f964567bd5d91bb04d9e87c93"
         },
         {
           "path": "memory.md",
@@ -57426,19 +57479,19 @@
       "id": "garrytan/gstack@sync-gbrain",
       "trust": "trusted",
       "name": "sync-gbrain",
-      "description": "Keep gbrain current with this repo's code and refresh agent search guidance in CLAUDE.md and AGENTS.md. Use for: sync gbrain, refresh gbrain, reindex repo. (gstack)",
+      "description": "Keep gbrain current with this repo and refresh agent search guidance in CLAUDE.md and AGENTS.md. Use for: sync gbrain, refresh gbrain, reindex repo. (gstack)",
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "sync-gbrain",
-      "contentHash": "cec73f6e",
+      "contentHash": "0e95f008",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "fd672261033191068010b493e337512ef46cc817"
+          "sha": "d6ddf7162888072c65eb5734ac76ff8b9847f4e9"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "2aa3a0eadd3f0bbeabd281f8fd7ec9268f903329"
+          "sha": "9765006fac33bc93a27799d5ccb0e1fe656a8008"
         },
         {
           "path": "sections/preamble.md",
@@ -57526,19 +57579,19 @@
       "id": "garrytan/gstack@ubicloud",
       "trust": "trusted",
       "name": "ubicloud",
-      "description": "Run a heavy suite, build or eval on an ephemeral 16-vCPU Ubicloud VM: TTL-named VMs, a reaper, quota preflight and a hang watchdog. Use for: run on ubicloud, ubicloud vm, remote test run. (gstack)",
+      "description": "Run a suite, build or eval on an ephemeral 4-vCPU Ubicloud VM with reaper and watchdog. Use for: run on ubicloud, ubicloud vm, remote test run. (gstack)",
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "ubicloud",
-      "contentHash": "e05917f4",
+      "contentHash": "ec869179",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "3272d705a7aedbd6e54b351ca755140fffcc0740"
+          "sha": "fc2d345d32c806d092f89be159ccb7c16854f5da"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "5f5487db61f647e5ec8731f4df4bb297cdfe6d47"
+          "sha": "d9be1d7945fe6d40a777f20a3c62bf7f799e4ab5"
         },
         {
           "path": "sections/preamble.md",
@@ -57572,19 +57625,19 @@
       "id": "garrytan/gstack@write-skill",
       "trust": "trusted",
       "name": "write-skill",
-      "description": "Write a new agent skill or improve one without bloat: the edit ladder, levels, drift and size checks, full diets. Use for: write a skill, improve this skill. (gstack)",
+      "description": "Write or slim an agent skill without bloat: edit ladder, levels, drift and size checks, full diets. Use for: write a skill, improve this skill. (gstack)",
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "write-skill",
-      "contentHash": "0106e6cc",
+      "contentHash": "0610c1e5",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "645eb5f35c8a69bbc1f14572057d8d69272aa235"
+          "sha": "5d1728ef0102c7ef94a05e1816e4c399cc7f0b2f"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "03bddebfb60b3fbdbae271ae1b0ffeb2542900db"
+          "sha": "a177bac67bf26ea4ab63ec19965966620570efb0"
         },
         {
           "path": "references/diet.md",
