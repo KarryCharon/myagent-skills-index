@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": 1796417830962,
+  "generatedAt": 1796457484901,
   "skills": [
     {
       "id": "anthropics/skills@academy-guide",
@@ -21754,6 +21754,422 @@
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/cuopt-multi-objective-exploration"
+    },
+    {
+      "id": "NVIDIA/skills@cuphoton-align-fits",
+      "trust": "trusted",
+      "name": "cuphoton-align-fits",
+      "description": "Reproject FITS exposures onto a chosen reference image with cuPhoton xRep. Use for matching celestial WCS grids, preserving mask bits during resampling, or checking alignment before comparing images.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "skills/cuphoton-align-fits",
+      "contentHash": "df71c7dd",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "1bb7a0e2dc086f29939720e20f7484eb360fbd75"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "f2b17ccea63b896dfb4aa49adb6a57f471c658f7"
+        },
+        {
+          "path": "evals/EVAL.md",
+          "sha": "f63f91ea529b8b0d3bd9e8f3fbe13ba4be19be20"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "c30fe1f800cef26cf8744c81188966fd1751fe88"
+        },
+        {
+          "path": "evals/files/aligned_cube.fits",
+          "sha": "c86e60542e3f17f4aefa3e7f0d79a4e4b7f5c2ac"
+        },
+        {
+          "path": "evals/files/calexp_0042.fits",
+          "sha": "ed7bd9c9ef2e8279f4162077d2f4d66d94116304"
+        },
+        {
+          "path": "evals/files/epoch_1.fits",
+          "sha": "6a9b1301f2336ccb87a5b4eaf34955a1511668eb"
+        },
+        {
+          "path": "evals/files/epoch_2.fits",
+          "sha": "596d0d42fc5a43e21a0e7af4bb3e852898191f94"
+        },
+        {
+          "path": "evals/files/irgrid.fits",
+          "sha": "d0a3e33fbf0afde4f9d7138d12445d23ea06bfcd"
+        },
+        {
+          "path": "evals/files/irmap_a.fits",
+          "sha": "05ebe91f7d53d406793252ee3f330aa1c18ffaa4"
+        },
+        {
+          "path": "evals/files/night1.fits",
+          "sha": "bc76931b528ef1e9b27e09e6872f563a709ee022"
+        },
+        {
+          "path": "evals/files/night2.fits",
+          "sha": "2f3712941a895432c681b5ad84214379ed406a90"
+        },
+        {
+          "path": "evals/files/pointing_1.fits",
+          "sha": "adb5fafa141bb183bec66c8eeefef1abc421351e"
+        },
+        {
+          "path": "evals/files/pointing_2.fits",
+          "sha": "a5fa0b926f2d6687c1d2352d938aaf93772b7379"
+        },
+        {
+          "path": "evals/files/pointing_3.fits",
+          "sha": "a88c4b6606383c34fa26567231833d9a318f2304"
+        },
+        {
+          "path": "evals/files/raw_0007.fits",
+          "sha": "e10e6965c58b92406829974746d43746f18b707b"
+        },
+        {
+          "path": "evals/files/reference.fits",
+          "sha": "e32234a330915a82b8abe882bdf01445697b85f6"
+        },
+        {
+          "path": "evals/files/scan_0218.fits",
+          "sha": "5eb417cf3c7a14caf46bc65f62229d4856cddf40"
+        },
+        {
+          "path": "evals/files/survey_template.fits",
+          "sha": "39e9e92bb5b4f91a4203ee2b6741ae6582d1142e"
+        },
+        {
+          "path": "evals/files/visit_0101.fits",
+          "sha": "634e3c419a6b07c4d60a268a962e13a2e085517a"
+        },
+        {
+          "path": "evals/files/visit_0102.fits",
+          "sha": "2bc1eac7e246560e3109e878c3b82aaa4b840ce5"
+        },
+        {
+          "path": "evals/files/wide_0031.fits",
+          "sha": "17b352e613cf8105dd67ff9d5a1e3f82c887830f"
+        },
+        {
+          "path": "scripts/requirements.txt",
+          "sha": "9da70345ecd345b17fafb639f29529ac53d7999a"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "de0fd3d68d7142fa3a83c24cadcacb967327038f"
+        },
+        {
+          "path": "skill.oms.sig",
+          "sha": "ace56f03fcea83fbe139775b2a6f126591c21924"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/cuphoton-align-fits"
+    },
+    {
+      "id": "NVIDIA/skills@cuphoton-measure-signal-delay",
+      "trust": "trusted",
+      "name": "cuphoton-measure-signal-delay",
+      "description": "Measure the signed sample delay between two sensor recordings on a shared time grid with cuPhoton xBeam. Use when a user wants to know which channel lags, whether gaps obscure the peak, or whether the delay changes during a recording. Includes a noise control that tests whether a narrow search can be trusted.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "skills/cuphoton-measure-signal-delay",
+      "contentHash": "afd5f316",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "184d7a57ebf2df6fd9d66110b9a292f14519893b"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "a918e427d23f0ef9b5d874e28d6684a6228c6831"
+        },
+        {
+          "path": "evals/EVAL.md",
+          "sha": "893f88a98966cee9a56ac19b310423f5f4b2b734"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "84134eb30539d0ebcd3877552f569d4e93021de7"
+        },
+        {
+          "path": "evals/files/bench_cable.npz",
+          "sha": "2e6081365e61acd324df0c36107a590121e8c364"
+        },
+        {
+          "path": "evals/files/delay_line.npz",
+          "sha": "7c2ad966b1c8e022cc2b3a2458c78eb5018a475b"
+        },
+        {
+          "path": "evals/files/flagged_pulses.npz",
+          "sha": "744d0c591b1a99d29397b42e879a198ca43368c3"
+        },
+        {
+          "path": "evals/files/geophones.npz",
+          "sha": "73d5c6408e2f02d657231972c45c76d1381f0d5b"
+        },
+        {
+          "path": "evals/files/long_baseline.npz",
+          "sha": "d2bf9a1014759e40ea9790461692b5c63a45621a"
+        },
+        {
+          "path": "evals/files/rotor_vibration.npz",
+          "sha": "3965b5e0de1ae00c5759a2478b211e656bacd819"
+        },
+        {
+          "path": "evals/files/separate_rooms.npz",
+          "sha": "82ed47188f484738252415ba76e6089ccbf1ccb1"
+        },
+        {
+          "path": "evals/files/telemetry_dropout.npz",
+          "sha": "589a1b596cec5c083c4ab7a2cab817a4ca11fbbe"
+        },
+        {
+          "path": "evals/files/tide_gauges.npz",
+          "sha": "07dbe1d2cb84822809c428ec0222d0c86dd91ba8"
+        },
+        {
+          "path": "evals/files/warmup_drift.npz",
+          "sha": "0ac0a54f5ac9fa46f8c3b1fa817060a0feb157bb"
+        },
+        {
+          "path": "scripts/requirements.txt",
+          "sha": "9da70345ecd345b17fafb639f29529ac53d7999a"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "3450bd6296aa93e0bed7ef7aebb609a0ea04da50"
+        },
+        {
+          "path": "skill.oms.sig",
+          "sha": "59540af87b2af26a8c92878279cdb7b694de5a87"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/cuphoton-measure-signal-delay"
+    },
+    {
+      "id": "NVIDIA/skills@cuphoton-propagate-uncertainty",
+      "trust": "trusted",
+      "name": "cuphoton-propagate-uncertainty",
+      "description": "Compute error bars from cuPhoton by carrying variance planes through alignment, subtraction and measurement, correcting for correlated noise, and reading the transient chain's error budget. Use when a user asks for a flux or position error, a correlation factor, what uq_valid or an _err_ column means, or whether error bars are right. Not for launching the chain or for generic statistics.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "skills/cuphoton-propagate-uncertainty",
+      "contentHash": "9434ef60",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "5a6625a0cf80d901d2aa507dd3163d19088f6359"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "5314c1d389a012714ed44fdebb4bba76fdaf9529"
+        },
+        {
+          "path": "evals/EVAL.md",
+          "sha": "9b63e2833a07287d6cd382cf15c0bca5782fb95f"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "786cb12e7fed7b511d2bf7b5412c087f964fc82c"
+        },
+        {
+          "path": "evals/files/catalog_v0518_S2.csv",
+          "sha": "e2c70102e699a419d8032c562a60b03f77614cb5"
+        },
+        {
+          "path": "evals/files/catalog_v0731_S2.csv",
+          "sha": "142ba9055d59e63206794bd37d23d28ee2793976"
+        },
+        {
+          "path": "evals/files/catalog_v0902_S2.csv",
+          "sha": "c2cf037125fe07e4c4054de0eda6bed9fda33a3b"
+        },
+        {
+          "path": "evals/files/coadd_cut.fits",
+          "sha": "b529e19c53979af93511a3817c72466e5e785ec2"
+        },
+        {
+          "path": "evals/files/control_centers.csv",
+          "sha": "294865a775b49827da2f5943f494d2bf47bebb6d"
+        },
+        {
+          "path": "evals/files/diff_n0412.fits",
+          "sha": "7deaffe0e6eef6de7c65cc6fc78a3c86de03771c"
+        },
+        {
+          "path": "evals/files/ensemble_predictions.csv",
+          "sha": "efb3e7f0edeee6090483a7648bf2a5f1a443d9f4"
+        },
+        {
+          "path": "evals/files/epoch_a.fits",
+          "sha": "2e957e415e7f12508b5288539317f1a553cdba85"
+        },
+        {
+          "path": "evals/files/epoch_b.fits",
+          "sha": "4071916d7025e646b7f6612934ce924d4fed4e15"
+        },
+        {
+          "path": "evals/files/host_mosaic.fits",
+          "sha": "76a45ea936b5ebc3cf35a6973e635f878a0607fa"
+        },
+        {
+          "path": "evals/files/queue_wait_minutes.csv",
+          "sha": "a8adc57f30dbd503fb217b1247f446e5ad731a7d"
+        },
+        {
+          "path": "evals/files/ref_field.fits",
+          "sha": "8000d0356c2caf45cd117d2efc70a6065d4fb0bc"
+        },
+        {
+          "path": "evals/files/stack_cut.fits",
+          "sha": "672e0ea9c52aab4f77f46263c5c6133c4a12e169"
+        },
+        {
+          "path": "evals/files/stamp_c17.fits",
+          "sha": "fe4c1abd20d0881de557019e8e18db7f3e5ac7c3"
+        },
+        {
+          "path": "evals/files/summary_v0518_S2.json",
+          "sha": "e50b1141118db353f35c0e6ba3feb33d579a314f"
+        },
+        {
+          "path": "evals/files/summary_v0731_S2.json",
+          "sha": "b49777a612593b97ba9d4cfd6f4d9fcc2f3e43d8"
+        },
+        {
+          "path": "evals/files/summary_v0902_S2.json",
+          "sha": "b41f9b3fee39683d18669031ebfbb793a1872dba"
+        },
+        {
+          "path": "references/BUDGET.md",
+          "sha": "6393a37eac500a62957d19e2dc9743787d169a73"
+        },
+        {
+          "path": "scripts/requirements.txt",
+          "sha": "9da70345ecd345b17fafb639f29529ac53d7999a"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "4f3c051ca7e8a77582ed82137b3155e9062ec4dc"
+        },
+        {
+          "path": "skill.oms.sig",
+          "sha": "909041bca28ebd2d28385b1146315e024657beb0"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/cuphoton-propagate-uncertainty"
+    },
+    {
+      "id": "NVIDIA/skills@cuphoton-run-transient-chain",
+      "trust": "trusted",
+      "name": "cuphoton-run-transient-chain",
+      "description": "Run cuPhoton's transient detection chain on a FITS target and reference pair, from the adapter configuration and CPU input checks to the launch and the catalog. Use for difference-imaging candidates, the transient-chain example, selections files, and what catalog.parquet and summary.json hold. Not for a single read, reprojection alone, classifier training, or explaining the terms of an error bar.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "skills/cuphoton-run-transient-chain",
+      "contentHash": "f4a2dce9",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "0a57ed8acc1164fb47973e8ff84b97ebbf2b1399"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "08c10ec5c16e080b6081e9f16cb7f5ff9fc7bd91"
+        },
+        {
+          "path": "evals/EVAL.md",
+          "sha": "5fba1fd33e870243b066f6b00891c1ee37384820"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "5d6460abcef3c7354d9d57c11abc3e9e9808306a"
+        },
+        {
+          "path": "evals/files/chain_cutouts.yaml",
+          "sha": "93895828f781465434803866b870d148cf8ffa12"
+        },
+        {
+          "path": "evals/files/chain_night.yaml",
+          "sha": "e589fcf2e69b5f2cb6c5f983d1625c7786ea2cc0"
+        },
+        {
+          "path": "evals/files/img_0519_n4.fits",
+          "sha": "13b03b289ca6e4f1574ed0512b1b6a9ba5389972"
+        },
+        {
+          "path": "evals/files/img_0519_n4_weight.fits",
+          "sha": "bcf6ac48a7eb061469e5ff502861f6a25c1abbae"
+        },
+        {
+          "path": "evals/files/mosaic_0733.fits",
+          "sha": "1e4579521116c941ee2e02bd02e40b6bda7ae67a"
+        },
+        {
+          "path": "evals/files/ref_f12.fits",
+          "sha": "ef1222a875a91c94c36610ef16aadac488227ce7"
+        },
+        {
+          "path": "evals/files/ref_f12_var.fits",
+          "sha": "59c326234c0db9ec411f4ca5c5fcbd46401ded4a"
+        },
+        {
+          "path": "evals/files/ref_on_img_0519_n4.fits",
+          "sha": "2b02e66b5a27a24c7171432db9554ea864915809"
+        },
+        {
+          "path": "evals/files/run_catalog.parquet",
+          "sha": "0311415963ffc8cdfb0355ec8123bfdadcba6004"
+        },
+        {
+          "path": "evals/files/run_item_summary.json",
+          "sha": "27c0b322c433909f4512da872c50cea0f2c22b26"
+        },
+        {
+          "path": "evals/files/run_n4_catalog.parquet",
+          "sha": "317618310cb36d86d7cce759b67603586203d166"
+        },
+        {
+          "path": "evals/files/run_n4_item_summary.json",
+          "sha": "0d5f451ea716103a3a2e219a8f4c37a56c36ecfd"
+        },
+        {
+          "path": "evals/files/sci_0412_c07.fits",
+          "sha": "ace9e9070716540b413bbea1ee701ca92ce6083c"
+        },
+        {
+          "path": "evals/files/selections_night.json",
+          "sha": "b78e4652bb8c074faaab335f6bbf424db11d8fb3"
+        },
+        {
+          "path": "evals/files/tmpl_wide_f12.fits",
+          "sha": "2dced7aa74123dbe2e7b32ba533dec5d02f0e5a8"
+        },
+        {
+          "path": "evals/files/tmpl_wide_f12_var.fits",
+          "sha": "7cea2b391c914f4906d1eb2175932dc120869d20"
+        },
+        {
+          "path": "references/OUTPUTS.md",
+          "sha": "4ea4a04bc1ccc6b7e7efedf9da2adba95343d589"
+        },
+        {
+          "path": "scripts/requirements.txt",
+          "sha": "bf37e0acfe5e140cf4ce0d4456b2e2b67f10047b"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "96228c040f626d1d3fe5d28c051f036579f5f759"
+        },
+        {
+          "path": "skill.oms.sig",
+          "sha": "6361b21fcdfe25f865db8138aafcb8b577b71155"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/cuphoton-run-transient-chain"
     },
     {
       "id": "NVIDIA/skills@cute-dsl-deprecation-migration",
@@ -54895,7 +55311,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "captain",
-      "contentHash": "37a072f9",
+      "contentHash": "669cc8b4",
       "files": [
         {
           "path": "SKILL.md",
@@ -54971,7 +55387,7 @@
         },
         {
           "path": "templates/spend-audit.md",
-          "sha": "bc9297fd22bbdb7edd8f73136e5371fb495a8cbd"
+          "sha": "9b19c8407e85e391c5ae368c589bcb6428c4d0bc"
         },
         {
           "path": "templates/spend-ceiling.md",
@@ -55054,15 +55470,23 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "ci-audit",
-      "contentHash": "5487894e",
+      "contentHash": "df73ba73",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "5c63a41bd51d41806012d22e682c7f3c6f66a435"
+          "sha": "c0c97d19d0c9dc8f7e18f4e8037c520aa7bfc339"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "60ab26df5915f6fecd74d5bbd6dcd86a04087de4"
+          "sha": "abbfc0324dc0aa621fee94a1650843eb7803531a"
+        },
+        {
+          "path": "templates/ci-audit-pr.yml",
+          "sha": "2abc5404277addb47a7d8d93660b04cb51ce16bb"
+        },
+        {
+          "path": "templates/ci-audit-weekly.yml",
+          "sha": "012a4cd3ad596aa712c56b523964af1fe78d6dc5"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/ci-audit"
