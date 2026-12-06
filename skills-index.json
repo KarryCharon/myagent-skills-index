@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": 1796502867397,
+  "generatedAt": 1796542902930,
   "skills": [
     {
       "id": "anthropics/skills@academy-guide",
@@ -55408,7 +55408,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "capy/skill/gstack",
-      "contentHash": "4acbda9f",
+      "contentHash": "e0a50b20",
       "files": [
         {
           "path": "SKILL.md",
@@ -55416,7 +55416,7 @@
         },
         {
           "path": "captain.md",
-          "sha": "fb7a1871a8b2b62789b4eeec8a9b2c690dc2cda1"
+          "sha": "7aeca0500c485b92d7dfcdfa50b0558d397d5547"
         },
         {
           "path": "factory.md",
@@ -55920,11 +55920,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "devex-review",
-      "contentHash": "b10dd2ba",
+      "contentHash": "f664acf6",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "07c97d413541a9bec0b68d41ec23b14b3136fa0c"
+          "sha": "516a3658e18c51d4dc9aa09d5943fc842a3ddcf8"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -56543,15 +56543,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "land-and-deploy",
-      "contentHash": "de374e92",
+      "contentHash": "cdb0f174",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "aff7916d5ecb44c33c49fd5bfe915c897f734edd"
+          "sha": "55c9e3a70d86b79786ee4d50bf19b1e7653b843e"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "7a54e3dcefa14bb6921af5b8448b61a55e060d99"
+          "sha": "140c9a6453d559d8060a8c17d3d14e5c63bd0da1"
         },
         {
           "path": "sections/canary.md",
@@ -56587,11 +56587,11 @@
         },
         {
           "path": "sections/readiness-gate.md",
-          "sha": "b2d26176639c3bf2e107a925acf47da61822de79"
+          "sha": "a795c25cadd7bf6c4ff0918e5f4c0031ffc26190"
         },
         {
           "path": "sections/readiness-gate.md.tmpl",
-          "sha": "3491db8e607a9cafb60b75878930489ab95a88fa"
+          "sha": "7b4fdc7211683e2f0d8f420affc50f700a512baf"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/land-and-deploy"
@@ -56604,15 +56604,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "landing-report",
-      "contentHash": "07859d45",
+      "contentHash": "73f7368f",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "af5207f14144a653473d69c9e0e7c47b4d4970ef"
+          "sha": "e509022edbbc66448fb5bbdeb7671b3f90332d32"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "a8aa6e9817985af8fdfe08316d15f168366e7cd5"
+          "sha": "5c84d8eb9980e100d0a81ce6ba3cbc73eef6ef10"
         },
         {
           "path": "sections/preamble.md",
@@ -57182,7 +57182,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "plan-ceo-review",
-      "contentHash": "975cee27",
+      "contentHash": "47bb13c2",
       "files": [
         {
           "path": "SKILL.md",
@@ -57218,7 +57218,7 @@
         },
         {
           "path": "sections/review-sections.md",
-          "sha": "b0c799689183cf849d39ed5690dc8153a8d06b07"
+          "sha": "511710853a1397b7932abf4ade53c4b5a75c01c5"
         },
         {
           "path": "sections/review-sections.md.tmpl",
@@ -57235,7 +57235,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "plan-design-review",
-      "contentHash": "ed6ecec4",
+      "contentHash": "3d4699ac",
       "files": [
         {
           "path": "SKILL.md",
@@ -57263,7 +57263,7 @@
         },
         {
           "path": "sections/review-sections.md",
-          "sha": "1861ca508751db7f8f6e3a0c4924ce9964cf4793"
+          "sha": "5b1ccfdb4b443f0201ae17deb62bd49aa434422c"
         },
         {
           "path": "sections/review-sections.md.tmpl",
@@ -57280,7 +57280,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "plan-devex-review",
-      "contentHash": "a845688f",
+      "contentHash": "99d3f16e",
       "files": [
         {
           "path": "SKILL.md",
@@ -57312,7 +57312,7 @@
         },
         {
           "path": "sections/review-sections.md",
-          "sha": "cc6832fb95e8751722d82209ecc758d8d2767cd8"
+          "sha": "12e546baaf3b9be9379daa40023bf2829bcda1cf"
         },
         {
           "path": "sections/review-sections.md.tmpl",
@@ -57329,7 +57329,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "plan-eng-review",
-      "contentHash": "6ee9b02b",
+      "contentHash": "00e68e48",
       "files": [
         {
           "path": "SKILL.md",
@@ -57357,7 +57357,7 @@
         },
         {
           "path": "sections/review-sections.md",
-          "sha": "26d47049b2eb0c67b282d6473d428e024a8fd76d"
+          "sha": "6ca11e3e31d3f33abb08de9e6c31e1b90fa237bd"
         },
         {
           "path": "sections/review-sections.md.tmpl",
@@ -57390,6 +57390,39 @@
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/plan-tune"
+    },
+    {
+      "id": "garrytan/gstack@port",
+      "trust": "trusted",
+      "name": "port",
+      "description": "Plan capped migration slices, track trunk drift, verify base syncs, and run\nisolated mutation audits for large rewrites. Use for /port. (gstack)",
+      "repo": "garrytan/gstack",
+      "ref": "HEAD",
+      "path": "port",
+      "contentHash": "6fe43176",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha": "29753fd86d89a72ae555da7c8593abfd9f47fbe6"
+        },
+        {
+          "path": "SKILL.md.tmpl",
+          "sha": "a15ad3716b4e25571182bb90458527947810cab6"
+        },
+        {
+          "path": "references/porting-playbook.md",
+          "sha": "af81eacc2103bdb14aa9798c90d3c7f4f55cc309"
+        },
+        {
+          "path": "templates/port-slice-pr.yml",
+          "sha": "f528dff74dfe2e51ff23a87129ad49cf37fbc76d"
+        },
+        {
+          "path": "templates/port-status-schedule.yml",
+          "sha": "0c6c1804314e9e2441c4d23470972fb7f2e00f7f"
+        }
+      ],
+      "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/port"
     },
     {
       "id": "garrytan/gstack@qa-only",
@@ -57632,15 +57665,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "review",
-      "contentHash": "d0b047b6",
+      "contentHash": "d5e4eb09",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "7a7d38201179dbde2bcc520a5c4e1530005f56d9"
+          "sha": "9266620d6bcda3409ddf8add31679d2f50ee9d06"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "edd1adc882cf58605aac51ca832e472c83e66d47"
+          "sha": "6d398381ac01ca45ce1869636e2410457684f994"
         },
         {
           "path": "TODOS-format.md",
@@ -57656,7 +57689,7 @@
         },
         {
           "path": "gate-integrity.md",
-          "sha": "2d84ff4d0dbd67cd54d2d7d966c70c74a86caecb"
+          "sha": "5d1180d29ec5f98ac2885a4846fc711f01844232"
         },
         {
           "path": "greptile-triage.md",
@@ -57672,11 +57705,11 @@
         },
         {
           "path": "references/specialist-dispatch.md",
-          "sha": "3e771345028d7815fcf81eb3726f92375cc9fe53"
+          "sha": "18ecaf4d84d279a92c903857ccd8405008141355"
         },
         {
           "path": "sections/edge-case-audit.md",
-          "sha": "eb4dcac9ef06532c88179ef628cf503499bd7a25"
+          "sha": "6288e1c48e4d49c0c2d87c8bee93f9c9cc9ef397"
         },
         {
           "path": "sections/edge-case-audit.md.tmpl",
@@ -57708,7 +57741,7 @@
         },
         {
           "path": "sections/review-army.md",
-          "sha": "58d10fb035b1e42577fd9f877c904afd3e9e5a2f"
+          "sha": "187ef5974d44fd54d513721811a2fa34943f3bce"
         },
         {
           "path": "sections/review-army.md.tmpl",
@@ -57727,6 +57760,10 @@
           "sha": "116d6412fe8a1d24a83a9887c982c8ec69c525e6"
         },
         {
+          "path": "specialists/cross-cutting.md",
+          "sha": "df1c1edc9579a0a8ed3c51b680d2d89ee1033845"
+        },
+        {
           "path": "specialists/data-migration.md",
           "sha": "effc11469c12ec14975cc12036f0e28570d39019"
         },
@@ -57737,10 +57774,6 @@
         {
           "path": "specialists/performance.md",
           "sha": "612aa285d69a3c73da37e766a8da6de489c41a6d"
-        },
-        {
-          "path": "specialists/red-team.md",
-          "sha": "b74506a9deabe8932b071868dcb584b70722ff1e"
         },
         {
           "path": "specialists/security.md",
@@ -57756,7 +57789,7 @@
         },
         {
           "path": "specialists/targeted.md",
-          "sha": "34455128ef13c79c17d237c5ab71e435f2871b48"
+          "sha": "3fe247af257e310e381aa4ccd0847fdeb5acd66f"
         },
         {
           "path": "specialists/testing.md",
@@ -57967,15 +58000,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "spec",
-      "contentHash": "829d79b7",
+      "contentHash": "6832d58d",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "8b60e8c59446065e521c86a281c455231c96bdb6"
+          "sha": "0c4b0e0cf540d109af996c4ad1fdf52a3f51018d"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "a0e2d76d17d622fcb0fc72b29a5a432dc8ed4a9b"
+          "sha": "1ee5a646afbf36753f046cf305a3c21ae0a5bae2"
         },
         {
           "path": "sections/gate-and-file.md",
