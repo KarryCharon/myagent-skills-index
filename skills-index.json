@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": 1796589462997,
+  "generatedAt": 1796631747020,
   "skills": [
     {
       "id": "anthropics/skills@academy-guide",
@@ -53632,7 +53632,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "autoplan",
-      "contentHash": "b3eb28cb",
+      "contentHash": "244b9414",
       "files": [
         {
           "path": "DRIVER.md",
@@ -53644,11 +53644,11 @@
         },
         {
           "path": "SKILL.md",
-          "sha": "0bd87b00c272c1d163a6fb6fb038977d44792697"
+          "sha": "865a1fc296d71ea5002c0fc760fd4203e7fd51b1"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "d8aef6ccb1c6bed700befd204825c12fb45327e3"
+          "sha": "c9f2220584f949b559db9f3b5ac09c0fa30efef6"
         },
         {
           "path": "bin/guard-journal.ts",
@@ -53684,11 +53684,11 @@
         },
         {
           "path": "sections/ceo-phase.md",
-          "sha": "650612aa3a42853b3e5fbfc57682a507ada18e16"
+          "sha": "c88006b1c87daaca64980e5d8b981ddf13d3373c"
         },
         {
           "path": "sections/ceo-phase.md.tmpl",
-          "sha": "60e6a50c7cb7e4920de89eb8be244a39a37c8330"
+          "sha": "8709a5bc74f82f9388a66ba449c2194875db311c"
         },
         {
           "path": "sections/design-phase.md",
@@ -55610,15 +55610,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "design-consultation",
-      "contentHash": "e348bec0",
+      "contentHash": "dd30fd8a",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "2ca1ed8ef1b642ecfac592959c577c619e512f1d"
+          "sha": "3718f00cb1f91d9ad9032744a51463ec92dcbfe6"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "ce8f41243194ff87e40cf18453f393c24a93f699"
+          "sha": "f842bf7cdf8bf103437822c9b9cba5c55b057ee5"
         },
         {
           "path": "sections/manifest.json",
@@ -55850,15 +55850,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "design-shotgun",
-      "contentHash": "12bb7cc9",
+      "contentHash": "62898b58",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "bd9c9e97630db7237fed4b8f4d834b3dd03db4c3"
+          "sha": "36d8dd58cd4980a35ec29e8618f2a8947f41f3dc"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "4873f0287391bdc99330829d7d1805739897a750"
+          "sha": "3a57ec9b65ec9e63289e628a08891800234a6e01"
         },
         {
           "path": "assets/variant-switcher.js",
@@ -55890,6 +55890,27 @@
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/design-shotgun"
+    },
+    {
+      "id": "garrytan/gstack@design-taste",
+      "trust": "trusted",
+      "name": "design-taste",
+      "description": "Measure a URL or image into a taste specimen canvas with verified tokens and DESIGN.md. (gstack)",
+      "repo": "garrytan/gstack",
+      "ref": "HEAD",
+      "path": "design-taste",
+      "contentHash": "13b4bab1",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha": "e2b28bc2446a4c594b20d6a7a27420ed799ea224"
+        },
+        {
+          "path": "SKILL.md.tmpl",
+          "sha": "b5e0d98d740859386d790d8df0ff691130489bb7"
+        }
+      ],
+      "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/design-taste"
     },
     {
       "id": "garrytan/gstack@deslop-shared-libs",
@@ -56065,15 +56086,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "eval-plan",
-      "contentHash": "27041497",
+      "contentHash": "3fcd9d93",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "9be908367ecd50e9e566b30ab15cb383b7779921"
+          "sha": "5c849be197bd243eedfb809b4fd5ab4e96d3b15f"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "074d8a01b5549e537f4cad61991d0584433ede1c"
+          "sha": "056f3b1b9e1c639b8a9e48115000137d7802f80e"
         },
         {
           "path": "sections/preamble.md",
@@ -57611,11 +57632,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "qm/sandbox/skills/gstack-review",
-      "contentHash": "23529396",
+      "contentHash": "50054060",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "e89ad3a6abc7d910e32a3b6150ca3d8b06e2e181"
+          "sha": "b56f51365ce5f041fc8335770ac5efb913270b7a"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/qm/sandbox/skills/gstack-review"
@@ -57628,15 +57649,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "retro",
-      "contentHash": "2a6d993e",
+      "contentHash": "43d6e3c8",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "2f85c2f8fada088aae544d067ea21ce414142258"
+          "sha": "93fa4b9742a9dc9a6c55e3db93726f7dafd4dea3"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "f577b858977c3a83d9edb5d3b2f92f45b413e16c"
+          "sha": "62b9cca8a58532450718be1b4882c06679d3ea79"
         },
         {
           "path": "sections/manifest.json",
@@ -57648,11 +57669,11 @@
         },
         {
           "path": "sections/report-format.md",
-          "sha": "381accdb2ddff9a6633f2fd6d0db496a9d5d3321"
+          "sha": "8bca21a2630d9a4df8993b64e6d5b99aa8b9750d"
         },
         {
           "path": "sections/report-format.md.tmpl",
-          "sha": "37cd4d558eca3582a30f8c10f8ad61c304e1498c"
+          "sha": "c4534cf68dd779a80c81c6deebc14aa3f583f419"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/retro"
@@ -57665,15 +57686,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "review",
-      "contentHash": "35a861ca",
+      "contentHash": "68bf7941",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "fa827b01234ec137affe47d1540ba0a6f55f5466"
+          "sha": "c165b10cb5963b5c496d42af46fdc15e0a0eed0b"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "d6e5cca876e8768996ff33ebf777756d2f6e5522"
+          "sha": "fcfcaa60d34e9728229e9a30a18dfa272f0e94f3"
         },
         {
           "path": "TODOS-format.md",
@@ -58000,15 +58021,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "spec",
-      "contentHash": "6832d58d",
+      "contentHash": "dd515886",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "0c4b0e0cf540d109af996c4ad1fdf52a3f51018d"
+          "sha": "b2ef0723d400b45b44a7ee51c7967c85255dbde6"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "1ee5a646afbf36753f046cf305a3c21ae0a5bae2"
+          "sha": "e49915911f897d0f4099127b3a3fdea7801f4fce"
         },
         {
           "path": "sections/gate-and-file.md",
