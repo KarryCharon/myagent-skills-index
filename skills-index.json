@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": 1796631747020,
+  "generatedAt": 1796695646995,
   "skills": [
     {
       "id": "anthropics/skills@academy-guide",
@@ -6034,11 +6034,11 @@
       "repo": "huggingface/skills",
       "ref": "HEAD",
       "path": "skills/hf-cli",
-      "contentHash": "751d5ee1",
+      "contentHash": "eb63e19f",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "2a01cd0f144f19d283196b02f3d5726a37733293"
+          "sha": "d709ccd80b6c30bead1d7829911160b2c2908a91"
         }
       ],
       "webUrl": "https://github.com/huggingface/skills/tree/HEAD/skills/hf-cli"
@@ -6271,51 +6271,6 @@
         }
       ],
       "webUrl": "https://github.com/huggingface/skills/tree/HEAD/skills/huggingface-gradio"
-    },
-    {
-      "id": "huggingface/skills@huggingface-lora-space-builder",
-      "trust": "trusted",
-      "name": "huggingface-lora-space-builder",
-      "description": "Build and publish a Gradio demo on Hugging Face Spaces for a user-provided LoRA. Use when someone asks to create, generate, ship, or publish a Space, demo, Gradio app, or playground for a LoRA — including LoRAs for Qwen-Image, Qwen-Image-Edit, LTX-Video, Wan, FLUX, SDXL, or other diffusion base models. Also triggers when someone describes a LoRA they trained or hosts on the Hub and wants to share it. Covers picking the right base pipeline and `diffusers` inference recipe, designing a UI tailored to the LoRA's task and inputs (Union/multi-task control, edit, video, image, etc.), respecting model-card recommendations (trigger words, steps, guidance, LoRA scale, example inputs), and shipping to ZeroGPU hardware as a private Space by default.",
-      "repo": "huggingface/skills",
-      "ref": "HEAD",
-      "path": "skills/huggingface-lora-space-builder",
-      "contentHash": "fccaacbc",
-      "files": [
-        {
-          "path": "SKILL.md",
-          "sha": "c1d0cbbfa60999ced1f97e136af5010ab86c814c"
-        },
-        {
-          "path": "references/adapting-to-the-lora.md",
-          "sha": "d6749ece222e7d284908f06a156fc485559664b0"
-        },
-        {
-          "path": "references/base-models/krea-2.md",
-          "sha": "085c69e72cc80f00ef6368cc38fce88f85bb6531"
-        },
-        {
-          "path": "references/base-models/ltx.md",
-          "sha": "c3f30d95a6447a5f7e6a628711fba1899dc9f0b8"
-        },
-        {
-          "path": "references/base-models/qwen-image.md",
-          "sha": "77a58c2c399ebc5f7135493d58996f8fdfac44a9"
-        },
-        {
-          "path": "references/creative-mode.md",
-          "sha": "46017253efd9a31ad6b343347631da09aafbae7e"
-        },
-        {
-          "path": "references/tasks.md",
-          "sha": "e2d2bbc9334174d95141921c1a90278d2da5154a"
-        },
-        {
-          "path": "references/zerogpu-and-publishing.md",
-          "sha": "05df4dd444302902fe8ce7c9eea96fe3d85a4b14"
-        }
-      ],
-      "webUrl": "https://github.com/huggingface/skills/tree/HEAD/skills/huggingface-lora-space-builder"
     },
     {
       "id": "huggingface/skills@huggingface-papers",
@@ -21869,6 +21824,51 @@
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/cuphoton-align-fits"
     },
     {
+      "id": "NVIDIA/skills@cuphoton-discover",
+      "trust": "trusted",
+      "name": "cuphoton-discover",
+      "description": "Route a task to the right cuPhoton component, CLI group, Python entry point, guide page, example directory and install extra, and say what needs a GPU and in which order the pieces chain. Use for \"which cuPhoton piece does X\", \"can cuPhoton do Y\", \"what do I install\", or \"where is the example\". Not for running a workflow, writing pipeline code, or questions that do not involve cuPhoton.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "skills/cuphoton-discover",
+      "contentHash": "32b2803b",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "7b526aa5850806af10bcc616740329765cc94f08"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "588db3212ac3fcabc518fbeaad209c470cb1a885"
+        },
+        {
+          "path": "evals/EVAL.md",
+          "sha": "45779fb8ed2232b9a424e6b6f0ea05e398699e80"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "a7a43982fbe4b3a41a444633578ab7854ab2e82d"
+        },
+        {
+          "path": "references/ROUTING.md",
+          "sha": "7ea1ea19812717e8db898c6b7e9e705e6a7f7e8d"
+        },
+        {
+          "path": "scripts/requirements.txt",
+          "sha": "9da70345ecd345b17fafb639f29529ac53d7999a"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "2f7cab8863fd2126d1f7e6f22b297c85d1ac153f"
+        },
+        {
+          "path": "skill.oms.sig",
+          "sha": "2f3eeb3c6a14e273e176622adcee4489d3cbe8d5"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/cuphoton-discover"
+    },
+    {
       "id": "NVIDIA/skills@cuphoton-measure-signal-delay",
       "trust": "trusted",
       "name": "cuphoton-measure-signal-delay",
@@ -22061,6 +22061,67 @@
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/cuphoton-propagate-uncertainty"
+    },
+    {
+      "id": "NVIDIA/skills@cuphoton-read-fits",
+      "trust": "trusted",
+      "name": "cuphoton-read-fits",
+      "description": "Inspect astronomical FITS image extensions, read selected planes or pixel cutouts with cuPhoton, and diagnose Astropy versus xDR reader selection.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "skills/cuphoton-read-fits",
+      "contentHash": "9485cab5",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "b0e0f4f09c35b5b155ea84d04f7031ddeed8d506"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "820b9009abdcdc6a16b78476a62fb91880d57028"
+        },
+        {
+          "path": "evals/EVAL.md",
+          "sha": "e6b48fa94b0d5b1284ddbeabed67500f3f23bdf4"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "0d0e0df40f8f605b1a856a42a1bcc0a16c39da15"
+        },
+        {
+          "path": "evals/files/calexp_v0098.fits",
+          "sha": "fa9c6f650b964a085e92ca757cb183a70ba6e16e"
+        },
+        {
+          "path": "evals/files/coadd_tile_0731.fits",
+          "sha": "b2c49fd61c9e0c5d79a47419f14309062059d9d4"
+        },
+        {
+          "path": "evals/files/fpacked_exp0412.fits",
+          "sha": "67aee8a47c3e284c59a143416fd8087e44f87506"
+        },
+        {
+          "path": "evals/files/mosaic_exp0412.fits",
+          "sha": "9cadd8d3ed226a0053f07635701f8ba9fa7e1eeb"
+        },
+        {
+          "path": "evals/files/obs_r0733_chip1.fits",
+          "sha": "3ba801ebfa95c2a1566a7d4d89f5d5de329750b8"
+        },
+        {
+          "path": "scripts/requirements.txt",
+          "sha": "9da70345ecd345b17fafb639f29529ac53d7999a"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "4c90868d750316dbc85e581f3053092e62cdc675"
+        },
+        {
+          "path": "skill.oms.sig",
+          "sha": "21c3354f073ef2175993e4217d71868791c56e2e"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/cuphoton-read-fits"
     },
     {
       "id": "NVIDIA/skills@cuphoton-run-transient-chain",
@@ -23258,6 +23319,55 @@
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/deepstream-sop"
+    },
+    {
+      "id": "NVIDIA/skills@deploy-dynamo-recipe",
+      "trust": "trusted",
+      "name": "deploy-dynamo-recipe",
+      "description": "Deploy one DynamoGraphDeployment (DGD) manifest on Kubernetes and prove it with a gated OpenAI-compatible smoke test. Supports standalone deployment from a DGD YAML or recipe path as well as optimization-loop handoffs from user-interviewer or hypothesis-challenger; do not use to search or select recipes (find-serving-recipe), configure router modes (dynamo-router-starter), validate NIXL/RDMA transport (dynamo-interconnect-check), or diagnose already-failed clusters (troubleshoot-dynamo).",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "skills/deploy-dynamo-recipe",
+      "contentHash": "05ccd3b5",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "7e2fca48bee60b3c75d602b2720b08d704a20969"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "3e03dd584954d58401c327874b5974b8dd541fb3"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "0d0f5f1bbf71fa569259b71d8a1b6e12396560ac"
+        },
+        {
+          "path": "evals/files/sample-dgd.yaml",
+          "sha": "ee19df93e274f04f0695ef94bacf03de7ab1ab38"
+        },
+        {
+          "path": "references/config-engagement.md",
+          "sha": "253fa876a8adb7af3b3d9e3ec34e1ae81a074837"
+        },
+        {
+          "path": "references/kubernetes-recipe-workflow.md",
+          "sha": "eb59295ee3b102ff3fad5a02e34e10962b51ed44"
+        },
+        {
+          "path": "references/run-artifacts.md",
+          "sha": "173a2aa2e6190635490d4cbbe7aa04b8931cd66a"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "59f9bdbefcca5dc1442029195df23ee86e1157a6"
+        },
+        {
+          "path": "skill.oms.sig",
+          "sha": "5fddb9df6a96f5d1d4e95235b258015bf9a2e57f"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/deploy-dynamo-recipe"
     },
     {
       "id": "NVIDIA/skills@dgx-spark-skills",
@@ -26118,168 +26228,236 @@
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/doca-version"
     },
     {
-      "id": "NVIDIA/skills@dynamo-interconnect-check",
+      "id": "NVIDIA/skills@dynamo-agent-harness",
       "trust": "trusted",
-      "name": "dynamo-interconnect-check",
-      "description": "Validate that a Dynamo deployment's NIXL/UCX/NCCL interconnect is ready for disaggregated serving over RDMA/NVLink. Use after recipe-runner brings a deployment up (especially disagg/multi-node) to confirm the KV transport is correct; use troubleshoot for diagnosing already-failed pods.",
+      "name": "dynamo-agent-harness",
+      "description": "Drives persistent Claude Code, Codex, or OpenCode agent sessions through a Dynamo OpenAI/Anthropic-compatible endpoint over Agent Client Protocol (ACP). Use when an agent must delegate a bounded task to another coding-agent harness running a model served by Dynamo, continue that harness across multiple turns, exercise tool calls, or validate agent request traces; do not use to deploy Dynamo (deploy-dynamo-recipe), benchmark the frontend (dynamo-frontend-benchmark), configure router modes (dynamo-router-starter), or troubleshoot cluster pods (troubleshoot-dynamo).",
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
-      "path": "skills/dynamo-interconnect-check",
-      "contentHash": "31000f19",
+      "path": "skills/dynamo-agent-harness",
+      "contentHash": "f89b822a",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "094c9bb184fd1176c1ac977546dbbd45645a848c"
+          "sha": "e6cb8a07090ecab95621c9d6ee5f2980fa6572c3"
         },
         {
           "path": "SKILL.md",
-          "sha": "a9c9d46228fed0439b76ed74d36fd128358c5f1f"
+          "sha": "a04b344330038407a3ff582e350c9b859c8ae7d2"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "sha": "b98d78b21dc68a8ef0ea6c301ca3b0fc83f0c5a8"
         },
         {
           "path": "evals/evals.json",
-          "sha": "4716c63bafe951155dc2db11bbe36aab6738dae1"
+          "sha": "9becb19fa5d92efd9404cda009d453c1eccd689a"
         },
         {
-          "path": "references/interconnect-env-vars.md",
-          "sha": "13d6a3a543fcd8c841fc0efd4739d99e2d3862a8"
+          "path": "evals/files/request-trace.jsonl",
+          "sha": "ea59635e6973ef81f92db2f54be52aee70b1d149"
         },
         {
-          "path": "scripts/check_interconnect.py",
-          "sha": "7bfc79e2dcd59c48eca66953e14b81340444b1d2"
+          "path": "scripts/drive_harness.py",
+          "sha": "9eb1a8ea1c56ace0cda505db94d79ec038086959"
+        },
+        {
+          "path": "scripts/test_drive_harness.py",
+          "sha": "cf08c040ee3372b42eb842b844275b290be64ce9"
         },
         {
           "path": "skill-card.md",
-          "sha": "ab2e80f5b5b014b11b586bde5c072591dc896255"
+          "sha": "639e8c5f96e5044481656d9c1cbc2599675435ad"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "3567c6873f36f902dd0e4590007ea18c2c071395"
+          "sha": "a8b7a52444412a5a313103dfa21cbf2a039d3ebd"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/dynamo-agent-harness"
+    },
+    {
+      "id": "NVIDIA/skills@dynamo-frontend-benchmark",
+      "trust": "trusted",
+      "name": "dynamo-frontend-benchmark",
+      "description": "Benchmark and profile the Dynamo frontend (dynamo.frontend HTTP + tokenizer + KV router) against mock workers (dynamo.mocker). Use when measuring frontend throughput/latency, A/B-testing a frontend change, or on-CPU/off-CPU profiling the frontend or mock workers to find bottlenecks; do not use for Kubernetes Nsight GPU profiling (profile-with-nsight-operator), deploying production GPU recipes (deploy-dynamo-recipe), router mode quick smoke checks (dynamo-router-starter), or diagnosing crashing cluster pods (troubleshoot-dynamo).",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "skills/dynamo-frontend-benchmark",
+      "contentHash": "3f2b616c",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "0354ff7f8cb94676591c8169dc2afe96c152b61c"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "7668f3511f412070e1c42fad535c7e29b40761c3"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "6d9dde6d3f615ac196d866c8590bc0ccde81594c"
+        },
+        {
+          "path": "evals/files/offcpu_bcc.folded",
+          "sha": "ba6285d3077ff71344150875e1862512628af59b"
+        },
+        {
+          "path": "evals/files/profile_export.jsonl",
+          "sha": "600e942e9403dfd6f26cedddce1b1d55ad6229fe"
+        },
+        {
+          "path": "scripts/analyze_folded.py",
+          "sha": "22968e22b602c340f6a3ad5591046e179c8a48aa"
+        },
+        {
+          "path": "scripts/capture_offcpu.sh",
+          "sha": "c90ba206a8784c76aa5d7440581f542fb19f16f4"
+        },
+        {
+          "path": "scripts/env.sh",
+          "sha": "66ebd0b837399dc9ebd0655bfe5376c7022f0ed2"
+        },
+        {
+          "path": "scripts/extract_throughput.py",
+          "sha": "537eac0ee649a4ac2917aecf998a0064d8f227b4"
+        },
+        {
+          "path": "scripts/isolate.sh",
+          "sha": "0410028d05686fee7a68e814266138b21ec0c559"
+        },
+        {
+          "path": "scripts/profile_oncpu.sh",
+          "sha": "0cbb247339e7a3678a452ac7fdfce488300deab9"
+        },
+        {
+          "path": "scripts/run_aiperf.sh",
+          "sha": "8aa37be2aba6e7754c7b0d54ad7821f71e54d63d"
+        },
+        {
+          "path": "scripts/smoke.sh",
+          "sha": "fc00e38f9cb9afcab96f816281d32759d9653f32"
+        },
+        {
+          "path": "scripts/start.sh",
+          "sha": "c590e22ff2103a0cd46d8b8fac32bf618f884f6c"
+        },
+        {
+          "path": "scripts/stop.sh",
+          "sha": "4e75060486530393541c5e14901169b56ad5c008"
+        },
+        {
+          "path": "scripts/unisolate.sh",
+          "sha": "4ce17ca89ee6d6dd5e11d2f30e6ab1036ee2988f"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "147ba1c5f2c177daf17198b549f6442d6552e8fd"
+        },
+        {
+          "path": "skill.oms.sig",
+          "sha": "db53ac3d0a243a0bc12387c0a3224a0f8d024e29"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/dynamo-frontend-benchmark"
+    },
+    {
+      "id": "NVIDIA/skills@dynamo-interconnect-check",
+      "trust": "trusted",
+      "name": "dynamo-interconnect-check",
+      "description": "Validate that a Dynamo disaggregated deployment's NIXL/UCX/NCCL interconnect is ready for RDMA/NVLink serving by inspecting manifest transport environment variables and running non-mutating in-pod fabric and NIXL tooling probes via scripts/check_interconnect.py. Use after deploy-dynamo-recipe brings a disaggregated or multi-node deployment up; do not use for recipe bring-up (deploy-dynamo-recipe), router-mode setup or changes (dynamo-router-starter), or diagnosing already-crashing or unschedulable pods (troubleshoot-dynamo).",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "skills/dynamo-interconnect-check",
+      "contentHash": "ae6c7226",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "5b967b820a48489ae3bbdfa9e386b047228135cf"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "498d10afd10c91b00a1b969afc8e7597ef92d26c"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "a3699d68f57070d3cc15126e5f296a87258a7b36"
+        },
+        {
+          "path": "evals/files/disagg-deploy.yaml",
+          "sha": "ca04951e8fa57c5ff44b931384c86eec05c63f7b"
+        },
+        {
+          "path": "evals/files/node-probe-output.json",
+          "sha": "49f0911e886d2d6aa46aa5f45525f424debb177b"
+        },
+        {
+          "path": "references/interconnect-env-vars.md",
+          "sha": "516583ea5132c74c8ba2914829b773395d3f8360"
+        },
+        {
+          "path": "scripts/check_interconnect.py",
+          "sha": "1f6b1693f8da62f3d903d608880945aca48397aa"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "dc982cf860dc6e47f027bb0d5fb54e514f20b34a"
+        },
+        {
+          "path": "skill.oms.sig",
+          "sha": "4e8df958f968c65b1391737898c1e055a4099e3a"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/dynamo-interconnect-check"
     },
     {
-      "id": "NVIDIA/skills@dynamo-recipe-runner",
-      "trust": "trusted",
-      "name": "dynamo-recipe-runner",
-      "description": "Select, validate, patch, and deploy existing NVIDIA Dynamo Kubernetes recipes. Use for model/backend/GPU/deployment-mode recipe bring-up; use router-starter for router-only mode work and troubleshoot for broken deployments.",
-      "repo": "NVIDIA/skills",
-      "ref": "HEAD",
-      "path": "skills/dynamo-recipe-runner",
-      "contentHash": "e7994c58",
-      "files": [
-        {
-          "path": "BENCHMARK.md",
-          "sha": "ea0dd21cab3a36806721686eec310059b86c338e"
-        },
-        {
-          "path": "SKILL.md",
-          "sha": "33bac367967d93aa2bdb1d09dd294244d460977e"
-        },
-        {
-          "path": "evals/evals.json",
-          "sha": "9005d9dc88cf92d79adf2d782929b7656f6e0348"
-        },
-        {
-          "path": "references/k8s-recipe-workflow.md",
-          "sha": "a4bd450618a80c67c4a346faf4f6a84b3990776e"
-        },
-        {
-          "path": "scripts/recipe_tool.py",
-          "sha": "4869af5ac441beed9bdfc21dfccdc4237c1d9102"
-        },
-        {
-          "path": "skill-card.md",
-          "sha": "b5ba0c62e8f851a7472436e5966cb685e367cf28"
-        },
-        {
-          "path": "skill.oms.sig",
-          "sha": "9ff9153e92499fdb6f0ea3ceaf0a0d4f401e2e7b"
-        }
-      ],
-      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/dynamo-recipe-runner"
-    },
-    {
       "id": "NVIDIA/skills@dynamo-router-starter",
       "trust": "trusted",
       "name": "dynamo-router-starter",
-      "description": "Start or patch Dynamo router modes and run router endpoint smoke checks. Use for round-robin, KV-aware, least-loaded, or device-aware routing setup; use recipe-runner for recipe deployment and troubleshoot for failure diagnosis.",
+      "description": "Configure or patch Dynamo frontend router modes (round-robin, KV-aware, least-loaded, device-aware-weighted) via CLI flags or Kubernetes manifests, and verify frontend HTTP endpoints (optionally via kubectl port-forward) with the read-only HTTP smoke-check script scripts/check_router_health.py. Do not use for recipe deployment (deploy-dynamo-recipe), failing endpoints or missing workers (troubleshoot-dynamo), or NIXL/RDMA disaggregated transport checks (dynamo-interconnect-check).",
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/dynamo-router-starter",
-      "contentHash": "12ac8c04",
+      "contentHash": "bac7118d",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "12b267e4c1b6dfed112cb4f7596d905c12e909db"
+          "sha": "95b73cf0482c9388a42a7ace614cdde223b38837"
         },
         {
           "path": "SKILL.md",
-          "sha": "954b040c479fabbb4411d4212ae2eb3316b19581"
+          "sha": "e9b443a08a0740a9fbf9f40734af308273fb74ea"
         },
         {
           "path": "evals/evals.json",
-          "sha": "83aae67ff5a9fb866fb98a99ffdf020e581d781b"
+          "sha": "978f36792d5e0a0d251491d4f56ada8f3ce6f9e9"
+        },
+        {
+          "path": "evals/files/frontend-dgd.yaml",
+          "sha": "94c2bab6cea998a3fa7ce6a46d8c2e94499943c3"
+        },
+        {
+          "path": "evals/files/router-smoke-output.json",
+          "sha": "29174126744591ecb8be51a2282b5516c0dabf02"
         },
         {
           "path": "references/router-modes.md",
-          "sha": "bf76034230268cd7f35f2dfb789e69c371ec8709"
+          "sha": "2e31188c07a6ea9828f1ab30e25728dbeb883365"
         },
         {
           "path": "scripts/check_router_health.py",
-          "sha": "f7fd8bbd3d34f904269305c128fcdb86ab6dbfb2"
+          "sha": "5e388042a994ce0e4f391fcb6df25852d1782a8f"
         },
         {
           "path": "skill-card.md",
-          "sha": "00033fd6dbe47ca0daa36c510e5022ea579b99cc"
+          "sha": "694a9131130aa183fec0087a7e858b5d17c2a428"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "24f8776dc8cb1bb54825ff93e2ab87f346ea60a3"
+          "sha": "f7aa35a0d32d34a18ab48c2be857d88d7ebc8322"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/dynamo-router-starter"
-    },
-    {
-      "id": "NVIDIA/skills@dynamo-troubleshoot",
-      "trust": "trusted",
-      "name": "dynamo-troubleshoot",
-      "description": "Diagnose failed or unhealthy Dynamo deployments. Use when pods, model-cache jobs, PVCs, workers, frontend/router health, endpoints, or benchmark jobs fail; use recipe-runner/router-starter before this for normal bring-up.",
-      "repo": "NVIDIA/skills",
-      "ref": "HEAD",
-      "path": "skills/dynamo-troubleshoot",
-      "contentHash": "eee37dd7",
-      "files": [
-        {
-          "path": "BENCHMARK.md",
-          "sha": "637de63accb64af86764c06e0cb7f057ce76bd88"
-        },
-        {
-          "path": "SKILL.md",
-          "sha": "1fb05f7747aef2d6646d6abdd6c304a1c705269b"
-        },
-        {
-          "path": "evals/evals.json",
-          "sha": "6d31bcfb8bc3c4189a110aeda92b3b2e4ae25794"
-        },
-        {
-          "path": "references/failure-decision-tree.md",
-          "sha": "d2f221a92fbb7de5d5be40df7c27b394b78231f9"
-        },
-        {
-          "path": "scripts/collect_dynamo_debug_bundle.py",
-          "sha": "2b1822a1dfba63f272c54b7dd5ce71ab1eb8d02b"
-        },
-        {
-          "path": "skill-card.md",
-          "sha": "3774597412b799ac2fef499074b3a947c70b57e0"
-        },
-        {
-          "path": "skill.oms.sig",
-          "sha": "5c1c00797ceefa80ca28c3f51f41a1cb866de655"
-        }
-      ],
-      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/dynamo-troubleshoot"
     },
     {
       "id": "NVIDIA/skills@earth2studio-create-datasource",
@@ -26719,6 +26897,175 @@
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/earth2studio-install"
+    },
+    {
+      "id": "NVIDIA/skills@edge-llm-benchmark-accuracy",
+      "trust": "trusted",
+      "name": "edge-llm-benchmark-accuracy",
+      "description": "Measure dataset accuracy (MMLU and other NeMo Evaluator benchmarks) of a TensorRT Edge-LLM deployment through its OpenAI-compatible chat endpoint with NeMo Evaluator. Use for \"benchmark accuracy\", \"run MMLU/GSM8K/IFEval on this checkpoint\", comparing a quantization, speculative-decoding, or engine-profile change against a baseline score, or gating a change on a minimum score. Do not use to launch a server only (edge-llm-serve), to measure latency or throughput (edge-llm-benchmark-performance), or to locate which layer diverges after a mismatch (edge-llm-few-layer-test, edge-llm-accuracy-debugging).",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "skills/edge-llm-benchmark-accuracy",
+      "contentHash": "c37d5ead",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "bfa3699ec161da5bc0bc4fef3277df6838fac2cb"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "1edd274c0d3349b9beec1ccfb3bf47c3ab3713e2"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "e111ef1d602b583c431cd1fc7d2c084b9db105f2"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "a40631d8d1aad8e2596e28da8f3b216981946299"
+        },
+        {
+          "path": "skill.oms.sig",
+          "sha": "27efa342b8f5468ab909765fda5bdb2b4ef33cfb"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/edge-llm-benchmark-accuracy"
+    },
+    {
+      "id": "NVIDIA/skills@edge-llm-benchmark-performance",
+      "trust": "trusted",
+      "name": "edge-llm-benchmark-performance",
+      "description": "Benchmark TensorRT Edge-LLM serving performance (TTFT, inter-token latency, request latency, output throughput, concurrency scaling) through the OpenAI-compatible server with AIPerf. Use for \"benchmark performance\", \"measure TTFT/ITL/tokens per second\", prefill or decode sweeps over input and output lengths, in-flight-batching concurrency scaling, or comparing two deployments (quantization, speculative decoding, engine profile, another runtime). Do not use to launch a server only (edge-llm-serve), to score dataset accuracy (edge-llm-benchmark-accuracy), or to profile kernels.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "skills/edge-llm-benchmark-performance",
+      "contentHash": "f39a1704",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "ee8995723968208914886dad43390857c5e0d5f7"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "cf75a27f485122d6e209aab69a1b15f53f0e4446"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "84c43f9df3aee1f98529a7b0ace91c4a2960b078"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "a8c0168b7b573b5d049cc5980889964bf4ba29f4"
+        },
+        {
+          "path": "skill.oms.sig",
+          "sha": "b1787a93bbc7de09dc2ac5c3f1fc04d4f4b2dab0"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/edge-llm-benchmark-performance"
+    },
+    {
+      "id": "NVIDIA/skills@edge-llm-convert-model",
+      "trust": "trusted",
+      "name": "edge-llm-convert-model",
+      "description": "Convert and run one supported Hugging Face checkpoint with TensorRT Edge-LLM. Use for quantization, checkpoint-to-ONNX export, `llm_build`/`visual_build`/`audio_build`, C++ `llm_inference`, the experimental checkpoint-direct `trtedge build`, engine profile sizing, or copying ONNX artifacts to an Edge target. Do not use for HTTP serving (edge-llm-serve), implementing a new architecture (edge-llm-add-model), installation (edge-llm-install), or accuracy triage (edge-llm-few-layer-test).",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "skills/edge-llm-convert-model",
+      "contentHash": "a5191a88",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "8ff285adaf70b4b2e45dbff9709726fa291a3cd5"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "2518d2d6873ed9f25223db3afb4b3fd58519fdb9"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "449a0853ef7d747bdf82d701d7bb5e3321d93a8e"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "d76ce819e0b71354d2b1eb81cfef68ecfe2194fd"
+        },
+        {
+          "path": "skill.oms.sig",
+          "sha": "6b3444441786528a89f53698e94625897c84f4cc"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/edge-llm-convert-model"
+    },
+    {
+      "id": "NVIDIA/skills@edge-llm-install",
+      "trust": "trusted",
+      "name": "edge-llm-install",
+      "description": "Select, install, verify, update, or remove TensorRT Edge-LLM, and install this repository's agent skills into Claude Code or Codex. Inspects revision, CPU architecture, GPU or SoC, JetPack/DriveOS, CUDA, TensorRT, and Python, rejects unsupported combinations before changing anything, then picks exactly one route - published wheel, local wheel, C++ source for the ONNX workflow, or Python source for the experimental checkpoint-direct builder and server - and proves it with a per-route gate. Use when asked to install, set up, build from source, cross-compile, pip install tensorrt-edgellm, upgrade the installed package or build in place, uninstall, fix a CMake or wheel-load failure, or install, update, or remove the edge-llm skills. Do not use for running a model (use edge-llm-serve or edge-llm-convert-model), writing or selecting tests (edge-llm-e2e-test, edge-llm-cpp-test), accuracy debugging (edge-llm-few-layer-test, edge-llm-accuracy-debugging), or release-to-release migration (edge-llm-version-migration).",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "skills/edge-llm-install",
+      "contentHash": "31806420",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "384c3717271906881ec20712742027f6bd682049"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "132b523aefb53d39823b784443bc72f826dc1807"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "2f1f93978edec58ad00df2b667e32aed6d990a10"
+        },
+        {
+          "path": "references/skills-onboarding.md",
+          "sha": "cf3ccc65462268af408295875da5c528fc546acf"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "1f5795c0ef4c8dc010cc0cbc565e27fbcc78e8bb"
+        },
+        {
+          "path": "skill.oms.sig",
+          "sha": "8ac56f73658fde2e7bddf7c52be62155a06b56b1"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/edge-llm-install"
+    },
+    {
+      "id": "NVIDIA/skills@edge-llm-serve",
+      "trust": "trusted",
+      "name": "edge-llm-serve",
+      "description": "Launch and verify TensorRT Edge-LLM's experimental OpenAI-compatible server for one Hugging Face checkpoint or local checkpoint. Use for `trtedge serve`, OpenAI API requests, server sizing, streaming, tools, media, batching, speculative decoding, or a server startup failure. Do not use for ONNX export or C++ inference (edge-llm-convert-model), installation (edge-llm-install), or adding architecture support (edge-llm-add-model).",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "skills/edge-llm-serve",
+      "contentHash": "d72b3703",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "84bc7c2e6f11cfdd8b104017c94ebc31393620c0"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "0f52142bca23ecf9bb1b8f7639f725efa97fff34"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "fc4598ad540daa8db2fd3abe44b2a51a7b740e94"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "c5a894d2649f20b81f766894593a164d03190e40"
+        },
+        {
+          "path": "skill.oms.sig",
+          "sha": "1f6916d810fcec2af68198fae97037326590a2cd"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/edge-llm-serve"
     },
     {
       "id": "NVIDIA/skills@ethos-explore",
@@ -27723,6 +28070,39 @@
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/fastgen-validate"
     },
     {
+      "id": "NVIDIA/skills@find-serving-recipe",
+      "trust": "trusted",
+      "name": "find-serving-recipe",
+      "description": "Answers \"for this model, this hardware, this GPU budget and this workload, what is the best known serving configuration, and how much do I trust it?\" by walking an ordered set of recipe catalogs with provenance gates, and writes an immutable recipe dossier recording what was found, where, and at what confidence. Use for baseline selection or mid-engagement candidate hunting before deriving a config from scratch; do not use to deploy a DGD (deploy-dynamo-recipe), configure router modes (dynamo-router-starter), validate NIXL/RDMA transport (dynamo-interconnect-check), or diagnose failures (troubleshoot-dynamo).",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "skills/find-serving-recipe",
+      "contentHash": "70a5e032",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "065f983f53e56f69f1ecacf34249846faf1a2744"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "9a56f038864da3a5e8d234b1be3ad961cbffdcfb"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "05c6f2e26a2083aeea3b09bb6d76bb51546b96f2"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "5be3f655c0e579d6aa599eb8430f497e01551b03"
+        },
+        {
+          "path": "skill.oms.sig",
+          "sha": "98dafb12d698746a1bf2e1abfa7e26ae1f9fa25e"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/find-serving-recipe"
+    },
+    {
       "id": "NVIDIA/skills@foundationpose-pipeline",
       "trust": "trusted",
       "name": "foundationpose-pipeline",
@@ -27959,31 +28339,31 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/holoscan-install-container",
-      "contentHash": "792e1d3d",
+      "contentHash": "8249b1cc",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "62a2223db230240a90d5791bfba66e1a9425ca9e"
+          "sha": "070f6d81a9ee32d15ebe255426ee5bfa502bb583"
         },
         {
           "path": "SKILL.md",
-          "sha": "eca8ff3e743bb6a149c12787d5488cfa97e0fcda"
+          "sha": "b10361d7eeb9d89bccfc360b4fcb62a128fdd78e"
         },
         {
           "path": "evals/evals.json",
-          "sha": "8013e7b7385bd0d4539488d1f5031e92de1b4de1"
+          "sha": "b8d0cc6b680126c8d1850d9f70f81e32a5bd9284"
         },
         {
           "path": "skill-card.md",
-          "sha": "6e7799d93b8c629b04d09690285be4c0d9286710"
+          "sha": "389229c3201881df6e5d9c590934891a07ec91dd"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "9e43e0b82601d07ff9779333a6ee3792b59d69fe"
+          "sha": "27acc20a66dca158c1bb5c5af8904b2d34ae2236"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/holoscan-install-container",
-      "version": "2.0.0"
+      "version": "2.1.0"
     },
     {
       "id": "NVIDIA/skills@holoscan-install-debian",
@@ -27993,99 +28373,99 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/holoscan-install-debian",
-      "contentHash": "11180a7c",
+      "contentHash": "22556589",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "c4657085d8a972b2067a39a9376db3baef966aa9"
+          "sha": "b65677d5ff3db65f3e13d77a2f61c48d96a2cd0c"
         },
         {
           "path": "SKILL.md",
-          "sha": "bc33d22658e372498a22c0c8e4e670996f1f3d35"
+          "sha": "a06bfa05d806f446a1015681fe1f889a573d8a0f"
         },
         {
           "path": "evals/evals.json",
-          "sha": "a758484eae883a568797f22669988a1ef7ed94d3"
+          "sha": "7d30ec3daa249f94382116235a870a814531501a"
         },
         {
           "path": "skill-card.md",
-          "sha": "377d9c3a32db96b69ea32add814abdd5be7f468f"
+          "sha": "b8f073fe6e4b3f688838b25027c5bd3c91a5296c"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "8f6c076bcd4a2401e79448a78eee95718ccb7c23"
+          "sha": "20b92f6b9674c392c4688c67599dc1edc5468ebb"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/holoscan-install-debian",
-      "version": "2.0.0"
+      "version": "2.1.0"
     },
     {
       "id": "NVIDIA/skills@holoscan-install-source",
       "trust": "trusted",
       "name": "holoscan-install-source",
-      "description": "Build and verify Holoscan SDK 5.x from an explicit source ref with the repository run wrapper; use for Early Access or SDK development.",
+      "description": "Build Holoscan SDK 5.x or compatible Camera and Multimedia companion modules from explicit source refs using each repository's build instructions.",
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/holoscan-install-source",
-      "contentHash": "7ca525c0",
+      "contentHash": "4de3aa47",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "4ac6458514c80e316942d2a9935b16ce64d04b3d"
+          "sha": "8de1b514ade4726fc5dc19c9fe74caf689b624df"
         },
         {
           "path": "SKILL.md",
-          "sha": "32d6154238fbbdba42e8680a59afd65e6728f0dd"
+          "sha": "f3d34e8e41e8192bad3ce7c4197da1ec2c5b2592"
         },
         {
           "path": "evals/evals.json",
-          "sha": "efdaf3e142f112d055b93e2b21cc10cae971160c"
+          "sha": "d00f7f15e0c2583edb9f09a4d7ec2837c8c55bb7"
         },
         {
           "path": "skill-card.md",
-          "sha": "36da635757c83714882c09e1085d66b62ed4331a"
+          "sha": "3df44480d9a2d84a5c0d36d169cc37a186b5e80b"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "feea4936d92590cc408be5505e4d16f29fcd1d55"
+          "sha": "51119dd97f3875e8191a13667eaafa81aa7f422c"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/holoscan-install-source",
-      "version": "2.0.0"
+      "version": "2.1.0"
     },
     {
       "id": "NVIDIA/skills@holoscan-install-wheel",
       "trust": "trusted",
       "name": "holoscan-install-wheel",
-      "description": "Install Holoscan SDK 5.x CUDA 13 Python wheels in an isolated environment, choosing the full stack or version-matched components.",
+      "description": "Install Holoscan SDK 5.x or compatible Holoscan Camera CUDA 13 Python wheels in an isolated environment, selecting published versions and supported backends.",
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/holoscan-install-wheel",
-      "contentHash": "c5604dc3",
+      "contentHash": "3c11a7cc",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "388dfda86eba1de621ec2249ebd23f5c5b241791"
+          "sha": "592351ca921fead00ecdcbdfc72ec66fe76a3267"
         },
         {
           "path": "SKILL.md",
-          "sha": "3c5a6b2298cf89d0332a0ce8a77655fde3528867"
+          "sha": "71c188730d7f106381831bc0c5a64454aabc0db2"
         },
         {
           "path": "evals/evals.json",
-          "sha": "131bfe8c3bf13337a6311153a3da020e2e33c86d"
+          "sha": "43964db6950d64386bce18ab61a417ee2f8fd312"
         },
         {
           "path": "skill-card.md",
-          "sha": "1c7d67986d21dce02444b9eac9ff75dd9d270514"
+          "sha": "22c596de3edd6ca1090cdf535320453179b3f295"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "6945b1e7322c7cab23051a16c38bb05a014ad86a"
+          "sha": "236e6f2b8c1b9939b0aec9a21726bd91ab36abbc"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/holoscan-install-wheel",
-      "version": "2.0.0"
+      "version": "2.1.0"
     },
     {
       "id": "NVIDIA/skills@holoscan-module-lifecycle",
@@ -28148,19 +28528,19 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/holoscan-setup",
-      "contentHash": "f82f5bd3",
+      "contentHash": "3cd3ef0d",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "f0b373cdd970e3118ca781275bcf81229531bb38"
+          "sha": "111a290e0e10e340ff7775025dc25e6a4fa6950b"
         },
         {
           "path": "SKILL.md",
-          "sha": "e42fcceb011c675d75b17b2bec84fde1f4321e05"
+          "sha": "50f5401424686aa2291d7c81238457b30f62da24"
         },
         {
           "path": "evals/evals.json",
-          "sha": "977b229e9c2d06400cae6bdfa1918e19c0b51934"
+          "sha": "1e6c985aaa986400fdee5548ff814fda7553b198"
         },
         {
           "path": "scripts/check_ngc_image.sh",
@@ -28168,15 +28548,15 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "8458d6e2951ce2c9528258522049c9a391ce220f"
+          "sha": "345e1ee861b01df41e39082147620d6b017d197c"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "ccbe67860492f478d7f8b71bef682e79e2c5ab36"
+          "sha": "9aef18cb74dff73b6ba9f4cc9d0dfdc67599796a"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/holoscan-setup",
-      "version": "2.0.0"
+      "version": "2.1.0"
     },
     {
       "id": "NVIDIA/skills@hsb-app",
@@ -31920,15 +32300,15 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/medtech-model-evidence-export",
-      "contentHash": "e5463a8f",
+      "contentHash": "e350c7a7",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "37982aab73c395d223e6ce2d8a1f29d129530e11"
+          "sha": "fdb58215bd0597faf1aacd384298fbdebe31c95b"
         },
         {
           "path": "SKILL.md",
-          "sha": "385d95318692549d134f97157c21fb1a165a0f50"
+          "sha": "a5670a1dbd9d35b3beeb4e53722d0f9937794267"
         },
         {
           "path": "evals/evals.json",
@@ -31964,15 +32344,15 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "39de29fea1316e27c4bba772ace85cd5017e1901"
+          "sha": "7284bd53c6c0b1b07ad9b254fc5a79cf2cf3abd4"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "0af2f683e4b121383ac784b5a320fc5aa726c146"
+          "sha": "527ef99b44859e00a73441fb3e1c391b3b7f92b8"
         },
         {
           "path": "skill_manifest.yaml",
-          "sha": "51832dcfdfadb0c7704bc2f8f5304ebdb2e708eb"
+          "sha": "5bb7f97ea85c31cdfb169e8118ffb85dc25bc91f"
         },
         {
           "path": "tests/test_export_evidence_pack.py",
@@ -36085,15 +36465,15 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/nixl-docs",
-      "contentHash": "60d0bdee",
+      "contentHash": "4f7fc2ce",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "3b235d16f0a70cab994ed38b20de956a36973b7e"
+          "sha": "c6d0fdca53acdf13357f7355a6cf43b7690f6db1"
         },
         {
           "path": "SKILL.md",
-          "sha": "f7ac481c2d5d21ecf559c1d342231f3eac17ed7e"
+          "sha": "956d691976d2a652d21209a85c7b019a2692dc1d"
         },
         {
           "path": "evals/config.yml",
@@ -36105,11 +36485,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "0b64f0e847489d3920a3f52608dbb55c23a2dae3"
+          "sha": "52be06754dbb0c247e0394359900f5ccda172cc9"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "01553dfabd6e301a43eaf2697aef0c3a9564fb09"
+          "sha": "92e874019b60d96339218750bf375e6f7e49ab02"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/nixl-docs",
@@ -36693,15 +37073,15 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/nv-generate-mr-brain",
-      "contentHash": "221a9296",
+      "contentHash": "6a834bca",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "dc2a5b9aa42253cdfd40492a14e12e709786b7b3"
+          "sha": "702b58ce03ad3c4e6c6818bb5f4def08c354915e"
         },
         {
           "path": "SKILL.md",
-          "sha": "659590f1af5af7878a2535b6ad503d3d96014c5c"
+          "sha": "3b662f3e9091616e06e771591a1c6ad1d39b6fed"
         },
         {
           "path": "evals/evals.json",
@@ -36737,15 +37117,15 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "635229673e797f7d9d30f763cbaabbe339aa2f5f"
+          "sha": "c46801f44c86a54df2b96ba92618c5e0df910ffa"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "72a7d783b97a8979bfd5c16a82d8186973194cb8"
+          "sha": "0cd72b1f9c71200a587a66217a59881860045c94"
         },
         {
           "path": "skill_manifest.yaml",
-          "sha": "8eccf07e1c8a1e8ae6b3f7737e2c8f50b98079bc"
+          "sha": "3cc7ad583cca055f401729ca213d38bd8513d1a2"
         },
         {
           "path": "tests/test_run_mr_brain.py",
@@ -36905,6 +37285,164 @@
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/nv-generate-vae-finetune"
     },
     {
+      "id": "NVIDIA/skills@nv-monai-autoresearch",
+      "trust": "trusted",
+      "name": "nv-monai-autoresearch",
+      "description": "Supplies the operating contract, record templates, and helper scripts for NV-MONAI-Autoresearch medical-imaging research; the host agent itself plans, runs, and diagnoses the experiments. Each helper does one step - initialize a challenge folder, check and seal its records, export the skill, or serve an optional read-only localhost browser. Not for clinical decisions or standalone model inference.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "skills/nv-monai-autoresearch",
+      "contentHash": "db39a2e5",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "8ae1b28c3235f7a70ff729e5a080e5ecbaa19e53"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "8825db0a7326e3eae5b0c407a49fefe769f2b57c"
+        },
+        {
+          "path": "assets/challenge_template/baseline_template/baseline.md",
+          "sha": "12e621dc45c29925fe9ba1d150c7ac6c1e4717a1"
+        },
+        {
+          "path": "assets/challenge_template/baseline_template/runs/exp_template/experiment.md",
+          "sha": "f4686d42a7deff7a391be809dd4b0f5443111cc6"
+        },
+        {
+          "path": "assets/challenge_template/baseline_template/runs/exp_template/jobs/README.md",
+          "sha": "f1e65245801fb4d0221228000ea962220dc3404d"
+        },
+        {
+          "path": "assets/challenge_template/candidates.md",
+          "sha": "54b30e86e350b8aca2ba1ae262efa01e46dc7608"
+        },
+        {
+          "path": "assets/challenge_template/challenge.md",
+          "sha": "d43dd78e937ea8d4388f343de7ccbfad4e575b26"
+        },
+        {
+          "path": "assets/challenge_template/critics/README.md",
+          "sha": "7e3a734a03796f89458c6519a033722b2603a2fe"
+        },
+        {
+          "path": "assets/challenge_template/dashboard.md",
+          "sha": "47daa5cb0c3d041ab4211adb8e6065731c4f27e9"
+        },
+        {
+          "path": "assets/challenge_template/literature.md",
+          "sha": "88cfb0c5c56d9b5877f9bf0918673a3807b1cd09"
+        },
+        {
+          "path": "assets/challenge_template/shared/visualization/README.md",
+          "sha": "5a95bb144b6b4fe620fa805b10b800d8140bd879"
+        },
+        {
+          "path": "assets/challenge_template/shared/visualization/visualizer.py",
+          "sha": "b5cb0ef0d6661072d5ef81b58855441e78c8d898"
+        },
+        {
+          "path": "assets/challenge_template/state.md",
+          "sha": "fe9aec3cf950ad897d03fc28a78578ad933b547b"
+        },
+        {
+          "path": "assets/challenge_template/trajectory.md",
+          "sha": "cbe7c0b36ee99da657b6d8e930e749c8a181371e"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "1716f363bccd2f4ff1abb69f96048c425cac25dd"
+        },
+        {
+          "path": "fixtures/request.json",
+          "sha": "f1c8bfaed73f4a920b2007bf7bceff52e63f889f"
+        },
+        {
+          "path": "references/critic-review.md",
+          "sha": "bdcc74f256d4b024f5addbed2fbc62e84be09c85"
+        },
+        {
+          "path": "references/generation-analysis.md",
+          "sha": "c96ec7b67a9a43d97308e9fa3da36c2a0bbf843a"
+        },
+        {
+          "path": "references/registration-analysis.md",
+          "sha": "d5b581631074c2f80321687a231df3e6c79f22c1"
+        },
+        {
+          "path": "references/representation-analysis.md",
+          "sha": "6cb86e9a8d1cac61e198dbab34c27915e578ed06"
+        },
+        {
+          "path": "references/result-analysis.md",
+          "sha": "5645eb3b1372f418134b93653ac9c137bf8487f0"
+        },
+        {
+          "path": "references/segmentation-analysis.md",
+          "sha": "0aec327312c9dc911d2890e1d4e668b778599ca6"
+        },
+        {
+          "path": "references/vlm-analysis.md",
+          "sha": "8e344c5d386e6c976f3960a0d8b504cec32637a3"
+        },
+        {
+          "path": "scripts/check_consistency.py",
+          "sha": "0765028640f991795c70205856938b488a6f0ca7"
+        },
+        {
+          "path": "scripts/export_skill.py",
+          "sha": "3a99cc259e509e55c84d15eb8564a42d2e3c97ed"
+        },
+        {
+          "path": "scripts/init_challenge.py",
+          "sha": "090a51aa1187055bb3a3a8209d6180f03e6cd77b"
+        },
+        {
+          "path": "scripts/webui/README.md",
+          "sha": "6285a68ce2c0aa54f74f4bc2e263ebe42196e0f8"
+        },
+        {
+          "path": "scripts/webui/app.py",
+          "sha": "5a46ba383fd6b5d1e6377eb47292c7adc641801e"
+        },
+        {
+          "path": "scripts/webui/static/app.js",
+          "sha": "af7a38851628df9828a4fbd2f19dbcaac34ce62b"
+        },
+        {
+          "path": "scripts/webui/static/index.html",
+          "sha": "bb51f18c31966cc61892502a0e9c6dea482d9595"
+        },
+        {
+          "path": "scripts/webui/static/style.css",
+          "sha": "376dd3918d8746f89568764340d63d5b5222db87"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "5a2fe54d2af87619ab7d14a67211af261d7791f0"
+        },
+        {
+          "path": "skill.oms.sig",
+          "sha": "883ccc26940d7652a93ebcbad3ef94a40e1e8d0d"
+        },
+        {
+          "path": "skill_manifest.yaml",
+          "sha": "a5813fec08e8a705a60d07daaed0f4aef6435359"
+        },
+        {
+          "path": "tests/test_skill.py",
+          "sha": "0102d7bca798fcaee8346952cc099bac5959e8fd"
+        },
+        {
+          "path": "validators/output_schema.json",
+          "sha": "25337f538aeeb865cde80e10ce7838da3363404b"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/nv-monai-autoresearch",
+      "version": "0.1.0"
+    },
+    {
       "id": "NVIDIA/skills@nv-reason-ct",
       "trust": "trusted",
       "name": "nv-reason-ct",
@@ -37034,15 +37572,15 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/nv-reason-pathwsi",
-      "contentHash": "898a4103",
+      "contentHash": "b80db262",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "d3b02ab46fd57a8369464d45b1504919828407fb"
+          "sha": "2359ab734999bb2f683e92c7a0fd2a292ede176c"
         },
         {
           "path": "SKILL.md",
-          "sha": "4ecf69753eab71ffb365f6d985509f4a0d3de233"
+          "sha": "cc0e3e660020676892abd5f1b18196faf7621c52"
         },
         {
           "path": "evals/evals.json",
@@ -37062,15 +37600,15 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "29b1d20bfe405b77c10411cf18803a9ffe7142a5"
+          "sha": "4dd24ab9eb6d9cd33f1fedaca400be91ccc1f3ec"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "90c72e4bb32f6ef3de406b299d1505ae42420f32"
+          "sha": "2ea3e2c726c464c83373f3f964294295bc8de44f"
         },
         {
           "path": "skill_manifest.yaml",
-          "sha": "daff2153a683ee34a31db516b6fa1dff015de27b"
+          "sha": "9825ba4271998bda9043ceb2a5554b95db641578"
         },
         {
           "path": "tests/test_nv_reason_pathwsi.py",
@@ -37209,15 +37747,15 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/nv-segment-ctmr",
-      "contentHash": "4a6c4c84",
+      "contentHash": "fd9dc709",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "41959f48fef534725b500702017783369409ae3e"
+          "sha": "c18393e78dd6e2724c849b63158add2eb2d9137f"
         },
         {
           "path": "SKILL.md",
-          "sha": "9c0386b35208aad912a5c0a737346eb2a7220b71"
+          "sha": "fdb876d1ce15d45b0dfcccebc778a9f28fef02ff"
         },
         {
           "path": "evals/evals.json",
@@ -37233,15 +37771,15 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "e4caaace30d84d9e0835ad94f109cdbe6791da40"
+          "sha": "ae0d8f25b727962b52410ef6b2963cf668c7d336"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "539a67f84cfae2bc0f63482f4acaea89a8b4a159"
+          "sha": "b53bc118438cb43dc4b4aab1c41c17152ffeeab9"
         },
         {
           "path": "skill_manifest.yaml",
-          "sha": "95c0cbadc76459f3b144559bdeb65aac90016036"
+          "sha": "a77181eca7b64042ae616769e9a31bee1c4a20ee"
         },
         {
           "path": "tests/test_run_ctmr.py",
@@ -42173,6 +42711,47 @@
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/portfolio-optimization"
+    },
+    {
+      "id": "NVIDIA/skills@profile-with-nsight-operator",
+      "trust": "trusted",
+      "name": "profile-with-nsight-operator",
+      "description": "Use to profile, trace, or run Nsight Systems (nsys) on a Dynamo frontend, router, or worker on Kubernetes. Inspect pod labels with kubectl, configure and unconfigure Nsight Operator profiling with nsight_operator_dynamo.py or manage a per-test profile config, check recreated pods and gateway readiness, capture timed nsys windows with nsight_operator.py, and poll, download, and verify reports for every expected pod. Use deploy-dynamo-recipe for bring-up and troubleshoot-dynamo for failed deployments.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "skills/profile-with-nsight-operator",
+      "contentHash": "c0af62b4",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "bedc59ffba5e3107b212a8944e65034f75a0818c"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "a59b1df75f17e5f0aeddb1320fbe694c71056b25"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "5763c0a363e25aa14f2f62b82ba0575394655cb6"
+        },
+        {
+          "path": "evals/files/dgd-vllm-disagg.yaml",
+          "sha": "4ea6ed2157a6c12f78f0a36a51c543cdc9ace1a7"
+        },
+        {
+          "path": "evals/files/pod-labels.txt",
+          "sha": "b261e1cb7f09132eff430db58822f40d649045d6"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "37d898e714dc6d3cd6dbe7ae113fd72394dade1b"
+        },
+        {
+          "path": "skill.oms.sig",
+          "sha": "144f0559e68b5693edc8be99d5e60415dba88b2b"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/profile-with-nsight-operator"
     },
     {
       "id": "NVIDIA/skills@pva-build-test",
@@ -52177,6 +52756,59 @@
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/triton-pytorch-model-repository"
     },
     {
+      "id": "NVIDIA/skills@troubleshoot-dynamo",
+      "trust": "trusted",
+      "name": "troubleshoot-dynamo",
+      "description": "Diagnose failed or unhealthy Dynamo deployments using read-only evidence collection. Use when pods, model-cache jobs, PVCs, workers, frontend/router health, endpoints, or benchmark jobs fail; do not use for normal recipe bring-up (deploy-dynamo-recipe), feature or router-mode configuration such as KV routing setup (dynamo-router-starter), or proactive interconnect checks on healthy deployments (dynamo-interconnect-check).",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "skills/troubleshoot-dynamo",
+      "contentHash": "4cf67703",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "72635cc28e3eadf7c59278bbc9cef6dbca3e33b5"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "8ddf9c8714a2ce45d82e772a516fc6536c3a3628"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "816a71a3eb51619a5859b1decea81a1e12667755"
+        },
+        {
+          "path": "evals/files/dgd-not-reconciling-bundle.txt",
+          "sha": "12501b8bc3e55bf95382dc49a5b635d6d12c1c6b"
+        },
+        {
+          "path": "evals/files/frontend-crashloop-bundle.txt",
+          "sha": "128cbe638f315f94463a8b6e231b6897851a27ec"
+        },
+        {
+          "path": "evals/files/pvc-pending-bundle.txt",
+          "sha": "ecc52fa8c6fd41d2cb336f105eddd56c7ebf0f1c"
+        },
+        {
+          "path": "references/failure-decision-tree.md",
+          "sha": "27184314622ebddc7bbfa4b260eb9d060e102a90"
+        },
+        {
+          "path": "scripts/collect_dynamo_debug_bundle.py",
+          "sha": "2b1822a1dfba63f272c54b7dd5ce71ab1eb8d02b"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "f74ae72eb626ad6136cf3c511c534e6c9caf5796"
+        },
+        {
+          "path": "skill.oms.sig",
+          "sha": "4f23ae44569f705890bdf62099adcb07a767f14a"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/troubleshoot-dynamo"
+    },
+    {
       "id": "NVIDIA/skills@trtllm-serve-config-guide",
       "trust": "trusted",
       "name": "trtllm-serve-config-guide",
@@ -53831,7 +54463,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "browse",
-      "contentHash": "13a90a7c",
+      "contentHash": "24cc6111",
       "files": [
         {
           "path": "PLAN-snapshot-dropdown-interactive.md",
@@ -53947,7 +54579,7 @@
         },
         {
           "path": "src/cli.ts",
-          "sha": "b4851ac2dd7d34db84269ebdd2ddf15b5f272627"
+          "sha": "2cad76e3dfd02ce16d7209c838d490359dff763a"
         },
         {
           "path": "src/commands.ts",
@@ -53959,7 +54591,7 @@
         },
         {
           "path": "src/content-security.ts",
-          "sha": "e8640cb4ce57ff944d329cf357b72f1f2832aa71"
+          "sha": "477657c0af3faab5b9414b61c4b97131c2e9fa2f"
         },
         {
           "path": "src/cookie-auth-verification.ts",
@@ -54051,7 +54683,7 @@
         },
         {
           "path": "src/meta-commands.ts",
-          "sha": "77627cabe0be46cb347851ec905fa9f7316782f4"
+          "sha": "2b83baca2785b6d9271e2bd5fefb31cf54b6e409"
         },
         {
           "path": "src/network-capture.ts",
@@ -54171,7 +54803,7 @@
         },
         {
           "path": "src/server.ts",
-          "sha": "6f08b4cc3a671dfa0d46d95cf05154a563301d0d"
+          "sha": "898a0174cc3734d251dcff20b5d12b97a5ba0588"
         },
         {
           "path": "src/session-cookie-store.ts",
@@ -54199,7 +54831,7 @@
         },
         {
           "path": "src/snapshot.ts",
-          "sha": "81349d346f85b322fd469cb6273a8982e3689056"
+          "sha": "9913a8e0e8e2ea8d7ea68300aa9fca08c2b76d47"
         },
         {
           "path": "src/socks-bridge.ts",
@@ -54435,7 +55067,7 @@
         },
         {
           "path": "test/content-security.test.ts",
-          "sha": "fa86811465650c3609890e8db150e4a5944d933b"
+          "sha": "33ec2d481d41c01971f61d02c1bb6cf2bbf8f254"
         },
         {
           "path": "test/cookie-auth-verification.test.ts",
@@ -54727,7 +55359,7 @@
         },
         {
           "path": "test/headless-gpu-and-reap.test.ts",
-          "sha": "af12ada2188b6513323d9121fcf47736ffe05ac3"
+          "sha": "7e392f6fb7a14e01947aeae76a07f357f3f0a02a"
         },
         {
           "path": "test/headless-launch-options.test.ts",
@@ -54883,7 +55515,7 @@
         },
         {
           "path": "test/security-adversarial-fixes.test.ts",
-          "sha": "9e1bc0d18aeb353631f0dc21aea3476f637f2748"
+          "sha": "93c26da311e8b8f91c10f9b3cc230380f019a7e4"
         },
         {
           "path": "test/security-adversarial.test.ts",
@@ -55408,7 +56040,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "capy/skill/gstack",
-      "contentHash": "e0a50b20",
+      "contentHash": "e901a785",
       "files": [
         {
           "path": "SKILL.md",
@@ -55420,7 +56052,7 @@
         },
         {
           "path": "factory.md",
-          "sha": "fa51d4a47f76e7456667477a138616899e07fad2"
+          "sha": "7b53a4ba1c9b917f9d953cba7e7cb0873d93bb34"
         },
         {
           "path": "lane-card.md",
@@ -55441,7 +56073,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "careful",
-      "contentHash": "4eabdc3a",
+      "contentHash": "be16b52a",
       "files": [
         {
           "path": "SKILL.md",
@@ -55453,11 +56085,11 @@
         },
         {
           "path": "bin/check-careful.sh",
-          "sha": "b805e9cc7482aab29f8cb257b43661a598b39acf"
+          "sha": "8057c811d85227bce61224c19f08b30a5c53e784"
         },
         {
           "path": "bin/hook-extract.sh",
-          "sha": "8121d4b6607b8ede5edec1f3ee4e70961aee61f3"
+          "sha": "a9a1892b9ffa7ba91679c4459d643fef1c5406b5"
         },
         {
           "path": "bin/mask-commit-message.awk",
@@ -56111,7 +56743,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "freeze",
-      "contentHash": "ae012c34",
+      "contentHash": "e2c905ae",
       "files": [
         {
           "path": "SKILL.md",
@@ -56123,7 +56755,7 @@
         },
         {
           "path": "bin/check-freeze.sh",
-          "sha": "027485b70c97487527a0f277c7d3d2fac1617fda"
+          "sha": "b26f43b6aac5d7c65978ed5c372c3d140e9987b1"
         },
         {
           "path": "bin/freeze-state.sh",
@@ -56989,7 +57621,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "office-hours",
-      "contentHash": "ea40f2c7",
+      "contentHash": "8e48031c",
       "files": [
         {
           "path": "SKILL.md",
@@ -57009,11 +57641,11 @@
         },
         {
           "path": "sections/design-and-handoff.md",
-          "sha": "e994602f7e138b51242e6248af480844c40a2c33"
+          "sha": "9e1da58b9430e177d4badce4ff99950a33bc036f"
         },
         {
           "path": "sections/design-and-handoff.md.tmpl",
-          "sha": "ad3e1309b44585a5f4b1a84a0cffdc5a477352ac"
+          "sha": "77464a9612ca06153a9f18967a4488defbb1c521"
         },
         {
           "path": "sections/landscape.md",
@@ -57301,15 +57933,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "plan-devex-review",
-      "contentHash": "99d3f16e",
+      "contentHash": "d70449b2",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "a451473dcc5ef7ab15d82b352f2cb48aefb9a2cf"
+          "sha": "efeb924dfa249ac6ef8dd83313953b5ccb268330"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "18a9197931bb89740a7f436b6348a577ba3e2745"
+          "sha": "9a02e007fe4935baadb0185161b8c176d9669f6f"
         },
         {
           "path": "dx-hall-of-fame.md",
@@ -57420,23 +58052,35 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "port",
-      "contentHash": "6fe43176",
+      "contentHash": "2fa6ef7a",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "29753fd86d89a72ae555da7c8593abfd9f47fbe6"
+          "sha": "7473c8893168b279cb1ec019dc1c7ae30717ac05"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "a15ad3716b4e25571182bb90458527947810cab6"
+          "sha": "9f77d88cd1906b2f10ab8e29007402beb085c488"
         },
         {
           "path": "references/porting-playbook.md",
-          "sha": "af81eacc2103bdb14aa9798c90d3c7f4f55cc309"
+          "sha": "d5dfc0112cdb2cf42722ca8b634ea2b65ecc27c4"
+        },
+        {
+          "path": "templates/port-pr-candidate.yml",
+          "sha": "2adf3192fa07994d02975a5f1147b524fbede2b8"
+        },
+        {
+          "path": "templates/port-pr-gate.yml",
+          "sha": "f888d78d729297b62c1bee60a18825ee2b7d9424"
+        },
+        {
+          "path": "templates/port-slice-pr-candidate.yml",
+          "sha": "c68a1d6714eb85ac6c84c3cf558678c578046675"
         },
         {
           "path": "templates/port-slice-pr.yml",
-          "sha": "f528dff74dfe2e51ff23a87129ad49cf37fbc76d"
+          "sha": "f1d424c05afb5ba065b008227db9502376d77ccb"
         },
         {
           "path": "templates/port-status-schedule.yml",
@@ -57686,15 +58330,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "review",
-      "contentHash": "68bf7941",
+      "contentHash": "861249d6",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "c165b10cb5963b5c496d42af46fdc15e0a0eed0b"
+          "sha": "89d09ee35d06fbba2bd1f2b8ccd9a6567b466d78"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "fcfcaa60d34e9728229e9a30a18dfa272f0e94f3"
+          "sha": "4529c619692f71807544ccd010fda0c6a2a0d35d"
         },
         {
           "path": "TODOS-format.md",
