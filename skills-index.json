@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": 1796872243226,
+  "generatedAt": 1796943251337,
   "skills": [
     {
       "id": "anthropics/skills@academy-guide",
@@ -6025,6 +6025,176 @@
         }
       ],
       "webUrl": "https://github.com/openai/skills/tree/HEAD/skills/.system/skill-installer"
+    },
+    {
+      "id": "huggingface/skills@hf-share-trace",
+      "trust": "trusted",
+      "name": "hf-share-trace",
+      "description": "Share or publish agent session traces to Hugging Face Hub (natively renders Claude Code, Codex, Pi, OpenClaw, Factory Droid, Hermes, Harbor ATIF, OpenRouter Broadcast, and STS-Format JSONL). Use only when the user asks to share, upload, or export a session or agent trace to Hugging Face.",
+      "repo": "huggingface/skills",
+      "ref": "HEAD",
+      "path": "mcp-skills/legacy/hf-share-trace",
+      "contentHash": "6d58c053",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha": "db93607b74dc28b6c74119faa84e370175bfdf3a"
+        }
+      ],
+      "webUrl": "https://github.com/huggingface/skills/tree/HEAD/mcp-skills/legacy/hf-share-trace"
+    },
+    {
+      "id": "huggingface/skills@hf-space-static",
+      "trust": "trusted",
+      "name": "hf-space-static",
+      "description": "Publish or update a static HTML/CSS/JS website, report, or browser artifact on Hugging Face Spaces. Use only when the user asks to host, deploy, or update a static page or client-side web artifact on a Hugging Face Space.",
+      "repo": "huggingface/skills",
+      "ref": "HEAD",
+      "path": "mcp-skills/legacy/hf-space-static",
+      "contentHash": "c9229764",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha": "555de4307e988c0ae289ff7b3d71ac35ac340200"
+        }
+      ],
+      "webUrl": "https://github.com/huggingface/skills/tree/HEAD/mcp-skills/legacy/hf-space-static"
+    },
+    {
+      "id": "huggingface/skills@hf-share-trace",
+      "trust": "trusted",
+      "name": "hf-share-trace",
+      "description": "Share or publish agent session traces to Hugging Face Hub (natively renders Claude Code, Codex, Pi, OpenClaw, Factory Droid, Hermes, Harbor ATIF, OpenRouter Broadcast, and STS-Format JSONL). Use only when the user asks to share, upload, or export a session or agent trace to Hugging Face.",
+      "repo": "huggingface/skills",
+      "ref": "HEAD",
+      "path": "mcp-skills/ptc/hf-share-trace",
+      "contentHash": "a41de598",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha": "0d563f32c864de7f995e825c72e77fa5ea230219"
+        }
+      ],
+      "webUrl": "https://github.com/huggingface/skills/tree/HEAD/mcp-skills/ptc/hf-share-trace"
+    },
+    {
+      "id": "huggingface/skills@hf-space-static",
+      "trust": "trusted",
+      "name": "hf-space-static",
+      "description": "Publish or update a static HTML/CSS/JS website, report, or browser artifact on Hugging Face Spaces. Use only when the user asks to host, deploy, or update a static page or client-side web artifact on a Hugging Face Space.",
+      "repo": "huggingface/skills",
+      "ref": "HEAD",
+      "path": "mcp-skills/ptc/hf-space-static",
+      "contentHash": "712c8255",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha": "566c82aeac8fe2ea9232b7e60023b8405810f200"
+        }
+      ],
+      "webUrl": "https://github.com/huggingface/skills/tree/HEAD/mcp-skills/ptc/hf-space-static"
+    },
+    {
+      "id": "huggingface/skills@hf-jobs",
+      "trust": "trusted",
+      "name": "hf-jobs",
+      "description": "Run batch Python (uv scripts) or Docker workloads on Hugging Face Jobs cloud CPUs and GPUs with the hf_jobs tool: dataset processing and analysis, evaluation, fine-tuning and training, batch inference, synthetic data generation and scheduled recurring jobs. Use when work needs real compute, GPUs, installed libraries or more time than a chat turn, or must run unattended.",
+      "repo": "huggingface/skills",
+      "ref": "HEAD",
+      "path": "mcp-skills/review/legacy/hf-jobs",
+      "contentHash": "c43bbf25",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha": "f6c23e7098868e8ed6b1474b1fcdf77c041da1e2"
+        }
+      ],
+      "webUrl": "https://github.com/huggingface/skills/tree/HEAD/mcp-skills/review/legacy/hf-jobs"
+    },
+    {
+      "id": "huggingface/skills@hf-sandbox",
+      "trust": "trusted",
+      "name": "hf-sandbox",
+      "description": "Provision and drive stateful, interactive Linux cloud sandboxes (CPU or GPU) on Hugging Face infrastructure with hf_sandbox, hf_sandbox_exec and hf_sandbox_fs: iterative development, running and debugging scripts, exploring mounted Hub datasets and buckets, and multi-step experiments. Use when the user needs a remote shell, a scratch machine, a GPU to try code on, or step-by-step execution with state kept between commands.",
+      "repo": "huggingface/skills",
+      "ref": "HEAD",
+      "path": "mcp-skills/review/legacy/hf-sandbox",
+      "contentHash": "5e75eb93",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha": "639e0dbc0a9ac53b79bcbc767d4f3e3d3efa9fa0"
+        }
+      ],
+      "webUrl": "https://github.com/huggingface/skills/tree/HEAD/mcp-skills/review/legacy/hf-sandbox"
+    },
+    {
+      "id": "huggingface/skills@hf-space-artifact",
+      "trust": "trusted",
+      "name": "hf-space-artifact",
+      "description": "Create and publish a Hugging Face Space as a live, shareable artifact: dashboards, charts, interactive reports, games, browser-ML demos (static HTML/JS, Transformers.js) or Python/GPU apps (Gradio, optionally ZeroGPU). Use when the user wants to build, deploy, host or share an app, demo, visualization or web page on Hugging Face, using create_repo and hf_fs_write.",
+      "repo": "huggingface/skills",
+      "ref": "HEAD",
+      "path": "mcp-skills/review/legacy/hf-space-artifact",
+      "contentHash": "f49ef6f1",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha": "279d14586d8b7f46cae8ba11ae39b9cc58b3810e"
+        }
+      ],
+      "webUrl": "https://github.com/huggingface/skills/tree/HEAD/mcp-skills/review/legacy/hf-space-artifact"
+    },
+    {
+      "id": "huggingface/skills@hf-jobs",
+      "trust": "trusted",
+      "name": "hf-jobs",
+      "description": "Run batch Python (uv scripts) or Docker workloads on Hugging Face Jobs cloud CPUs and GPUs with hf_job_run and hf_job_logs: dataset processing and analysis, evaluation, fine-tuning and training, batch inference, synthetic data generation and scheduled recurring jobs. Use when work needs real compute, GPUs, installed libraries or more time than a tool call, or must run unattended.",
+      "repo": "huggingface/skills",
+      "ref": "HEAD",
+      "path": "mcp-skills/review/ptc/hf-jobs",
+      "contentHash": "707b69b3",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha": "c89f138261a575be037db85b6912d1da96bc9a65"
+        }
+      ],
+      "webUrl": "https://github.com/huggingface/skills/tree/HEAD/mcp-skills/review/ptc/hf-jobs"
+    },
+    {
+      "id": "huggingface/skills@hf-sandbox",
+      "trust": "trusted",
+      "name": "hf-sandbox",
+      "description": "Provision and drive stateful, interactive Linux cloud sandboxes (CPU or GPU) on Hugging Face infrastructure with hf_sandbox_create, hf_sandbox_exec, hf_sandbox_fs_read, hf_sandbox_fs_write and hf_sandbox_terminate: iterative development, running and debugging scripts, exploring mounted Hub datasets and buckets, and multi-step experiments. Use when the user needs a remote shell, a scratch machine, a GPU to try code on, or step-by-step execution with state kept between commands.",
+      "repo": "huggingface/skills",
+      "ref": "HEAD",
+      "path": "mcp-skills/review/ptc/hf-sandbox",
+      "contentHash": "c7159fcc",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha": "9955f4d38f66ef0875317cc0c788a2ded882d886"
+        }
+      ],
+      "webUrl": "https://github.com/huggingface/skills/tree/HEAD/mcp-skills/review/ptc/hf-sandbox"
+    },
+    {
+      "id": "huggingface/skills@hf-space-artifact",
+      "trust": "trusted",
+      "name": "hf-space-artifact",
+      "description": "Create and publish a Hugging Face Space as a live, shareable artifact: dashboards, charts, interactive reports, games, browser-ML demos (static HTML/JS, Transformers.js) or Python/GPU apps (Gradio, optionally ZeroGPU). Use when the user wants to build, deploy, host or share an app, demo, visualization or web page on Hugging Face, using hf_repo_create and hf_repo_write_files.",
+      "repo": "huggingface/skills",
+      "ref": "HEAD",
+      "path": "mcp-skills/review/ptc/hf-space-artifact",
+      "contentHash": "b524d2de",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha": "7543992f081689218bf51491f41437be41db7786"
+        }
+      ],
+      "webUrl": "https://github.com/huggingface/skills/tree/HEAD/mcp-skills/review/ptc/hf-space-artifact"
     },
     {
       "id": "huggingface/skills@hf-cli",
@@ -54718,7 +54888,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "browse",
-      "contentHash": "b4c19164",
+      "contentHash": "311a7635",
       "files": [
         {
           "path": "PLAN-snapshot-dropdown-interactive.md",
@@ -54774,11 +54944,11 @@
         },
         {
           "path": "src/browse-client.ts",
-          "sha": "9b37e7182d131ec30dc04c2e5e32a7d278f6e626"
+          "sha": "ee7615204e1df04b83aa2d3ad9243367e8e4a4ea"
         },
         {
           "path": "src/browser-manager.ts",
-          "sha": "bee73deb0987aaafb927041fdc7b8029b12884ca"
+          "sha": "08053fc9489551dbd53d381c6ca2e9f02aa1b0ab"
         },
         {
           "path": "src/browser-skill-commands.ts",
@@ -54834,7 +55004,11 @@
         },
         {
           "path": "src/cli.ts",
-          "sha": "2cad76e3dfd02ce16d7209c838d490359dff763a"
+          "sha": "362a70bdcb7eb08de207ca8f6b809ced74877a15"
+        },
+        {
+          "path": "src/cloud-sync.ts",
+          "sha": "fc47a9bde45373c7ebf73de0ce3ef2a101590fe5"
         },
         {
           "path": "src/commands.ts",
@@ -54842,7 +55016,7 @@
         },
         {
           "path": "src/config.ts",
-          "sha": "17f29dd829fb40b70c9c7cfe046c47ebfcebfe1d"
+          "sha": "d0eebf26a21f58ec09b388a00a2ce1ad72086d7a"
         },
         {
           "path": "src/content-security.ts",
@@ -55303,6 +55477,10 @@
         {
           "path": "test/cli-supervisor.test.ts",
           "sha": "3e9e27809b7bbb4f77b83ee2812dadba0b3700c3"
+        },
+        {
+          "path": "test/cloud-sync.test.ts",
+          "sha": "b983665c61ed5f750452a16a4908b10d4b612f4d"
         },
         {
           "path": "test/command-timeout-report.test.ts",
@@ -56119,7 +56297,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "browser-skills/hackernews-frontpage",
-      "contentHash": "2f2de666",
+      "contentHash": "389e82bd",
       "files": [
         {
           "path": "SKILL.md",
@@ -56127,7 +56305,7 @@
         },
         {
           "path": "_lib/browse-client.ts",
-          "sha": "9b37e7182d131ec30dc04c2e5e32a7d278f6e626"
+          "sha": "ee7615204e1df04b83aa2d3ad9243367e8e4a4ea"
         },
         {
           "path": "fixtures/hn-2026-04-26.html",
@@ -58307,19 +58485,19 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "port",
-      "contentHash": "82321a0d",
+      "contentHash": "cd82531f",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "4f2ceea81a2437fcbb2ba55c63cccf80326cd92f"
+          "sha": "46fbb6f5859d2ea21a7bb312b41b72bfe1f60aab"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "b5d147cad8b904742ec2b5e8ee4b55934c5fb149"
+          "sha": "ad8785ac2c84f0d23d5aa84353094886e52ea8d3"
         },
         {
           "path": "references/porting-playbook.md",
-          "sha": "d5dfc0112cdb2cf42722ca8b634ea2b65ecc27c4"
+          "sha": "d44df3db6788c41ac75be6e5431b27aa7892cf71"
         },
         {
           "path": "templates/port-pr-candidate.yml",
@@ -58331,11 +58509,11 @@
         },
         {
           "path": "templates/port-slice-pr-candidate.yml",
-          "sha": "c68a1d6714eb85ac6c84c3cf558678c578046675"
+          "sha": "f3971b2c4eca31c20b2817cd25148ec8955ab2e8"
         },
         {
           "path": "templates/port-slice-pr.yml",
-          "sha": "f1d424c05afb5ba065b008227db9502376d77ccb"
+          "sha": "7df0d8b3f681b44ebc9cd86125464c03cd6e640f"
         },
         {
           "path": "templates/port-status-schedule.yml",
@@ -58957,15 +59135,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "sync-gbrain",
-      "contentHash": "8280134b",
+      "contentHash": "7946b686",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "c744dcc7afbd19516d79a3b77972b0279b4d601e"
+          "sha": "3f0800cd30a25e5c89d18bc15bad1063854f2064"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "9699a52f5503092ea360009abd77efb62bef427a"
+          "sha": "f9ae4f4dad3fd9cfeb318c1bd4477517a9ce9091"
         },
         {
           "path": "sections/preamble.md",
