@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": 1796815936374,
+  "generatedAt": 1796872243226,
   "skills": [
     {
       "id": "anthropics/skills@academy-guide",
@@ -41767,72 +41767,6 @@
       "version": "0.1.0"
     },
     {
-      "id": "NVIDIA/skills@paidf-cosmos-predict",
-      "trust": "trusted",
-      "name": "paidf-cosmos-predict",
-      "description": "Prepare and run PAIDF Cosmos Predict video generation for DEFT media samples.",
-      "repo": "NVIDIA/skills",
-      "ref": "HEAD",
-      "path": "skills/paidf-cosmos-predict",
-      "contentHash": "acebfbcf",
-      "files": [
-        {
-          "path": "BENCHMARK.md",
-          "sha": "a5d6363565e4c58da4e7579440792333ea598443"
-        },
-        {
-          "path": "SKILL.md",
-          "sha": "fe22ee50f0d2a7669400c5c08afd09174c52ca10"
-        },
-        {
-          "path": "assets/default_generation_settings.json",
-          "sha": "0cce23afd6feb078eb6004ac9d0f1d456806f346"
-        },
-        {
-          "path": "assets/paidf_config_template.yaml",
-          "sha": "e4037019337b6caa789dd76d7c010e62a84d062a"
-        },
-        {
-          "path": "config/skillspector-baseline.yaml",
-          "sha": "6905c029c1b7407926df3efb79288e0eac43753e"
-        },
-        {
-          "path": "evals/evals.json",
-          "sha": "7c6b55f5f5ba922bd4818969071e55138f4b146e"
-        },
-        {
-          "path": "scripts/paidf_common.py",
-          "sha": "53710d53d9c05c2b7910b233694665a55767f48d"
-        },
-        {
-          "path": "scripts/prepare_paidf_config.py",
-          "sha": "d78b88cd9919219eaa65b008164217c6725e5cec"
-        },
-        {
-          "path": "scripts/test_paidf_cosmos_predict.py",
-          "sha": "d0cd1ba45490f755c55995dab245b2391c0e742f"
-        },
-        {
-          "path": "scripts/verify_vlm_captioning_base_url.py",
-          "sha": "88d8d65d2a8435615d88169d1b901069e5ee867e"
-        },
-        {
-          "path": "scripts/write_paidf_handoff.py",
-          "sha": "9a6bd4f8a74540c08a868a6f020468299bfac696"
-        },
-        {
-          "path": "skill-card.md",
-          "sha": "bf4c08edf8017388906e699f731f308072d4e282"
-        },
-        {
-          "path": "skill.oms.sig",
-          "sha": "0a1ed9197dd7903ff58cf85dfb078a94f493ccbd"
-        }
-      ],
-      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/paidf-cosmos-predict",
-      "version": "0.1.0"
-    },
-    {
       "id": "NVIDIA/skills@physical-ai-defect-image-generation",
       "trust": "trusted",
       "name": "physical-ai-defect-image-generation",
@@ -44422,27 +44356,27 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-analyze-changenet-rca",
-      "contentHash": "6e1b08a7",
+      "contentHash": "dfb76dd4",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "3a28c807aa2a58b9b63a6151f9ba6bf900c1de9c"
+          "sha": "35f7dff4b9142083e8d8405712ff8a7681b315d3"
         },
         {
           "path": "SKILL.md",
-          "sha": "9d7c4868e099160ab36dbc738ace9cf9cc00c3d8"
+          "sha": "fb54a4f9814d848679f34ea7846b0462328f8884"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "5981ddc30722956f24b63031bf8ec3f3a0e75a4a"
+          "sha": "7fafa6b6bcab41badfcb05a6f270cd95e7dba321"
         },
         {
           "path": "evals/evals.json",
-          "sha": "bcb01e4b48e2e2b81e037a26a7762c6a0349e949"
+          "sha": "60b376c70af5feb8b5b0247cab66d3e728cd9ab3"
         },
         {
           "path": "hooks/_parse-stdin.sh",
-          "sha": "e2faf2e68c0814714e4a6c0fd9d95265cff4da5a"
+          "sha": "bd6f6371b45328184d2560f5ded59c73802057b3"
         },
         {
           "path": "hooks/rca-defect-coverage.sh",
@@ -44482,11 +44416,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "d1704ef01d9cdb85789029d2b14894e2641cdf46"
+          "sha": "58e90f1d4c0a999f218c7bef784fe14a12505020"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "247edfc327382890dd91e8c2e78b118c1ac7d83e"
+          "sha": "12b48097ffd5e5e376a057994cca76c96faeb1a7"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-analyze-changenet-rca",
@@ -44500,15 +44434,15 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-analyze-detection-kpi",
-      "contentHash": "5c26eb04",
+      "contentHash": "cc50fc9d",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "892448583ddd0d3d62191374c6c3714b806a08dc"
+          "sha": "39dc8a145190f68046a8fdb6ccbda6b1a672b4dd"
         },
         {
           "path": "SKILL.md",
-          "sha": "51e8be0788d775ac09de47521f96a290467dd18c"
+          "sha": "cde8b84d4c328fc6abe9e44615d70b9eee128e3d"
         },
         {
           "path": "assets/default_kpi_analyze.yaml",
@@ -44520,11 +44454,11 @@
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "4d39c955ec4f3c73ce1d5278d120ad9e5dbde530"
+          "sha": "07e37f7517afccf430723b5768edaf927965ae07"
         },
         {
           "path": "evals/evals.json",
-          "sha": "1cf67f95ea5702a6e65b104cabe01753bd545265"
+          "sha": "30783fcec597e2435fac14fe441d8108abf8023f"
         },
         {
           "path": "references/skill_info.yaml",
@@ -44536,11 +44470,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "3cbe2e06f186a4f7f19fa8a1b7d43c76a8f01928"
+          "sha": "ee39f68cc5e43cfc56e2b5c01bdc1a8574756aeb"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "c7ff20a497456e2ca25a0312360f6bbd091d7402"
+          "sha": "08e8438218f79569b3e033d27ac0e61e82a0b3d9"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-analyze-detection-kpi",
@@ -44554,15 +44488,15 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-analyze-gaps-od-map",
-      "contentHash": "5b4ee594",
+      "contentHash": "8ff3bcfb",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "213de41662a01498158ddf5767baaf3e99e1ff5e"
+          "sha": "f02b7de5a0f97c0a1652186f53f59aae629187ce"
         },
         {
           "path": "SKILL.md",
-          "sha": "3af265a61d54c4c3cbdc179cd307d3f37c544cbf"
+          "sha": "465d762be0b4257be58d7fd367117142c8078762"
         },
         {
           "path": "assets/default_object_detection.yaml",
@@ -44570,11 +44504,11 @@
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "5e8144f39299d3fce9b5c7df5e619493ce1443b8"
+          "sha": "85fd60289a60b4835c83ea45eec25a0fc4240f43"
         },
         {
           "path": "evals/evals.json",
-          "sha": "caf707c188973d8ed8242709e0c2e669432f438d"
+          "sha": "224e7c5cf33071b916db13cdd618286e07f981c9"
         },
         {
           "path": "references/skill_info.yaml",
@@ -44586,11 +44520,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "f64b989f39d8318da8484311933171ccfc6a4070"
+          "sha": "a50f53648dd13ee19fa06ed02b34b8939c0ca55a"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "a703977a09f480228b72ffb37fb30aa5e955c1ab"
+          "sha": "13b5294306a36b8de8b778539c18110d3749020e"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-analyze-gaps-od-map",
@@ -44604,27 +44538,27 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-analyze-gaps-visual-changenet",
-      "contentHash": "f9a04a6e",
+      "contentHash": "245d18c5",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "bc67796b1ffe8357d3d93445e05302d253932ebc"
+          "sha": "549bfdf7416572595a20f8b4093d1757edc5a14c"
         },
         {
           "path": "SKILL.md",
-          "sha": "0780bd1b0f3bc1984b3fc3145424e2000c5ae841"
+          "sha": "517838c079dd66690c35ea3ad1439625b2b38ee0"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "e516656c9a336b943eeb9adbb3103e5cabdef313"
+          "sha": "ff0d274d936a34fbc8f9f3f8a0eb55ccc2a17f55"
         },
         {
           "path": "evals/evals.json",
-          "sha": "d19971ed5bf828b2aa730f115eb27d1c95482e58"
+          "sha": "1b71db51a2797714f45e567d1ca0bed7129d7897"
         },
         {
           "path": "hooks/_parse-stdin.sh",
-          "sha": "e2faf2e68c0814714e4a6c0fd9d95265cff4da5a"
+          "sha": "bd6f6371b45328184d2560f5ded59c73802057b3"
         },
         {
           "path": "hooks/rca-artifacts-check.sh",
@@ -44648,7 +44582,7 @@
         },
         {
           "path": "references/container-setup.md",
-          "sha": "15b683e78e68e8626ab3c6c73cd84ccbba74da8d"
+          "sha": "3907fdcf39d625a9db3b05fba675be8832eb8d34"
         },
         {
           "path": "references/output-template.md",
@@ -44656,7 +44590,7 @@
         },
         {
           "path": "references/pitfalls.md",
-          "sha": "21f7f5e40ca6cf454c0c406b7210631481360d3d"
+          "sha": "04add662f5ced46bcdd0d63f68d6e1fb458e566c"
         },
         {
           "path": "references/visual-spot-check.md",
@@ -44664,11 +44598,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "0c24815f0fc0068502c1e4c6ce60da437a0c79aa"
+          "sha": "daaf15bbb28a7401815253262c2ae14ad614f309"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "f042924a763b10b6ffe6a836696428ea68f488fd"
+          "sha": "88e2af865458d4e8e7b8e1ec1e4adbd9a9a96117"
         },
         {
           "path": "tests/test_rca_artifacts_hook.py",
@@ -44686,15 +44620,15 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-analyze-gaps-vlm-bcq",
-      "contentHash": "ee65c899",
+      "contentHash": "4fb90b3e",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "5697156cdde30e2a19b52e76067c6514e2b5ef4e"
+          "sha": "9b205800c26d95bb6f030521b1838960d799906e"
         },
         {
           "path": "SKILL.md",
-          "sha": "83a11fc633a93a2ad5ced60577a19b2b7a67041d"
+          "sha": "68a903f33af169b37c09c82bc9c6bb457c938066"
         },
         {
           "path": "assets/default_vlm_bcq.yaml",
@@ -44702,11 +44636,11 @@
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "2fcb338b7ec0929befc3d31d3a5d88a030ad29dc"
+          "sha": "8c0499df841a3c7a53d5f808f729a8b4c75e7ebf"
         },
         {
           "path": "evals/evals.json",
-          "sha": "cdf37458ab5a782c10c7fb1ee8abced1ba9f4c46"
+          "sha": "e05cf012dd9f3b05bfcd3f912a0e56a0d405ed0a"
         },
         {
           "path": "references/skill_info.yaml",
@@ -44718,11 +44652,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "846423af27e49a617a944e98b084a032d9d341b9"
+          "sha": "6af4dda90da683895abd6ef44a9eaa043c9ca205"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "af49d7c13b2a5bf5d94d79cca498e66049831c40"
+          "sha": "86552db98178157d88841013c6eb3999007a13f2"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-analyze-gaps-vlm-bcq",
@@ -44736,23 +44670,23 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-artifacts",
-      "contentHash": "a0a79c70",
+      "contentHash": "73444510",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "70d4ad7d84d557c863b05ec0b5a1393ddfc9295f"
+          "sha": "b67d6a058f51c6e69a1cd1124d475d849c18c8b7"
         },
         {
           "path": "SKILL.md",
-          "sha": "767d0c0c1226fe7fb94f6a40b400e6cba3304f9c"
+          "sha": "41d5dfb8e6821b603da312281938add830a934e6"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "5ffb047d8895b9b43c9c96227ddf03b8d4abfb1c"
+          "sha": "3345a3d5c99f15430711af9288b97e5a6a824531"
         },
         {
           "path": "evals/evals.json",
-          "sha": "4febb4af060156c2f0a1a82e258d98b217c768ee"
+          "sha": "6c0bd614425ab7058a7c0d8e28d4599301d76720"
         },
         {
           "path": "references/best_rec.schema.json",
@@ -44776,11 +44710,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "9587c9b2b46d6904d7f56d78fae6d619b4544350"
+          "sha": "9aee8e829064b0d71474bb25516deca7ace9ffb3"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "87a3a62c28e1930f6c5e4e745c5225fc05838740"
+          "sha": "56f925738c610c476f0c6b824ba52790a9edf205"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-artifacts",
@@ -44794,31 +44728,31 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-convert-dataset-format",
-      "contentHash": "2796e7e3",
+      "contentHash": "2e82bda1",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "d0a43ffc74e5adc2961ae3b4b56450a035a61609"
+          "sha": "3f987a9070afd7612bcc6cf9770c8efad26ebbd3"
         },
         {
           "path": "SKILL.md",
-          "sha": "a8af746f81da30b9e30b9f3034f15c6c5c1492e2"
+          "sha": "b8e385faebb1d91385c15b6407f876e3a8c83911"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "5ffb047d8895b9b43c9c96227ddf03b8d4abfb1c"
+          "sha": "416276b404c3c1b3f54a894d9421ee38ac533cb6"
         },
         {
           "path": "evals/evals.json",
-          "sha": "c10bca80a117a47f60e08605fca195fcb94110a0"
+          "sha": "0fd0b971abe4066cf090ef14b29519d16f9ecc27"
         },
         {
           "path": "skill-card.md",
-          "sha": "48c9df1248a9a0bbdfeeeb967390334e5f1839a4"
+          "sha": "a3755b52c536c10d762c26795c57698079e5d465"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "0be02e3ff6681f14069a3a35fa9b7a350be211c7"
+          "sha": "517c8c098c6142fd5d4fc9424717b6437c2cc719"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-convert-dataset-format",
@@ -44832,23 +44766,23 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-data-io",
-      "contentHash": "114c1325",
+      "contentHash": "6721b8fb",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "8fd24b16c45c11c9f114b7c577df52083e25363f"
+          "sha": "60cb36d44991c11ce41c09823d2db3edbe7d71fa"
         },
         {
           "path": "SKILL.md",
-          "sha": "ef8a0c0d7777ecbcbbc096a5d33e505133071ea2"
+          "sha": "576c27408666621f72833c55aa47ddb34733a9de"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "8a306472fa130d949a7ea0480f35feac7c188905"
+          "sha": "bac757b228865252ccb63d7f41f57666ccfb1c47"
         },
         {
           "path": "evals/evals.json",
-          "sha": "840c029ac4a575848b7ababdd330c1ec60a2c61a"
+          "sha": "0d6de58afbf51cc99263e32286ac6d1bd057eac8"
         },
         {
           "path": "references/selective_download.py",
@@ -44860,11 +44794,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "21cfe44aaaa925e94bb4b4ac9adce678750a58fe"
+          "sha": "23cb058c9290fe5377d46838083b08b4af67abcb"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "1784db04dbd8b53462d9f9f4099cf7ba0d329ed6"
+          "sha": "8bb4692185029a50e2164c05712d302b2dd4c7c9"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-data-io",
@@ -44878,15 +44812,15 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-finetune-anomalygennext",
-      "contentHash": "7332e42c",
+      "contentHash": "6473e600",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "bcafe7b5f10984452ab7df799a1d63a50675ea24"
+          "sha": "105340cd61a273200ce29e2071b4ac2227be00f5"
         },
         {
           "path": "SKILL.md",
-          "sha": "979bf6864d7d54cb37e3da76e285a565708ea006"
+          "sha": "3dc76f0fd96f3d3154f1a97029f56dc32383b5fa"
         },
         {
           "path": "assets/default_recipe.yaml",
@@ -44894,11 +44828,11 @@
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "17e5cffe484282db2caa397c47d2202421fe2c45"
+          "sha": "3d44b154ed299fa9fc04464ca641cb531db400a4"
         },
         {
           "path": "evals/evals.json",
-          "sha": "4d17737a5ef6dfdbccb5621314b4f1f8d4641ef5"
+          "sha": "9136f6afd98ee5f867cfa2231f5b6439d0ff4c56"
         },
         {
           "path": "references/container-runtime.md",
@@ -44938,11 +44872,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "8caa83162aebb2be610a9db5231bb040c9186998"
+          "sha": "ae53f8ab2565d96f1ce1ba2570083151625e444b"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "9471f1cb7a76dbc1b61f32ba8d2b9923c3c8aa2e"
+          "sha": "6822376e1186b656471d23bada02423ccb911441"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-finetune-anomalygennext",
@@ -44956,23 +44890,23 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-finetune-clip",
-      "contentHash": "0a18d947",
+      "contentHash": "527f1614",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "6c19cd6c7415e859da2d2cae1715744b45ebcb7b"
+          "sha": "0f4e515b0a449a20b4ec0da71d3dc0e564f2c601"
         },
         {
           "path": "SKILL.md",
-          "sha": "d5ca5d286c4c914dca2203dd72a0bb1888b79ee4"
+          "sha": "233df8908083042bb8854468e897cbd0f8e81399"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "5ffb047d8895b9b43c9c96227ddf03b8d4abfb1c"
+          "sha": "de612daf006e17d3c557c94eea64f79dba13df59"
         },
         {
           "path": "evals/evals.json",
-          "sha": "f777dd75bffd14b90571158da7bcf919a87b900c"
+          "sha": "929b18b8dd4a569748d0e8d7c442e08049eae13b"
         },
         {
           "path": "references/clip-peft.md",
@@ -45016,7 +44950,7 @@
         },
         {
           "path": "references/standalone-setup.md",
-          "sha": "be68faca239891e4d0dd16dc18714c0adc99e063"
+          "sha": "25a0ceb058e18462c0c1606d11640d6e4cb76bd2"
         },
         {
           "path": "references/tao-deploy-clip.md",
@@ -45044,11 +44978,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "2b657461eba55d6b8909cf176330decddb42f08c"
+          "sha": "223d6b44ee06be422c08acf8cb3eb2f9f143cdca"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "43dc454be451d1c0281dd81c845da3d264b06b0c"
+          "sha": "986b39603ccf0df95f63118ea352342cb34901ce"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-finetune-clip",
@@ -45062,23 +44996,23 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-finetune-cosmos-embed",
-      "contentHash": "b60cf493",
+      "contentHash": "d3fc4e69",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "71e6afef45985bd46b672ba5f42566b823d819c4"
+          "sha": "f9021bf4bcee3484dcdbbb30136a465b506fbd41"
         },
         {
           "path": "SKILL.md",
-          "sha": "34bd53ceb6194a830019a9430899f8ea7f1a0027"
+          "sha": "3857b9c627186c52e44827e384db6d931a3a3bbb"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "4e98c9f53ac1380ccde16db8b631083dbd4b5a8e"
+          "sha": "1bd46464deaa95866e3c16730b30f24541bfb645"
         },
         {
           "path": "evals/evals.json",
-          "sha": "5d2f13a05f83fe6a9e00a8625e8617f62034f01a"
+          "sha": "63d3c81df9f1ed3f5245eb4000e20ce916fee616"
         },
         {
           "path": "references/data-staging.md",
@@ -45122,11 +45056,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "dea86eca730d11ea2f5a02fc00387e2914d4ab1e"
+          "sha": "e30221c46cee89a9ddadf0dc13e7ae06b17b9014"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "c4c92fbe49fe1350f54df1969540c9ac2cff6c73"
+          "sha": "4256e687482122131df8816b0255235fff930432"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-finetune-cosmos-embed",
@@ -45140,27 +45074,27 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-finetune-cosmos-reason",
-      "contentHash": "39b6735f",
+      "contentHash": "811e7cc7",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "e360a36ec5a627c93710125235bd1f42fa75ff4f"
+          "sha": "010486428e8f9cf8feeda9280d6b772c987d5331"
         },
         {
           "path": "SKILL.md",
-          "sha": "d02f151ac3ee172db95842511f4f718692f0157e"
+          "sha": "a1b34f159b81b0f7663087a2bf54e83f7b45e809"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "3e4fe4b8ad0bcc58ddc6b1269b445a371739a260"
+          "sha": "d613dea95483d3ea11a2697679df8f0f35678c9e"
         },
         {
           "path": "evals/evals.json",
-          "sha": "3a0deaa615dc4f47478f6583bf4674123d84fcbc"
+          "sha": "0fc07cd838d35ae3bbc6a44714b1efc6a827cefd"
         },
         {
           "path": "references/cosmos-actions-parameters.md",
-          "sha": "620f9ce5e371c21be7215908d2571f26c4694c44"
+          "sha": "6612ec3b67573d19e69ed7c0a09c23980fa56f4c"
         },
         {
           "path": "references/cosmos-automl-deft.md",
@@ -45188,11 +45122,11 @@
         },
         {
           "path": "references/cosmos-reason-launch.md",
-          "sha": "7c514e2f12abead3d0f052f38859c4a1cf4fddf2"
+          "sha": "758fc2b702e66cff4da6aca3fb5fd3c103e3f494"
         },
         {
           "path": "references/cosmos-reason-parameters.md",
-          "sha": "5eb2043b33e69748c5a8078e46e993a1a70eafa0"
+          "sha": "342029ba9cfd2c0c48e85e2ebb39260730f0d9bb"
         },
         {
           "path": "references/cosmos-reason-single-gpu-video.md",
@@ -45272,7 +45206,7 @@
         },
         {
           "path": "scripts/cosmos_workflow.py",
-          "sha": "b28900903403a9cab4b328badac50114757b04f2"
+          "sha": "020e78501eeb4fe3cd48bf313fa89dd94adf2649"
         },
         {
           "path": "scripts/evaluate_video_conversation_single_gpu.py",
@@ -45308,11 +45242,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "4c392e8ae3a811e1e62f0870d037a9a2bc572a78"
+          "sha": "16b6a247d2c990bac6c63747ac564cc779e12a58"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "053619ac1c3e0877d3dc8dbf78f280f73a6038ef"
+          "sha": "24595c4a20b036c80938983431bfb43923ca331c"
         },
         {
           "path": "tests/test_gate_docker_train_evaluate.py",
@@ -45334,23 +45268,23 @@
       "id": "NVIDIA/skills@tao-finetune-huggingface-model",
       "trust": "trusted",
       "name": "tao-finetune-huggingface-model",
-      "description": "Fine-tune any HuggingFace CV / VLM / LLM model on local NVIDIA GPUs inside an NGC PyTorch container when no dedicated TAO model skill matches. Use when the user wants to fine-tune a HuggingFace model (full or LoRA), train a vision / VLM / LLM model end-to-end, generate a reproducible HF training pipeline, smoke-test a HuggingFace model locally before scale-up, push a fine-tuned model to the HF Hub with a model card, or emit a self-contained rerun skill for an existing HuggingFace finetune. Supports image classification, object detection, semantic / instance / panoptic segmentation, depth estimation, image-text-to-text VLM (SFT / LoRA), and LLM SFT / DPO / GRPO. Six-step workflow: inspect and qualify, hardware and NGC image, research, generate and smoke, train + eval + infer, push and emit rerun skill. Do not use for any Hugging Face model ID claimed by a dedicated `skills/models/*` skill; the model skill and its declared execution environment take precedence.",
+      "description": "Fine-tune any HuggingFace CV / VLM / LLM model on local NVIDIA GPUs inside an NGC PyTorch container when no dedicated TAO model skill matches. Use when the user wants to fine-tune a HuggingFace model (full or LoRA), train a vision / VLM / LLM model end-to-end, generate a reproducible HF training pipeline, smoke-test a HuggingFace model locally before scale-up, push a fine-tuned model to the HF Hub with a model card, or emit a self-contained rerun skill for an existing HuggingFace finetune. Supports image classification, object detection, semantic / instance / panoptic segmentation, depth estimation, image-text-to-text VLM (SFT / LoRA), and LLM SFT / DPO / GRPO. Six-step workflow: inspect and qualify, hardware and NGC image, research, generate and smoke, train + eval + infer, push and emit rerun skill. Do not use for any Hugging Face model ID claimed by a dedicated model skill; the model skill and its declared execution environment take precedence.",
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-finetune-huggingface-model",
-      "contentHash": "9206c63e",
+      "contentHash": "b17dee5c",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "3c745ab23f90f7695be596ebadad1a98634c5082"
+          "sha": "cee692c13b80d66e9e02be8a4e5d51da9da5924a"
         },
         {
           "path": "SKILL.md",
-          "sha": "b1968eb6a8394808de0d5033bffaf2b9737d2029"
+          "sha": "67e944eaf79173d0b6c0f6a3c5427b7f4238bde3"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "8e806edd098ff46f1741ac9367022935c52682bf"
+          "sha": "7eb9250ac4203320a2c56847b0aa4538f99a66d9"
         },
         {
           "path": "eval.config",
@@ -45358,35 +45292,35 @@
         },
         {
           "path": "evals/evals.json",
-          "sha": "60a2b70b408c0283503a4ed5492a526a77a87789"
+          "sha": "76b1bf442a98b91fe1b8436e70c42a840ca2f01c"
         },
         {
           "path": "references/compat-workarounds.md",
-          "sha": "edecee8b7dc55c98618fab482cb23b5672f1888d"
+          "sha": "203cca1cfb4cc8b8228ff5748e5f5f1e3e99a5d3"
         },
         {
           "path": "references/core-rules.md",
-          "sha": "f9041aca381c9fc2234f0e1b96a237145d358dd6"
+          "sha": "d04b757d91d3fc41a9f036ce74d5f09d20f5d7ce"
         },
         {
           "path": "references/cv-scripts.md",
-          "sha": "9b302c4f728bbaf554b1e281bedd3fd361799a98"
+          "sha": "94bf265b7a41ee15ee8f75fc14a7b0512233dcb2"
         },
         {
           "path": "references/dataset-patterns.md",
-          "sha": "54abd3f37e54d034b952a9806e9aafb6c927d596"
+          "sha": "fd7d546a3d1f020c14f175b9d028afa980b710c8"
         },
         {
           "path": "references/dataset-recommendations.md",
-          "sha": "2ab93212e5b3e4fcb412ba02009a2270e4c824cb"
+          "sha": "413f8e4d2da34ff23dfbea9dc4605d01e8826db9"
         },
         {
           "path": "references/dataset-sources.md",
-          "sha": "0c2a15ba55d688bc11ba108a6898290727047f8e"
+          "sha": "2d8159b7daf6683125a7892521258263ce677b47"
         },
         {
           "path": "references/deliverables.md",
-          "sha": "2b1f46f0c8766784ccfa3373985cd45a542cfb34"
+          "sha": "4cb3e542f8a907d5c31d78f4611664be9df29fce"
         },
         {
           "path": "references/detailed-workflow.md",
@@ -45394,47 +45328,47 @@
         },
         {
           "path": "references/docker-runs.md",
-          "sha": "c6639f431f67b21e4f306ef58b1440c17b9c1fb1"
+          "sha": "70f0ccd1fe4deff1a03ed38eb2a3e6aeee70a248"
         },
         {
           "path": "references/error-playbook.md",
-          "sha": "9c18ca66041d55942575b9cfe5a51df9ed9baf04"
+          "sha": "516293901526cb6b8b472792b8bbd9904d846010"
         },
         {
           "path": "references/hardware-container.md",
-          "sha": "95ad370c969bf86bb9d8cb90865ea14ab6258dc7"
+          "sha": "9228d6a503781479be435ece8c5bf5f5611af8e8"
         },
         {
           "path": "references/hub-push.md",
-          "sha": "20fcfc605183b30f48d01ef180d891f3d4eea6c8"
+          "sha": "5fc640580bdf21ac5c38b6b4dc7a46bc47537f9c"
         },
         {
           "path": "references/model-discovery.md",
-          "sha": "acaaa80d45246614db8d32fe4b9c6d01379e0488"
+          "sha": "040cea67a45421ba43f9a1b307ac97d70d2c9d5d"
         },
         {
           "path": "references/pipeline-skill-template.md",
-          "sha": "37b001048bd77f41ce56bf04426de2513fc979c8"
+          "sha": "8597f825d30ee9eeb7d7a5b3e4606cc5bf7770b5"
         },
         {
           "path": "references/progress-tracking.md",
-          "sha": "fd92474a707da247cbe1c7697d44dce8cc7dc448"
+          "sha": "b2aa4b839aef9a8fe429fd19b38170aea505f5b2"
         },
         {
           "path": "references/reporting.md",
-          "sha": "3e06d54c446e8f9ab0ae9f3465eb6735eef19a76"
+          "sha": "173a70291222c107d55b15b2266dde4960ccb469"
         },
         {
           "path": "references/research-priorities.md",
-          "sha": "74af3d7d8b1ebd5a15f27628536a11fe16b431da"
+          "sha": "1071c38103358e41883b1f4cc8a5ec353bc5860c"
         },
         {
           "path": "references/testing.md",
-          "sha": "2916136e1e456db686dd891ee2aa1c258f229072"
+          "sha": "be8bb39ba8c2167df9cfcada1f1323f9ed003534"
         },
         {
           "path": "references/vlm-scripts.md",
-          "sha": "d553bb3b7368f0f38ba75b486ec6fb59a02fcab7"
+          "sha": "7b3afd1116d924bde16a1a6175302f52a558202a"
         },
         {
           "path": "references/workflow-generate-train.md",
@@ -45442,7 +45376,7 @@
         },
         {
           "path": "references/workflow-intake-preflight.md",
-          "sha": "55ff18247b7526d2bbfbbe21144a5e9395338db9"
+          "sha": "1c8bc29cf5d567a8a0d952301ec4f7286c448faa"
         },
         {
           "path": "references/workflow-push-rerun.md",
@@ -45450,11 +45384,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "fff640b8acdb4aa213c85d453daac2dae589b7ff"
+          "sha": "3f6c44520d315fe2c706234e2b7cfed89921280a"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "0ea100d12a931678b1f5cef9e9edc54a10238570"
+          "sha": "b99d09e5b44e6791c39bd6c402a546f32a5e781a"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-finetune-huggingface-model",
@@ -45468,15 +45402,15 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-finetune-kumo-anomaly",
-      "contentHash": "1239fd42",
+      "contentHash": "01080f6d",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "dead825dd927fefe38cbe8022d9b924206abfcde"
+          "sha": "1dfb3622bcfd45c126d833542898b1eaafc14ae3"
         },
         {
           "path": "SKILL.md",
-          "sha": "2fcd9a12b53734111b5756daa3d4df38fc99fd8d"
+          "sha": "573cbda1a779c94035168f4aa4e8f1688bcfa533"
         },
         {
           "path": "config/skillspector-baseline.yaml",
@@ -45484,15 +45418,15 @@
         },
         {
           "path": "evals/evals.json",
-          "sha": "4df3e0c36d7fd8aedb638e7908ea646c45e17f08"
+          "sha": "34e649c4be1345c53db96a268f1175bc2ec08f1d"
         },
         {
           "path": "references/automl.md",
-          "sha": "ab7c8f3603d071965fbea8e2fb23973ca7fee287"
+          "sha": "7df42b76f491f1b2f81af7a1cc79d93c555ed74f"
         },
         {
           "path": "references/skill_info.yaml",
-          "sha": "591b2c7d479c8afdea74a880a45e499a8670a460"
+          "sha": "491dbbb277c7f374dce08529d98ee494318183d0"
         },
         {
           "path": "references/spec_template_inference_hpo.yaml",
@@ -45516,11 +45450,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "77fe7f6df34c2941bc38cc9f8f53463896873582"
+          "sha": "67f9997d700b1d9f5271c5b3fe0b9dfd845b7884"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "721e0567018009a09107d2797603f5df22a31eab"
+          "sha": "7dc5c99fb9ad84b5b3f05b25ea1a516d0d9e437a"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-finetune-kumo-anomaly",
@@ -45534,27 +45468,27 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-finetune-kumo-forecast",
-      "contentHash": "f36beeba",
+      "contentHash": "9a59cbdf",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "a790e0dd95352bfa6e0c46704f433803ef9d7496"
+          "sha": "ef5a85ee3ad116b4d58b99be43d4bf6b14e88d74"
         },
         {
           "path": "SKILL.md",
-          "sha": "f0e745a9f7f326a6abcc5dc97998241a5bcb1975"
+          "sha": "2c74025077f596d1666ef398e2d21cedd5eebb5e"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "39e35e4b6cfb53c8dd2e898ed01a6148e28802e6"
+          "sha": "48443ce6b2c1feeb66b32b1c5f897957368d5bf6"
         },
         {
           "path": "evals/evals.json",
-          "sha": "ae10dded1191c6e66d1c19ecce1a04b59e26aab3"
+          "sha": "0c195c3fc510730513f553c98691c4c30c073c7f"
         },
         {
           "path": "references/automl.md",
-          "sha": "51492aa13dbc6d4bcde50fc02c23af325b3be83a"
+          "sha": "af0d42ab49deb3728eb3fab2f81e019ce2eeb12d"
         },
         {
           "path": "references/skill_info.yaml",
@@ -45582,11 +45516,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "09050f841b0023d165c02530b5e298af5a124b88"
+          "sha": "aacb2496c4c150aaea5158b7d296eaf611eba8b9"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "17f6f891cd1577c066b2eae44910ce0f4e34b3d9"
+          "sha": "3b6f2e5f9dbc232e3d98ca561ef4050cf5b3fe2c"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-finetune-kumo-forecast",
@@ -45600,19 +45534,19 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-finetune-video-clip",
-      "contentHash": "d1d4d33f",
+      "contentHash": "40fb6d55",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "ccb7fa09270af9a9b332a3c488107a3b3520ac06"
+          "sha": "1b0b303e6fb229e486cccd196149dad377c26889"
         },
         {
           "path": "SKILL.md",
-          "sha": "17cede84046377b4f35b928e1a63541b09b30f0e"
+          "sha": "8d723c3a0fda45aafe5b294026d519a13a7e2329"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "c76543d0ab8dddce1785ec1f52345a9d43ba2ef6"
+          "sha": "9d797a4d43dc209ec02112df00abb5fad2cb9911"
         },
         {
           "path": "eval.config",
@@ -45620,7 +45554,7 @@
         },
         {
           "path": "evals/evals.json",
-          "sha": "180f81da58811f3dfde77d5a043eac26c1d80ec1"
+          "sha": "7445a29b618fe836f50da6fad17c706b722cf1b2"
         },
         {
           "path": "references/skill_info.yaml",
@@ -45664,11 +45598,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "30cd0686134736608cefb1f7157e69cb669b72d3"
+          "sha": "4ea1344bccb6dbbd5fa4dc0b37cc31f316e72167"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "319f274bcee9389278e9616ac3bd05d96ad66589"
+          "sha": "381d577e955be1ae5f84415aaa1d2acc45501936"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-finetune-video-clip",
@@ -45682,15 +45616,15 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-generate-anomalies",
-      "contentHash": "a14090f7",
+      "contentHash": "207cb999",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "26f4701d53375ec9365816ef48290dac1922c8b8"
+          "sha": "c7ec9d6d8324c512f4c9f4193bcca2212b86b2b9"
         },
         {
           "path": "SKILL.md",
-          "sha": "89fd232d2bcfdbc28d8d0672097a570cc0f1e720"
+          "sha": "1c7722a51629727f50acf4496995ea60f1774720"
         },
         {
           "path": "assets/ag_config.yaml",
@@ -45702,11 +45636,11 @@
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "ffcfe4a2c4ac1587a2b5b4f06fecf3efcfefb78f"
+          "sha": "54744f75ced2c6c057266a8abd815f3ea86f5777"
         },
         {
           "path": "evals/evals.json",
-          "sha": "662c1a4607b6d40434e097fc0ae16708f25eee05"
+          "sha": "7cc7e150bceae6c1db798731109e48544ac896cf"
         },
         {
           "path": "references/datasets.md",
@@ -45714,7 +45648,7 @@
         },
         {
           "path": "references/docker.md",
-          "sha": "edab47cd2fe91b27f5dca97d02d6a8a5d4e4cd68"
+          "sha": "acd20ecdcb6639225228990c6a1798c995ada6c1"
         },
         {
           "path": "references/error-handling.md",
@@ -45766,15 +45700,81 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "26984d3dc2dd694cddd8340c1d4dce0a62a7f218"
+          "sha": "197e9b488cdb0422f6fe048e3d390bef53ddb2b9"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "027f3055f37a944be50f73e3b401004a3c20a456"
+          "sha": "d88d5847348b6ba5b511a8f07dd7d14c6bdceb43"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-generate-anomalies",
       "version": "1.0.1"
+    },
+    {
+      "id": "NVIDIA/skills@tao-generate-cosmos-predict-videos",
+      "trust": "trusted",
+      "name": "tao-generate-cosmos-predict-videos",
+      "description": "Prepare and run PAIDF Cosmos Predict video generation for DEFT media samples.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "skills/tao-generate-cosmos-predict-videos",
+      "contentHash": "df68f209",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "5a719b9db007b9cc2812a18092a46072ab9e12f9"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "9766a5d24a9be4e3e24279a1710a03a6b366bab2"
+        },
+        {
+          "path": "assets/default_generation_settings.json",
+          "sha": "0cce23afd6feb078eb6004ac9d0f1d456806f346"
+        },
+        {
+          "path": "assets/paidf_config_template.yaml",
+          "sha": "e4037019337b6caa789dd76d7c010e62a84d062a"
+        },
+        {
+          "path": "config/skillspector-baseline.yaml",
+          "sha": "ceae23061f925fd0e854a2a82741d690b0e1ebd3"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "c2cb016ca1798bbc39277189eadc35b3fbb83dd3"
+        },
+        {
+          "path": "scripts/paidf_common.py",
+          "sha": "e6c0f366c09c75df4a3a36348dc2688d2f11b488"
+        },
+        {
+          "path": "scripts/prepare_paidf_config.py",
+          "sha": "d78b88cd9919219eaa65b008164217c6725e5cec"
+        },
+        {
+          "path": "scripts/test_paidf_cosmos_predict.py",
+          "sha": "d0cd1ba45490f755c55995dab245b2391c0e742f"
+        },
+        {
+          "path": "scripts/verify_vlm_captioning_base_url.py",
+          "sha": "88d8d65d2a8435615d88169d1b901069e5ee867e"
+        },
+        {
+          "path": "scripts/write_paidf_handoff.py",
+          "sha": "9a6bd4f8a74540c08a868a6f020468299bfac696"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "6aa8f034436fced3017539bdc2f71d36a340f2bf"
+        },
+        {
+          "path": "skill.oms.sig",
+          "sha": "0f25fb13a9ed0824b0ad3becc47446efc8eb27d7"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-generate-cosmos-predict-videos",
+      "version": "0.1.0"
     },
     {
       "id": "NVIDIA/skills@tao-generate-image-embeddings",
@@ -45784,15 +45784,15 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-generate-image-embeddings",
-      "contentHash": "68e3a030",
+      "contentHash": "b654b5f5",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "6a7b2fe21f345e1e56295a4953fe7d63208ee0e4"
+          "sha": "985a4bac6bed7b078c6abb2c97d92002d74863f9"
         },
         {
           "path": "SKILL.md",
-          "sha": "55b28c1652cdd10b0e11faf593fc14c7bfcec1d9"
+          "sha": "43c4eb0f4330a561faec98ceff99bc6f00d06f18"
         },
         {
           "path": "assets/default_image_embeddings.yaml",
@@ -45800,11 +45800,11 @@
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "3253fc5df33b112493f8ce263d5c9aac6e5bf2a0"
+          "sha": "4655da5df68c1a4ad2e73968c767cb69b5d6ca35"
         },
         {
           "path": "evals/evals.json",
-          "sha": "04c2ff6ec193bb802500d80f0f5c5c765f9b9a46"
+          "sha": "dd1052b50df00571aecda968f2c740568270b1cf"
         },
         {
           "path": "references/skill_info.yaml",
@@ -45816,11 +45816,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "28bc17a6093494e3b46abffab908d08b19b4e63d"
+          "sha": "1300129dceb27faa268be39df499789c53e3ee89"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "10cf0681fd43f47f52f794c16f2049de4d1b3ef0"
+          "sha": "6fd73a63a5cd71a1b3717c08f94cf2c62e969244"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-generate-image-embeddings",
@@ -45834,27 +45834,27 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-generate-image-grounding",
-      "contentHash": "f245a451",
+      "contentHash": "768fcfa6",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "81493a5a18aa63e6205fd5486a78cadcdaa82535"
+          "sha": "4ddba9f74c2b701c3ec7c7ec56e53263fe13d6b3"
         },
         {
           "path": "SKILL.md",
-          "sha": "ec295715e5dbaad0da018bcd8597296977fc4a94"
+          "sha": "737f2e3ad76780a9da89e84311bd95ebabc2118c"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "5ffb047d8895b9b43c9c96227ddf03b8d4abfb1c"
+          "sha": "7b9d9d084e3df23d4bbbc72c8e1dc9ffd9caa26a"
         },
         {
           "path": "evals/evals.json",
-          "sha": "e50f088a13c1c1890bf652bd53eb20f981bb48ba"
+          "sha": "f7ee030e69fe5cb26c0771021cd4dd0282314a35"
         },
         {
           "path": "references/configuration.md",
-          "sha": "feba07d2db0b3a59b2e2420343429e2b272fa536"
+          "sha": "9a2103d2040aba6b112c887d6c3d03f3b26efef5"
         },
         {
           "path": "references/skill_info.yaml",
@@ -45862,15 +45862,15 @@
         },
         {
           "path": "references/vllm_server.md",
-          "sha": "e116a6e377fb8117211abcfe2b3b3afc00bdf16e"
+          "sha": "14098dc64da63127dc0f7326380f1d361de18657"
         },
         {
           "path": "skill-card.md",
-          "sha": "6a727c7f0de535dba9da6370fe0ac8e4ce093649"
+          "sha": "d4db9fc37fc35385ce5ad18c533d385bd591d877"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "873c0bf1d2ed48ca56fd327acf97699003ab59be"
+          "sha": "2310853462f16f27503f7f2f6e5d9ea970d54b65"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-generate-image-grounding",
@@ -45884,23 +45884,23 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-generate-od-defects",
-      "contentHash": "bb70a1d2",
+      "contentHash": "edd8a49d",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "4a74395719b0e4b7f7d80ada23dbd1b449e00cad"
+          "sha": "55495e3605db56a1d96043ac2aa75946d12fb77d"
         },
         {
           "path": "SKILL.md",
-          "sha": "54c3a2107a4eb17c5060aee428142d2580f04e56"
+          "sha": "79d5256ad221440f3637162f93194640ae1645e9"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "61dd475788d85984fd7340699cc649b640f02ade"
+          "sha": "bdbfc9f1730979cb51ecafa80ae6e6359832d687"
         },
         {
           "path": "evals/evals.json",
-          "sha": "665e6135d18f6614cc4ca6769262212a6fe202a3"
+          "sha": "f05fd139a13d36335356d9cf438b75165c000f83"
         },
         {
           "path": "references/container-runtime.md",
@@ -45920,15 +45920,15 @@
         },
         {
           "path": "scripts/tests/test_generate_od_defects.py",
-          "sha": "4b3117165b539ed277f032eff9003555c4a2762c"
+          "sha": "473cd28f90a9959616d185205a57a554b21cb0a8"
         },
         {
           "path": "skill-card.md",
-          "sha": "5d1b6103f2de381babc88043976cf540a5243bc0"
+          "sha": "699669b9b71ef969dab2e0232cf997f8c63a22d9"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "646b3329120c826bba3f0d30650b254ddd81ccd7"
+          "sha": "d43cbab7a1ff108aba177a084fbad2c502069096"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-generate-od-defects",
@@ -45942,27 +45942,27 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-generate-referring-expressions",
-      "contentHash": "489246d1",
+      "contentHash": "33130470",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "5e99cfcacbc3c0366593c3515819d20140836074"
+          "sha": "1a4c3e4944e7554cf3f49aea05c04d724400f72b"
         },
         {
           "path": "SKILL.md",
-          "sha": "ef31a6fe1b7ec5f76f6e4a5b316e32a1bce2548d"
+          "sha": "260126dff42f495f106410353528c205720515aa"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "5ffb047d8895b9b43c9c96227ddf03b8d4abfb1c"
+          "sha": "d8aee7fa50b102c11a7b4e2be2d7f885da3b84ba"
         },
         {
           "path": "evals/evals.json",
-          "sha": "2988496656be7ef6ded8c28c2b17bf8a60fddd1e"
+          "sha": "bfaecb38042e6951b2d4213241cbb55cb69f5f6b"
         },
         {
           "path": "references/configuration.md",
-          "sha": "962e4b71fd5f4127f05f633faa075be3ab44e8a0"
+          "sha": "d9c02a3c5362983f4de7ccbacb6bea3250fffd8d"
         },
         {
           "path": "references/skill_info.yaml",
@@ -45970,15 +45970,15 @@
         },
         {
           "path": "references/vllm_server.md",
-          "sha": "e116a6e377fb8117211abcfe2b3b3afc00bdf16e"
+          "sha": "14098dc64da63127dc0f7326380f1d361de18657"
         },
         {
           "path": "skill-card.md",
-          "sha": "1c170fdfa94ca11cae6187d451cee4c67013f6bf"
+          "sha": "b28000287a6aae2d17a5f55ed818cd59f5c562ec"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "15355ec643e196cd8b79893dc407426be332206e"
+          "sha": "2f02245de8d81bef9792e238f008ef5bd7311849"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-generate-referring-expressions",
@@ -45992,27 +45992,27 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-generate-video-reasoning-annotations",
-      "contentHash": "bf3b9dda",
+      "contentHash": "36f949f5",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "b4f7891cda0147eda32b46abc55638f84c753738"
+          "sha": "76db2e05eeb3392a5f91b4cf428d7eb3299575f2"
         },
         {
           "path": "SKILL.md",
-          "sha": "78634f78f88fcc7bd695937d6b70e1930f79b68f"
+          "sha": "f4438c35aee53b167b5d02cd19566f92e5597f6d"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "5ffb047d8895b9b43c9c96227ddf03b8d4abfb1c"
+          "sha": "99d870a64e6101f5b44692f75fffa49032977767"
         },
         {
           "path": "evals/evals.json",
-          "sha": "a862a67500f40b349e1b5445883341ad17421bbc"
+          "sha": "b42cd70fb91554236551c3a5ea9cb1493106b15f"
         },
         {
           "path": "references/configuration.md",
-          "sha": "12d1197602823a0adb2be4737425648e52fb1020"
+          "sha": "96d97c30e9eb05628020cca4dd6d71a90fbdcc57"
         },
         {
           "path": "references/domain_adaptation.md",
@@ -46032,11 +46032,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "1ef2c44a7c77906c8972a0016b2c630dc4c8b292"
+          "sha": "a56a46e41770d9ddaab690872841d8446c711a8c"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "ef7d81d0c3785a1e3ecc44d354f3f3c17d35b357"
+          "sha": "476d96f1a984c5f27080e6422dc99486a3d0e3a0"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-generate-video-reasoning-annotations",
@@ -46050,23 +46050,23 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-launch-workflow",
-      "contentHash": "9092785e",
+      "contentHash": "7b814a5f",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "cf15fef73c7fc43a2a926abfa3d54fac4fe73a19"
+          "sha": "4f773d1b049f8ee6e601a5627570bf68d1ada182"
         },
         {
           "path": "SKILL.md",
-          "sha": "1625e4936e4b28acd2c573953cd5b8c74f90335a"
+          "sha": "90a4115ec407272369d68ef0e3916b92e3ab7772"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "910098c3836bd402f85b1282db336d6f218a04eb"
+          "sha": "e2b99b7b7e6c3db12e9e3848fc56af6573d849cf"
         },
         {
           "path": "evals/evals.json",
-          "sha": "5396c001395b9b7d47cd335a2afb5f0aaaedd593"
+          "sha": "3a7540c8f265296b505dfa5fdb93b6d9fc84c75b"
         },
         {
           "path": "references/external-platforms.md",
@@ -46082,7 +46082,7 @@
         },
         {
           "path": "references/platform-preflight.md",
-          "sha": "f8e827db4958e2c72caa4ec1713c8b03f9d9db9c"
+          "sha": "8a1d91d3caf1b81bf6844697737dd6c4568fd666"
         },
         {
           "path": "references/runtime-downloads.md",
@@ -46090,11 +46090,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "66374107db848fdf955f216c33ed6c85df413d04"
+          "sha": "e959d1a552937c7bc08afc7cf12d9f6276086390"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "1ca09d67f3712c1244edf8a0bd1d3bd6e56d094b"
+          "sha": "9ba8b7b5e3963c82c3d9895d7908d59e0bf45b7a"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-launch-workflow",
@@ -46108,31 +46108,31 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-list-capabilities",
-      "contentHash": "8917efe0",
+      "contentHash": "1c9e77ed",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "6e1f36c25e8045930c63f14136d9174fe37a4f1c"
+          "sha": "b74aa7b35c2b366be61fa8852127b5b13570b7ca"
         },
         {
           "path": "SKILL.md",
-          "sha": "1429ab6a632afc3d3cea17dc4fcd32bdd647f836"
+          "sha": "9cec80b13bba57f6b3256967be3234a7e96d11a2"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "5ffb047d8895b9b43c9c96227ddf03b8d4abfb1c"
+          "sha": "1ffeb0643cced1132fd77f7031e1ad001327840f"
         },
         {
           "path": "evals/evals.json",
-          "sha": "bcec09d8ff3352fc5bb3cc773b5c82bb6f5ad639"
+          "sha": "291024cf4a129e05df0b597680cbaad96c292e40"
         },
         {
           "path": "skill-card.md",
-          "sha": "a59a4e9dd8d859cbd4eeafbc97daa959668d09a1"
+          "sha": "a2b60673c5e7f93f25e56d053efed97a4fbb54ed"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "1d2d71a977698ba6bb838686754f895ecaf267c9"
+          "sha": "5f0044657e1a338ae5bd00e98667b864e673e3fa"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-list-capabilities",
@@ -46146,27 +46146,27 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-mine-aoi-images",
-      "contentHash": "9a74a816",
+      "contentHash": "ec4ffea6",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "0696adfe4bfe5373d5b3bbbfd14f1c59dcae8f75"
+          "sha": "fa78b1f0afa5452fb9f6dc6f3910c9f270d6aab2"
         },
         {
           "path": "SKILL.md",
-          "sha": "31761bdde6ef183080bd90865d27d476f6ed3e0c"
+          "sha": "99c80d4125a151ec35201424f17b90caa92359e1"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "11a2a6f61a229775a52439065a9c4de0b67e0784"
+          "sha": "cb5e164f6d20d908add68e6c393a4e51481be152"
         },
         {
           "path": "evals/evals.json",
-          "sha": "d4d8497e89c636407310f4caae0001510b431eca"
+          "sha": "c556d16f33caed3fba7720da9f61f170e5aac849"
         },
         {
           "path": "hooks/_parse-stdin.sh",
-          "sha": "e2faf2e68c0814714e4a6c0fd9d95265cff4da5a"
+          "sha": "bd6f6371b45328184d2560f5ded59c73802057b3"
         },
         {
           "path": "hooks/mining-artifacts-check.sh",
@@ -46194,7 +46194,7 @@
         },
         {
           "path": "references/setup.md",
-          "sha": "3d9bd7180d1453d10ec45fe05f4e99488588b6af"
+          "sha": "fd566574cc5f414d5e7edf7806977c59b75fe08e"
         },
         {
           "path": "references/troubleshooting.md",
@@ -46206,11 +46206,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "d636deb79e8db26de89f3e34e48dc34e016062a6"
+          "sha": "27d85cad58b36ea2feb3193343a60e49da13ec41"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "dc32eab9f300065e885fbfb355027aaa58bcc440"
+          "sha": "ea0d231286bf301f3a93c1a0ea45f67ada53705d"
         },
         {
           "path": "tests/test_filter_mined_history.py",
@@ -46228,15 +46228,15 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-mine-nearest-neighbors",
-      "contentHash": "a697b3ea",
+      "contentHash": "de5eef50",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "df721027da142248f62f3061e54d07cb1d029b75"
+          "sha": "15b2aa12d30bcde4fa969d6eb37474c3abd16bde"
         },
         {
           "path": "SKILL.md",
-          "sha": "29e4bbd3d7719c0d061b50621ad8692c491b7e8a"
+          "sha": "638edb718c263eac1dd257a89b2cf8681130c1ac"
         },
         {
           "path": "assets/default_nearest_neighbors.yaml",
@@ -46244,11 +46244,11 @@
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "ae776a72c3859766651ada256a8ed2a732d85aa3"
+          "sha": "e898a42214ed24463e2bc334be73ecc1c9dc63c0"
         },
         {
           "path": "evals/evals.json",
-          "sha": "f4ed026cf980ea9571ca7eb64b4860a8b09b2f7b"
+          "sha": "78c133579e750cc780f1d261459cb3ede20e47bf"
         },
         {
           "path": "references/skill_info.yaml",
@@ -46264,11 +46264,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "bf6f66810452217a323331dce8a3339d34165b00"
+          "sha": "6745a54c8e5f33a9201f456d5e614f7f4b97b5df"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "803fa6829d6aedf6c8f081022a55f8797651d964"
+          "sha": "88ce086172a436b994e257dabad8fdb4baddbd70"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-mine-nearest-neighbors",
@@ -46282,15 +46282,15 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-mine-od-images",
-      "contentHash": "389f3a96",
+      "contentHash": "046dddec",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "0b27e8dae7bced292bc46de950174543b6eb6729"
+          "sha": "8444d6ed78266c78f39539ca4d98a44ec7f1ea19"
         },
         {
           "path": "SKILL.md",
-          "sha": "e331b5f3dd898bd95e2a8554eac653ce1761eca6"
+          "sha": "e03888846a287227cec899a069482028d1fd9f24"
         },
         {
           "path": "assets/default_unique_neighbor_matching.yaml",
@@ -46298,11 +46298,11 @@
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "5e8144f39299d3fce9b5c7df5e619493ce1443b8"
+          "sha": "914c7513799043721e33fabc01729d709f832971"
         },
         {
           "path": "evals/evals.json",
-          "sha": "a2b10b884849a4bc0404e6110e4144a7dc37d6ef"
+          "sha": "aa7e09337d9d04587674b2992552d40ad1051fb4"
         },
         {
           "path": "references/skill_info.yaml",
@@ -46314,11 +46314,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "c7992de7d13bef6fa3518b8aa5334f8d21d4f82c"
+          "sha": "e86c41b70e68862576c0e2e4c8e7fe296155b7a8"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "8a0e41a02db0852a09a96c7fa16fad3ef3a8ef26"
+          "sha": "ddd5b25b594bdf58bae288dff7322d3d7a83aee6"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-mine-od-images",
@@ -46332,19 +46332,19 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-port-huggingface-model",
-      "contentHash": "b2893405",
+      "contentHash": "c3986ba6",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "efa483d5d47757137cd9cbc81c1c7d446def1e03"
+          "sha": "29581bffce43c7839a174d456eb41b43549aceec"
         },
         {
           "path": "SKILL.md",
-          "sha": "a6df4d95fc509570675e6f88e1c97cfc0b808a03"
+          "sha": "08f0fed7cc5db25552c346ff86f0ff2720317a5e"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "65149674fd4f5a014cf2dac20960093f232dea9d"
+          "sha": "4ba1e61adebc6b526b0f60f72f7d43d2c9d2e60c"
         },
         {
           "path": "eval.config",
@@ -46352,75 +46352,75 @@
         },
         {
           "path": "evals/evals.json",
-          "sha": "d17ca8d44f431af6fb2c11c19da2fc739430d337"
+          "sha": "1b151530e53ea3271d615026360e653b713630a4"
         },
         {
           "path": "references/cross-cutting.md",
-          "sha": "252045139b1099da5043829af3c8f617dc4e3d67"
+          "sha": "ec9bf8c9b24bd30791fdfedee61ecc0d85f5ab88"
         },
         {
           "path": "references/docker-patterns.md",
-          "sha": "457fd74f0033317f9b01d0f9ad5912806ba42f24"
+          "sha": "5f9bfa0c7b30e595a739e427b95598fe62a336b5"
         },
         {
           "path": "references/hf-inspection.md",
-          "sha": "1e862842f4618dce6a02ff1d3f5e983aa704c071"
+          "sha": "7c98c1034af8959e5f166a951cf2311b4ec206bf"
         },
         {
           "path": "references/phase-0-prereqs.md",
-          "sha": "e5b23b4a6b7766e14abc36438d03b6a12245ac28"
+          "sha": "6b79e6ef0d9f23836432d923277af8b5f3e1ac61"
         },
         {
           "path": "references/phase-1-inspection.md",
-          "sha": "0a18ce4fd219bb11d534c371885cf3d2dcd111e4"
+          "sha": "0c9258dce18e8eb9745a53930b009e1f08e43cc4"
         },
         {
           "path": "references/phase-2-codebase.md",
-          "sha": "51709ba12d962f60edc609aaac5b2c1a4de1855c"
+          "sha": "15984076f535d1346864b7d331f07700a1c0ea80"
         },
         {
           "path": "references/phase-3-implementation.md",
-          "sha": "696472ea6e656892210f052f0605199ae723678c"
+          "sha": "81b5b0c7e99f68c82891c58e493cd40c490b2ec9"
         },
         {
           "path": "references/phase-4-deploy.md",
-          "sha": "56a702ea921f20e2bf0ec0a8aa68cd5a64971b75"
+          "sha": "9b221d1e83971e80860ec04066448ff52e39a18e"
         },
         {
           "path": "references/phase-5-packaging.md",
-          "sha": "01d75bd9d4a46d41ee901fc62a1ea221ed66b4bc"
+          "sha": "60417c454fedd2b4c687d108095786996ef8159b"
         },
         {
           "path": "references/phase-6-container-tests.md",
-          "sha": "bda4dafc2fcb001509b1de6d110132a2feb30233"
+          "sha": "13cd08534ae3498852d4ce346ea5884638d16404"
         },
         {
           "path": "references/phase-7-optimization.md",
-          "sha": "6f9ff750f30e8443590280fc67a57b52405a6a1c"
+          "sha": "b8ea91acd02070db12872b18b2719bebee3b7daf"
         },
         {
           "path": "references/repo-structure.md",
-          "sha": "236c7f123779db803085c7b005f56b3d02dbd809"
+          "sha": "4811db2d1fd6e36b74f236126a3cf86b3dfd5407"
         },
         {
           "path": "references/tao-patterns.md",
-          "sha": "b49414b4453707fdf0c37aac621d250fd1279552"
+          "sha": "a45f04389b61792dfd19b9582a7a413404377488"
         },
         {
           "path": "references/task-type-guide.md",
-          "sha": "cb131b3247b55ddb846fc546adaa76d134b0e402"
+          "sha": "671826d71c5f4c38e1bd997849d2c57a6e3ab8b8"
         },
         {
           "path": "references/workflow-consistency.md",
-          "sha": "e78be7a27ad57e3151c53c0e0a19563afc0e01c7"
+          "sha": "7cd077500e1d1c361d56ccc7aa0ebfa09d17bdb3"
         },
         {
           "path": "skill-card.md",
-          "sha": "34cbbfa0cf03d3a1bf341abb19ec7d4d8ba4faf8"
+          "sha": "74460060938926dd88a7754541bd8a82b981983c"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "8d4397509a8a025ef20eba060aa8ae49933e9aa1"
+          "sha": "debc23f1f4438ae3f40168ae584b5a72e2ffbe19"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-port-huggingface-model",
@@ -46434,15 +46434,15 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-prepare-anomalygennext-inputs",
-      "contentHash": "222ca7cd",
+      "contentHash": "d2a6ad7a",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "16f395598eda9e11a4cf027c2a334b961c17f0eb"
+          "sha": "7601228f5c31ae689baf962cbda6cc259611272b"
         },
         {
           "path": "SKILL.md",
-          "sha": "9b8c02aca0ed9da9f339dccb9493a8a6b61e2f1e"
+          "sha": "eb058b9ad5ff0c6f5fd670c5c940f32cc2a62147"
         },
         {
           "path": "assets/default_filtering.yaml",
@@ -46450,11 +46450,11 @@
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "43bb188f3d5972ac86a61b6acaf0d39175f9f679"
+          "sha": "6708bf785bbe015d598e7daa2afbb20dd65722a5"
         },
         {
           "path": "evals/evals.json",
-          "sha": "c3520c362a1cb5862b707dbd8ddf896449d5c0f7"
+          "sha": "73bcd69dd88fac8a99d9288f4e6b6c0b926927ca"
         },
         {
           "path": "references/input-contract.md",
@@ -46490,11 +46490,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "8934cb994bd92f522e07080e9c9c64a1e7e52a0f"
+          "sha": "9397df5786e5b40f2363cc540a6a427e9731be85"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "4815ff5217e6a59b9a33dc83cbff0450172fc0be"
+          "sha": "2ea50ff776c7b5cd80d732b6588de5a98e3a904c"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-prepare-anomalygennext-inputs",
@@ -46508,27 +46508,27 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-route-visual-changenet-samples",
-      "contentHash": "bf1cbb0f",
+      "contentHash": "41b88d5c",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "4720ee6de0429302bacb727be16482076b213166"
+          "sha": "a26e55df9a30d39b7b4b71795fce94770c751b1a"
         },
         {
           "path": "SKILL.md",
-          "sha": "1645d75a6f6cd1fc866998bd27af150e3f4e72ee"
+          "sha": "9fdfa79a7a173823282f9ec511b9b1d91828f669"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "92357688f6edf0267da0a870a987c7c51f3f35f4"
+          "sha": "ea5fc420f14c75c34758748e2015c208481929b7"
         },
         {
           "path": "evals/evals.json",
-          "sha": "31d6b959ec070d69389e3d04069ca3d4a901e093"
+          "sha": "067019b7292764e944e3f3ccad228998199aaa08"
         },
         {
           "path": "hooks/_parse-stdin.sh",
-          "sha": "e2faf2e68c0814714e4a6c0fd9d95265cff4da5a"
+          "sha": "bd6f6371b45328184d2560f5ded59c73802057b3"
         },
         {
           "path": "hooks/routing-artifacts-check.sh",
@@ -46552,11 +46552,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "f1b64104feaa530db6ebb4a94887af8d2f555314"
+          "sha": "150c27f9c30bde2384616e499a7f9136ae58f9fd"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "dff91fb4a418a0eb19b03d0544ca99cf8bebefeb"
+          "sha": "fa9e71e50032fd135c4567f2598ac1c0465d6d75"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-route-visual-changenet-samples",
@@ -46570,31 +46570,31 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-run-automl-deft-pipeline",
-      "contentHash": "73374bb3",
+      "contentHash": "b97b5f14",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "b170dcfca34a2e43272503856216072f72e57f09"
+          "sha": "317bb24b6d847dca45dbba9818e6edb6c19acbed"
         },
         {
           "path": "SKILL.md",
-          "sha": "af2c36bed9dd9b8813c48eed7d36c23511ead2fa"
+          "sha": "ba0c109d4a7ac6e84d249b1c7eeb97d8aaa0f37b"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "5ffb047d8895b9b43c9c96227ddf03b8d4abfb1c"
+          "sha": "abe79ebcf4b3ca19b438b951901c93a5a323247f"
         },
         {
           "path": "evals/evals.json",
-          "sha": "0cfda568eb9c21b655754168b13120726725e975"
+          "sha": "cd99daa8fe6581d595d9033f3d42674d36a8ab1b"
         },
         {
           "path": "references/consolidated-preflight.md",
-          "sha": "7e0d2aee8e776bd634ca680f6abb42c1820b1b1b"
+          "sha": "517dd4bda5323c429b4a4e9f2384d0832ed0bd32"
         },
         {
           "path": "references/phase-handoffs.md",
-          "sha": "bb98ba3863f93c508685bacd0376ec6fe54feab7"
+          "sha": "ad5103aaf68c6eeee91ada24a6a91079dc44c49a"
         },
         {
           "path": "references/pitfalls-and-quality-checks.md",
@@ -46602,15 +46602,15 @@
         },
         {
           "path": "references/quick-start-example.md",
-          "sha": "689500b6f76ccd4ff93a865ef96338b48f62d247"
+          "sha": "24d71c8de2a41fdc48fa4f6f3015e90587b93d2e"
         },
         {
           "path": "skill-card.md",
-          "sha": "d53d909d66fddb300eca19ce54a7f497dbf2522f"
+          "sha": "ac08f217d432c680c57ecc4473b937dd20b23dd7"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "fba5678bac6941a37e0e2d245e0d384df1f6d1b3"
+          "sha": "f93d4f3acbe090a7713d65e178891c1b03df5c91"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-run-automl-deft-pipeline",
@@ -46624,19 +46624,19 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-run-automl",
-      "contentHash": "2163b7b1",
+      "contentHash": "c5d6f77a",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "ca839f820cd87ce01ac6d328a76fe8708ade1089"
+          "sha": "b7b9a1a46b43b4d85b254299f502b54159384533"
         },
         {
           "path": "SKILL.md",
-          "sha": "1f3324133bf18721373e89ff02c23737c10a72ff"
+          "sha": "4aa4c76113f5311fa316e07e93f2c4d8d3f32eaa"
         },
         {
           "path": "cards/00-preflight.md",
-          "sha": "afeb0b8a9d05ae22fe631d6cf243397fb0cc5480"
+          "sha": "6fd9b119cfa125302f2a9d19e7e8feab98ed9869"
         },
         {
           "path": "cards/10-baseline-eval.md",
@@ -46644,7 +46644,7 @@
         },
         {
           "path": "cards/20-launch-recs.md",
-          "sha": "ec4908a077e9fffa0f5ad35c4439c3a3c65930d6"
+          "sha": "5ca6127676753d66c4fbb9cd360af255f0748ee8"
         },
         {
           "path": "cards/30-interpret.md",
@@ -46652,15 +46652,15 @@
         },
         {
           "path": "cards/README.md",
-          "sha": "8b23ab56601d4a973de5be6cca9e40c77bfc83e7"
+          "sha": "0bbd91c303260555aa10682858c3801c1283a2dc"
         },
         {
           "path": "cards/driver.sh",
-          "sha": "457f8ad4c478bd2e4e2e304fcc97398051f0b6e6"
+          "sha": "1e7fcf0d4ee21c07e3339b51a37c56777a93445e"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "7d7c517e2c74b9828e6bebc5f9d7fae58f885656"
+          "sha": "dd93a9c50fa36c4c4cc447b2c77b60dd242f9d92"
         },
         {
           "path": "eval.config",
@@ -46668,11 +46668,11 @@
         },
         {
           "path": "evals/evals.json",
-          "sha": "b38dde8ae76950b1e8d4c025457c0d743442cfa1"
+          "sha": "a1fa048ac88bac695814471583cab8dfed4c3fbd"
         },
         {
           "path": "references/automl-advanced-monitoring.md",
-          "sha": "efd7f3fb0858fc3347e9f37ae666c4a5335c32a1"
+          "sha": "85662f8b1233b9239dd5ff1dbcd1b850e554832c"
         },
         {
           "path": "references/automl-common-pitfalls.md",
@@ -46688,19 +46688,19 @@
         },
         {
           "path": "references/automl-intent-algorithms.md",
-          "sha": "33e8b701cef850ddde9abed9cb6ebbdbd1eb45a5"
+          "sha": "e01322c169775fcee69c1f47eae1281ca92d2f97"
         },
         {
           "path": "references/automl-preflight-concepts.md",
-          "sha": "84dcecd0d98665a5e58768330b6049f51f682880"
+          "sha": "4fa8d6f58db492df5490a065faf5e82c36d17aa3"
         },
         {
           "path": "references/automl-runner-configuration.md",
-          "sha": "b3ec177f8476211465ec73f85848c0ac4c03ce44"
+          "sha": "d46a0f312305046e882a70d796bd9ce63b077547"
         },
         {
           "path": "references/best_rec_adapter.py",
-          "sha": "80951864cca1c1e97918f4ed4298a9210e4093e3"
+          "sha": "67e4a09fa84f5dad02c89d16abd48766b7c4c2b6"
         },
         {
           "path": "references/detailed-guide.md",
@@ -46720,15 +46720,15 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "6a9f35abc96563e124eaac0c5835435a045f2aca"
+          "sha": "706dffffe8a7281bcf9070ee67de68ccb9384c71"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "e6157d70be93930e37cd1b8011cc72f46f05ed11"
+          "sha": "2bad35f348a48226cd86877fc1d9d65495cd3b7c"
         },
         {
           "path": "tests/test_resolve_automl_session.py",
-          "sha": "8a89c5a9510d9c38ea422f378a87649a71838360"
+          "sha": "b75d7f5ad7d462759fdd46acda55e2c52f3bc614"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-run-automl",
@@ -46742,15 +46742,15 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-run-deft-aoi-cosmos3",
-      "contentHash": "1c5f2f03",
+      "contentHash": "efb2e8b7",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "53fbb26c297980047c9981ecd8104feae7e015d7"
+          "sha": "23bf4bfb4a65c1bcebd734e5e62c63983bab9547"
         },
         {
           "path": "SKILL.md",
-          "sha": "829e02fe5ee63948ec26bb231d8cf7f80634c7d6"
+          "sha": "f38a66d5730f3ed1c0d620f280b33a41d2fa72b0"
         },
         {
           "path": "agents/reporter.md",
@@ -46758,15 +46758,15 @@
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "673a89d76bb0c749beab5a3807915b64496e8233"
+          "sha": "d1e4186e5ee90f98533a5aedf6c8f839475e0856"
         },
         {
           "path": "eval.config",
-          "sha": "6ce171810be036a190e34878cd865c458813647a"
+          "sha": "c3b3b2e63ccee6806f3c6f5733860f864c592163"
         },
         {
           "path": "evals/evals.json",
-          "sha": "db1b5f32e3a4cc8d3230b3f120737114469e1578"
+          "sha": "55b174339d383c32d0f763cef251429aa662bd06"
         },
         {
           "path": "references/DEFT_Loop_Report.html",
@@ -46790,7 +46790,7 @@
         },
         {
           "path": "references/cosmos-reason.md",
-          "sha": "22744b1a09b3afa83eaa593a5ea0abe6a3512605"
+          "sha": "4384a92148ff525b7abd7c6fedf76a1931233322"
         },
         {
           "path": "references/cosmos_framework_sft_full.toml",
@@ -46826,7 +46826,7 @@
         },
         {
           "path": "references/preflight.md",
-          "sha": "ce87d0b85505614fa4161257d4bb850c18803085"
+          "sha": "b4f76bf8e26734b04c5e4e93f7b33806691bd944"
         },
         {
           "path": "references/rcca-artifact-manifest.json",
@@ -46838,11 +46838,11 @@
         },
         {
           "path": "references/tao-generate-anomalies.md",
-          "sha": "94e33d0b6a0b8827ff164857c5ad5f74edba90bc"
+          "sha": "7e36916edbc3f4675d44551e9a7d2fe64ccbb8cd"
         },
         {
           "path": "references/tao-mine-aoi-images.md",
-          "sha": "18b395e610a2b50712c1f85698b5b1d4bd158237"
+          "sha": "d0ab08d019c9afbc6e62e4b8b0a5dbd5b2c27d63"
         },
         {
           "path": "scripts/align_token_usage.py",
@@ -46858,23 +46858,23 @@
         },
         {
           "path": "scripts/cfw_cr3_aoi_adapter.py",
-          "sha": "420ce457d56a57ae8ab5f096d419c7509c42c206"
+          "sha": "365c2ca136727df75af524a88740454d75b43827"
         },
         {
           "path": "scripts/check_annotations.py",
-          "sha": "59073e41e25acc1810ed05740d0afdfa8c603b84"
+          "sha": "d225754e0660fdb41520c1bc3bf4e626d21e6c7c"
         },
         {
           "path": "scripts/commit_stage.py",
-          "sha": "e985be4d391d8c01e0bd089c023e14b9eec38ae2"
+          "sha": "5dfd94315b403a312295917fc6766c300e7860fd"
         },
         {
           "path": "scripts/deft_context.py",
-          "sha": "534bffbd764d2aeb70d1f1c54b9c6d6c404a917e"
+          "sha": "6366ccb357ed21d691bef5374e33fb34bba1486f"
         },
         {
           "path": "scripts/deft_exec.py",
-          "sha": "32a4d7a46724a60550b49683acdf81ac4299c595"
+          "sha": "69997a189665f36a485d0a0ad202cc728b6cf438"
         },
         {
           "path": "scripts/deft_python.sh",
@@ -46882,11 +46882,11 @@
         },
         {
           "path": "scripts/emit_mined_sharegpt.py",
-          "sha": "adcf3f22e3df935ce2fc35a4f43c16491d7ec5c6"
+          "sha": "496e2266fda51b45d8d3bc3bea9b1f9fadf2e043"
         },
         {
           "path": "scripts/emit_sdg_sharegpt.py",
-          "sha": "344582877f181d3adda014a622d04a0e4dc32c8b"
+          "sha": "c0dd8a6e4714414625e5a2a29f2e1b9f6028fa74"
         },
         {
           "path": "scripts/filter_mined_by_cosine.py",
@@ -46894,11 +46894,11 @@
         },
         {
           "path": "scripts/finalize_run.py",
-          "sha": "b2de7b13d79a338b549d50798893bcf6b52c9034"
+          "sha": "0f8a1fe1914450a77a4dcd25380b20aa5e21a34c"
         },
         {
           "path": "scripts/init_deft_state.py",
-          "sha": "b852c1d560cbd08a4f65e1f417e09f52772822d3"
+          "sha": "82f8c7adaf3dbf7234541da6a4e59d8a9b6e9e67"
         },
         {
           "path": "scripts/metric_contract.py",
@@ -46910,11 +46910,11 @@
         },
         {
           "path": "scripts/render_cfw_evaluate.py",
-          "sha": "b1917ed0b1896424b0eb59274c08d73f777d1e6d"
+          "sha": "4d68ffd6b906987c4ed30810cf4892698d275845"
         },
         {
           "path": "scripts/render_cfw_sft.py",
-          "sha": "b7924f45efd3c882f7763ba0298a115bce3580ff"
+          "sha": "38bab6dcec177c52913d4788f60b4b8e9074906b"
         },
         {
           "path": "scripts/render_report.py",
@@ -46922,19 +46922,19 @@
         },
         {
           "path": "scripts/submit_cfw_evaluate.py",
-          "sha": "5ff536416ff9528f4a96383566b46219c6ed4990"
+          "sha": "2335c62af583077c24ef448fb463c962478a1cfb"
         },
         {
           "path": "scripts/submit_cfw_inference.py",
-          "sha": "f861453792c70caff3b10ecab3fd5149e2c41620"
+          "sha": "529d6017a932ab89eedf52769c9a9ce4ddd696b1"
         },
         {
           "path": "scripts/submit_cfw_train.py",
-          "sha": "9866275befdc47b61bd8a47389b2251d0969aa3b"
+          "sha": "b7176a253c51f0c09e2722629b2c5f6ad346cd70"
         },
         {
           "path": "scripts/validate_sharegpt.py",
-          "sha": "58286e70dc5eefc8d106b576c7732cadfe57e804"
+          "sha": "496ee0a14641937a8449fefb435bcb45f15b3572"
         },
         {
           "path": "scripts/validate_split_contract.py",
@@ -46942,19 +46942,19 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "ea1e15e79e4707f37dd1bbf188898065cea1063e"
+          "sha": "a2f6de681a483762d46f61b8d844918fba0ce716"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "b41ee399c30c2766a8da595a52277b0a39d81080"
+          "sha": "206f844ccc00ab48602e2fc652cd599136e0137f"
         },
         {
           "path": "tests/test_cfw_train_backend.py",
-          "sha": "8064d406b20fc36b56146745ec64a3f6f38ff1cd"
+          "sha": "3d46af7ed8b7b7b8fb49d0d51b9cc1842fdfa232"
         },
         {
           "path": "tests/test_checkpoint_conversion_cli_contracts.py",
-          "sha": "ad567b01e0215bc2566a493d58eaa0294c988c68"
+          "sha": "5a805351b1e41200f85d333b64cb83aedd1d87a1"
         },
         {
           "path": "tests/test_cosmos3_bare.py",
@@ -46974,15 +46974,15 @@
         },
         {
           "path": "tests/test_documentation_contracts.py",
-          "sha": "3b48cf6fafd948a831736b5fb3bf8a1dbc15b2c6"
+          "sha": "7bf3a11ccd516b3f4c2c90e518c8230135440343"
         },
         {
           "path": "tests/test_execbit_packaging.py",
-          "sha": "4d8b03ced18b9cc15ca1f1ce4208a1d69181f5b7"
+          "sha": "4024970b726844d5b02ffce8849207d9de602e1d"
         },
         {
           "path": "tests/test_sdg_path_compat.py",
-          "sha": "f510ecfc3b0fe1477bed95a385c4355d07092003"
+          "sha": "85add97b81a165e3194db2bd3be08511d112fb7e"
         },
         {
           "path": "tests/test_validator_truthfulness.py",
@@ -47000,7 +47000,7 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-run-deft-aoi",
-      "contentHash": "0b02ae3f",
+      "contentHash": "640b7979",
       "files": [
         {
           "path": ".env.example",
@@ -47008,11 +47008,11 @@
         },
         {
           "path": "BENCHMARK.md",
-          "sha": "b5a63f6bdc0bf15852b462fa53cfe582c13b767f"
+          "sha": "28f424f1933cf237045f35d314605f69c30e8b92"
         },
         {
           "path": "SKILL.md",
-          "sha": "6b46d27bd33d6596606c2b6447b63b72a8ad3778"
+          "sha": "d13037a556e47c13beb62e48cb7e1701d43e1f3c"
         },
         {
           "path": "agents/reporter.md",
@@ -47048,27 +47048,27 @@
         },
         {
           "path": "cards/README.md",
-          "sha": "431969e528eb56b382263a1733c94bb92c3659a7"
+          "sha": "95723d137d11f2a8087613531b394531fc577394"
         },
         {
           "path": "cards/driver.sh",
-          "sha": "d262c15e56bffa315b49528ecc210f1cb71ff707"
+          "sha": "0927699447eff8505589d710ddffa2e9b451e028"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "51eb91f188a24898102555e76524d82c6fe34ed1"
+          "sha": "b617402735ea06b4ea52510a69264a436cbfd673"
         },
         {
           "path": "eval.config",
-          "sha": "48373949b6122aad19b5db488735fcc54f8b0bc4"
+          "sha": "a9610612330af21bf8b13d11bc7e7bc903b2110d"
         },
         {
           "path": "eval.slow-manual.config",
-          "sha": "6b3bd7be7a54f82c0abe34361567f9dd30651842"
+          "sha": "47ae518c619fdc8ecc667a19669378c27828126b"
         },
         {
           "path": "evals/evals.json",
-          "sha": "a3508cb231f7b24320250a52440b51be21b65c3b"
+          "sha": "2e8fe8dc3a4b22ec30377ef0b188118ce3abfba1"
         },
         {
           "path": "references/DEFT_Loop_Report.html",
@@ -47104,15 +47104,15 @@
         },
         {
           "path": "references/pipeline-and-state.md",
-          "sha": "98ad7160b89d8aa838d1c12f83b69a4ec24ddfcc"
+          "sha": "72304f856bed15ba1e2a450334a0ee465ee06a9a"
         },
         {
           "path": "references/preflight.md",
-          "sha": "a2441a1b6dace991a1eb11dc6fec2e81145231a8"
+          "sha": "8d79d85a5fface04e5d1e2ac9ce9355b24ebbab9"
         },
         {
           "path": "references/prepare-for-inference.md",
-          "sha": "d34573a722189ad13b3b8095fa309f382553846c"
+          "sha": "70b9aa052ca9351d13aa1d2213017347b47fd969"
         },
         {
           "path": "references/rca-artifact-manifest.json",
@@ -47120,27 +47120,27 @@
         },
         {
           "path": "references/scripts-and-agents.md",
-          "sha": "b891e32abd8d8b696494fdea495c693ba83b686c"
+          "sha": "ca9dc4759dc2c0d67477c0c5201ab7bb9aee7b28"
         },
         {
           "path": "references/tao-analyze-gaps-visual-changenet.md",
-          "sha": "01954e3eb5fe280ed0c5d887b5d03f79991e3a31"
+          "sha": "e2dd37ba5fa1c9f9d745a541dfc614a86e3b445b"
         },
         {
           "path": "references/tao-generate-anomalies.md",
-          "sha": "3547cca8be04b5f1c8bf592cfbcfaba34868d88b"
+          "sha": "e4cbd4f58875b57b487ce57489f49037500c7f75"
         },
         {
           "path": "references/tao-mine-aoi-images.md",
-          "sha": "be02bcf100b3e70bc7e7fb6b7376b37a0106e29a"
+          "sha": "3413a2dab342123e67ae2aff02f39919fa848559"
         },
         {
           "path": "references/tao-route-visual-changenet-samples.md",
-          "sha": "6ba052e592fe7dffb4186fb0f85172a1972e95b6"
+          "sha": "2d0e9b2aab5a6e10ed553d0eff6124742ee03b26"
         },
         {
           "path": "references/visual-changenet.md",
-          "sha": "0c5632167f6095eec5f764dafdc61646bb618d56"
+          "sha": "d6697b570a3d6a2973161c6acb3f7706da8615be"
         },
         {
           "path": "scripts/align_token_usage.py",
@@ -47160,11 +47160,11 @@
         },
         {
           "path": "scripts/deft_context.py",
-          "sha": "22399d243d4c6ec06923ff67db407aef81c8b54b"
+          "sha": "001c4ea2744b601d237d769327fa2500ad954a04"
         },
         {
           "path": "scripts/deft_exec.py",
-          "sha": "83ade050e6cecab6606b682121bb4b304a41314e"
+          "sha": "0fb11f538a8871a23152d6b412ecf87f60520f67"
         },
         {
           "path": "scripts/deft_python.sh",
@@ -47172,11 +47172,11 @@
         },
         {
           "path": "scripts/finalize_run.py",
-          "sha": "77001801ad6788583c868fe0921b8499546d741f"
+          "sha": "44ddda4fdbb7c7dedeaa0087f6fe551e0c3264cd"
         },
         {
           "path": "scripts/init_deft_state.py",
-          "sha": "f281270ef07ff614e601f1950c32ba39439a8150"
+          "sha": "ea228e734db7d9b440cd8a2167d12f30a8f93042"
         },
         {
           "path": "scripts/metric_contract.py",
@@ -47184,7 +47184,7 @@
         },
         {
           "path": "scripts/prepare_card_mining.py",
-          "sha": "c5e78319bfbf81e53790c61da5d4d6f67447bb42"
+          "sha": "365299cd1eefe3714c7925a76eb61c3c3f005ec8"
         },
         {
           "path": "scripts/prepare_card_rca.py",
@@ -47204,11 +47204,11 @@
         },
         {
           "path": "scripts/resolve_mining_pool.py",
-          "sha": "f57eb579546aaca44d38625edb8d2322a06d4f79"
+          "sha": "b148b0846e42fcf174202b4ebd57ad2e00bd9378"
         },
         {
           "path": "scripts/resolve_versions_key.py",
-          "sha": "c1f860a3d13b109fe37ec3d2e95ecd4cf92fab5f"
+          "sha": "21c181783d9e6ac04e72c3817aaf230f2421f33b"
         },
         {
           "path": "scripts/stage_backbone.py",
@@ -47220,11 +47220,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "72c0c72dd53cc85694ab7fce0f450fa2e03204ab"
+          "sha": "fcd35f32f9eae44f3f4400922731f5653cd3795a"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "a4cf1b6c04e00fe04c6004f8802ddb0c195c4b30"
+          "sha": "cac209b400b187e390008d01e4e7f696da3ac9b7"
         },
         {
           "path": "tests/test_card_mining.py",
@@ -47244,11 +47244,11 @@
         },
         {
           "path": "tests/test_preflight_cli_contracts.py",
-          "sha": "5bd8b6c396afad10e0a45ae31fad37f12f71c37f"
+          "sha": "3a6d610ed038871b64463566f68740db8f75ee28"
         },
         {
           "path": "tests/test_runtime_hygiene.py",
-          "sha": "96d90f6c1aca4ada77daff3b409f8b7c7625c20f"
+          "sha": "d9dd64cae667a27a289ead70d9db05a1437f5674"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-run-deft-aoi",
@@ -47262,15 +47262,15 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-run-deft-cr-its-mining",
-      "contentHash": "b85efa16",
+      "contentHash": "a9313c44",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "e80bd179605d5bb9810893b3372bb5404f3fdc75"
+          "sha": "c651bb6e043dc21483d452bd8d27b7fa67aa83f9"
         },
         {
           "path": "SKILL.md",
-          "sha": "142e31bc31bdc9ee52de010b14e2232b9978cb3a"
+          "sha": "3fe2cc6072e2fd52625a461dd50fc269aaa4ce6e"
         },
         {
           "path": "assets/cr_base_evaluate.toml",
@@ -47286,11 +47286,11 @@
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "16acc7be908351f89135c938c42f9b24242ec806"
+          "sha": "691d1d348fa7e1c3b9f5d084586f140163c49c73"
         },
         {
           "path": "evals/evals.json",
-          "sha": "330759ec5759b0a81f1e13a3d437501b90e4caf2"
+          "sha": "39159815866c24a423ca340a87a85c509d0fe63d"
         },
         {
           "path": "references/cosmos-reason-model-preparation.md",
@@ -47350,7 +47350,7 @@
         },
         {
           "path": "scripts/prepare_cosmos_reason_model.py",
-          "sha": "ea8d2e751d1c96c62a376c1aa7603f5289808675"
+          "sha": "b0169a3c2eb460ebe98b9902ee48404559cd97a6"
         },
         {
           "path": "scripts/prepare_cosmos_reason_train.py",
@@ -47394,11 +47394,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "602192c8ab6e3faef0cc0f27875236bdce8ac27e"
+          "sha": "60b677e5e8ee62967515db0d77bf65bb79188fe2"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "63b9aa26db2b1618a325d865265688a27d40f125"
+          "sha": "f11f9d52786b59a7771faf2c24a7a2c3c0a41067"
         },
         {
           "path": "tests/test_batch_process_lifecycle.py",
@@ -47414,7 +47414,7 @@
         },
         {
           "path": "tests/test_host_dependencies.py",
-          "sha": "8c28c3c9834e766038e79b067196a33569ac4a35"
+          "sha": "db1e25042d75e31ce9b3a20440d99ae97abf1653"
         },
         {
           "path": "tests/test_mining_media_paths.py",
@@ -47422,7 +47422,7 @@
         },
         {
           "path": "tests/test_model_preparation.py",
-          "sha": "9db550ff2ae16f733c47ef4abf2e320ca37a2acd"
+          "sha": "e46a32775f55be987f0f55a74232a1c0f36d59dd"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-run-deft-cr-its-mining",
@@ -47436,15 +47436,15 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-run-deft-object-detection",
-      "contentHash": "ca7a6f9c",
+      "contentHash": "76274c9d",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "9c6d968e5fec7d34cc5e634ac2ef043cfea5f463"
+          "sha": "30d5a49939448475fc6317c92c4cc3c25077cca6"
         },
         {
           "path": "SKILL.md",
-          "sha": "fa0ed8b431eb2cf9128057417cea1128d84ee593"
+          "sha": "af87e485f73892aa3962bde71887f5bad13b410a"
         },
         {
           "path": "agents/reporter.md",
@@ -47488,11 +47488,11 @@
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "9b90b603664bea0664cf0a9a9283a5e4a412c3a4"
+          "sha": "4fcd00f2458934fa2ed531cf1f7204a1dd523dec"
         },
         {
           "path": "evals/evals.json",
-          "sha": "ff80b9df422c98cc1f0677b753037be24d8935e2"
+          "sha": "d4e9e43baf28032bba30ec163c4e4a89a73cce69"
         },
         {
           "path": "references/data-layout.md",
@@ -47504,23 +47504,23 @@
         },
         {
           "path": "references/grounding-dino.md",
-          "sha": "54dba9923e9f09ca2f469d37c30b8701e44ced64"
+          "sha": "b8ea4bed0d08a65f50b2bda2d781533b9d818865"
         },
         {
           "path": "references/pipeline-and-state.md",
-          "sha": "cc048c0ef00860a6fff03c3995f7322fef171a65"
+          "sha": "073d17e4d3557e2b600a79ffbd083105fc52c94e"
         },
         {
           "path": "references/preflight.md",
-          "sha": "887da8f271377782d8b1ed86df2601c719d752d8"
+          "sha": "64462e761850ceb61dbfa065d42a53ca0aedb74c"
         },
         {
           "path": "references/prep-source-pool.md",
-          "sha": "05eebbcbcfd1013f22becf05fd5e8909f811a7cd"
+          "sha": "9d510dc59dba68c5481b9a415804ca6d90f1211e"
         },
         {
           "path": "references/scripts-and-agents.md",
-          "sha": "e0f0de4c080ee1dd49a2b5311300f94563df38b9"
+          "sha": "90feb9148f2913630e00e67337a9c77a18e3a6bf"
         },
         {
           "path": "references/stage-mined-data.md",
@@ -47528,19 +47528,19 @@
         },
         {
           "path": "references/tao-analyze-detection-kpi.md",
-          "sha": "e40a751cd921ed163cae10dbbc8d6acc46847cf9"
+          "sha": "1f23a69d74a4add57f79eafaec4ad995cb7fba95"
         },
         {
           "path": "references/tao-analyze-gaps-od-map.md",
-          "sha": "a0a4c1f7df879be421d5326137228b73b450c5d6"
+          "sha": "2314bd00c50ca468511130833cf16993987f9e28"
         },
         {
           "path": "references/tao-generate-image-embeddings.md",
-          "sha": "ace1dd36baf0e8430f24ccf6a49fbfd11f9e924b"
+          "sha": "c0f1b31dd5d75cf53f00b2f41597e2ce7dbcec87"
         },
         {
           "path": "references/tao-mine-od-images.md",
-          "sha": "cb3ce36047a26b8ce500fba96fc501109edf0dfc"
+          "sha": "784e8164a93a4195afd57eedc3da4b72898958f7"
         },
         {
           "path": "scripts/apply_spec_overrides.py",
@@ -47568,7 +47568,7 @@
         },
         {
           "path": "scripts/emit_default_spec.py",
-          "sha": "14fa398635503aef5d044dc14340d97a5a579240"
+          "sha": "ee33d021d7ce67ee1a57bd02384af062cbb4a44c"
         },
         {
           "path": "scripts/fetch_codetr_checkpoint.py",
@@ -47652,11 +47652,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "ef69d826b92f928678bb39ba6bae22dfd9ae6b56"
+          "sha": "f8bf9f031ba674a581f29fe9d6176910fcc322d4"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "6e02baa5d31b8a50661f7c1c8376370899d376c3"
+          "sha": "ed5cd58e0f65b901d99438da5e25122aab87081b"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-run-deft-object-detection",
@@ -47670,15 +47670,15 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-run-deft-od-aoi",
-      "contentHash": "078744d8",
+      "contentHash": "e064b886",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "74521a8cb8feaba348b0b40a7a863e6609ae5265"
+          "sha": "73b271a386c7e8c863a299a731580d091833e718"
         },
         {
           "path": "SKILL.md",
-          "sha": "c9af4b5311260b0faf30c4f608e2c954f19eb53d"
+          "sha": "d9b32fbda3c7134d5e09cee077c0bded65c71980"
         },
         {
           "path": "assets/default_policy.yaml",
@@ -47686,11 +47686,11 @@
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "7a12ba0a26c5fbcbbd9af0b610aaab3b17cd14fe"
+          "sha": "bd4cb7f75aefceb1a0966e097c2b54092b35bb9f"
         },
         {
           "path": "evals/evals.json",
-          "sha": "f4a58a87f43d657cfd7362e1f6336f61cda940e5"
+          "sha": "de965b78dfb7e6809707336a4723dd486fa04ad5"
         },
         {
           "path": "references/anomalygen-pool.md",
@@ -47850,11 +47850,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "41293179c843c5d3f8f015e835eb1edaba10bfd7"
+          "sha": "a7b258e01854802c6bc12e6561ea2ef9270c59e1"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "023e6e1a69ae2ada38833078a19d3eb5e11cda28"
+          "sha": "95358e5809346b9fa811664d548a0461467fe717"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-run-deft-od-aoi",
@@ -47868,7 +47868,7 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-run-deft-pas",
-      "contentHash": "cc0dfcec",
+      "contentHash": "ef9fc2b9",
       "files": [
         {
           "path": ".env.example",
@@ -47876,23 +47876,23 @@
         },
         {
           "path": "BENCHMARK.md",
-          "sha": "a5835b28a08cbd1efe3b346c8e462367ae204297"
+          "sha": "219cfc6025b841ef19ec9cbd297a7ee3307298dc"
         },
         {
           "path": "SKILL.md",
-          "sha": "17a3fb897fae90d957cd1752e71b6a064ba9abd8"
+          "sha": "9b4c36dca43249eaee3fb1f3385d20ae1144b0dd"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "f686bc88a6677017af6d19a14904c4b5763e96d5"
+          "sha": "af425db5c96a16101e2c30d056a9c180f055ed0a"
         },
         {
           "path": "eval.config",
-          "sha": "dd17844c3a2a63c6a212c5ad2582964c200c679d"
+          "sha": "72d6fb50b9dc36e937d19c8e9bd988e954c3f5a6"
         },
         {
           "path": "evals/evals.json",
-          "sha": "6a1d52362dd64861cb4ab5b28445f4c12a4ec102"
+          "sha": "60a1e07bd90b0df099fc95a339dd3555aa3abcdc"
         },
         {
           "path": "patches/sitecustomize.py",
@@ -47984,7 +47984,7 @@
         },
         {
           "path": "scripts/classify_pas_image_acquisition.py",
-          "sha": "052c44185b479f29f2df2cd8a271438a69abb65a"
+          "sha": "954ed64fef2f35085ad6c581df5ca49afe500f36"
         },
         {
           "path": "scripts/command_contract.py",
@@ -48000,7 +48000,7 @@
         },
         {
           "path": "scripts/deft_python.sh",
-          "sha": "d88819a92ecc89306b12aeeed21c54137a38573e"
+          "sha": "acd2f9ea3affe4bbe543727137b37f2019d9a909"
         },
         {
           "path": "scripts/discover_pas_inputs.py",
@@ -48096,7 +48096,7 @@
         },
         {
           "path": "scripts/run_deft_action.py",
-          "sha": "dfb8ae5c0a8c480416f6728c63ad7ed8dbc3f66b"
+          "sha": "361a75b50d47009a9103a09fe04b7f526a207f38"
         },
         {
           "path": "scripts/run_deft_cli.py",
@@ -48108,7 +48108,7 @@
         },
         {
           "path": "scripts/run_deft_docker_action.py",
-          "sha": "4c475022683dd62ad3b5e1ab6afeed56765fe054"
+          "sha": "d9b94574009a4763268df1bcc927fa70caaaca2c"
         },
         {
           "path": "scripts/run_pas_runtime_probe.py",
@@ -48124,11 +48124,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "02a712e0967d5df049af67184769bb7a9125cce0"
+          "sha": "9b8dc9a798b0d456edcaa5595b2a81c6e0a3b033"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "e501d55a4956329386b17fe1099dbf5032d48f44"
+          "sha": "73b2a3608fe0fd761f3885f34e6f1bfeb732f76c"
         },
         {
           "path": "specs/deft_config.yaml",
@@ -48162,23 +48162,23 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-run-dinov3-ssl-deft",
-      "contentHash": "a5d0566d",
+      "contentHash": "747e1868",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "582188c25e726b1e128eeafd3e00c6288ac81dc5"
+          "sha": "31bfc9fd7d21d5408dd2f5c5f27fb6a608bf7403"
         },
         {
           "path": "SKILL.md",
-          "sha": "fc829faed27389d1a25791ff4e62b2314c5e91a3"
+          "sha": "ca249b93980ac389ed88f42ebbd66fd89ab688fd"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "4c6ef0a2df036ae244aef28a6d809dc8f3ad7e25"
+          "sha": "9c0529b057c78ba5805b4b0ad0f53ba588df99bc"
         },
         {
           "path": "evals/evals.json",
-          "sha": "e878e3bfbe275a93081bdc100b128bb48c2cd2ca"
+          "sha": "902a437d8081e715ea8e60ae214f41979d137a48"
         },
         {
           "path": "references/adapter-contracts.md",
@@ -48202,7 +48202,7 @@
         },
         {
           "path": "references/tao-container-integration.md",
-          "sha": "d9eda325758fc0c6c4c2ad7b00713fa1ef012787"
+          "sha": "408b1ead46301ef2216df09cc7f4c2dc355bae06"
         },
         {
           "path": "references/workflow.schema.json",
@@ -48210,11 +48210,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "d732480606d0053a256d17a13900297ca97e5ad1"
+          "sha": "9a30152115ee429dc56a9b68b4063ee923656f0d"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "703b54e5b5247663edd7b58b9d397e7c54d143a7"
+          "sha": "2405b36ec88599286ecc50d58132c9421d76cd0c"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-run-dinov3-ssl-deft",
@@ -48228,23 +48228,23 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-run-inference-service",
-      "contentHash": "08c4fe80",
+      "contentHash": "bcd6bd1c",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "484ec37df0087ab78199a69524ded41374380dc0"
+          "sha": "23c9ab3747fc11170bc0f917873892b7a5a2372a"
         },
         {
           "path": "SKILL.md",
-          "sha": "63efb4ae5022c28b6fd8859f2f337240fe7130c1"
+          "sha": "c2a85018c6ff0f64c976d1a6e368bc876bac3b1e"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "5ffb047d8895b9b43c9c96227ddf03b8d4abfb1c"
+          "sha": "74eef0e531964ad71d97e0a07ba626649a7ba030"
         },
         {
           "path": "evals/evals.json",
-          "sha": "c662af3e5a83286edc9e144664488764d8e6882c"
+          "sha": "d2d6fbaacc5988cab21580434856b2f89848ccbf"
         },
         {
           "path": "references/code-templates.yaml",
@@ -48272,11 +48272,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "ca9be6b627079b29a9a4dbfa0bbd0a61ef8f9356"
+          "sha": "cb93ae1daa23082653a7e7b8d70139781bb228f4"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "cde64b01bf5a11b37af1d6e00d708a8e9137f44e"
+          "sha": "c5f7bea5a02bf1907587d2535657dcfc1d9c54c1"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-run-inference-service",
@@ -48290,23 +48290,23 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-run-on-brev",
-      "contentHash": "b7694871",
+      "contentHash": "c28496df",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "0e4eb24e9e86c68de498911d8827e2cb10b2d81d"
+          "sha": "8eaa5eaff56de122b72ac20536b39f4bbe2eaddc"
         },
         {
           "path": "SKILL.md",
-          "sha": "c71dec53b011bfddb6a3167e53975f0ffc27c3d5"
+          "sha": "df38c3fffc4906845924602054430626912236b2"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "d981115f20c09998a05e4329a26c3bde1111c8bf"
+          "sha": "08aaba01a413dc04964d6c2a1ffac6c9af136277"
         },
         {
           "path": "evals/evals.json",
-          "sha": "3e9e89dbdf499d63d30937aa6dfec19bfacbaf79"
+          "sha": "15e490151b9ef7a207dde89eff1f12694a437f2c"
         },
         {
           "path": "references/skill_info.yaml",
@@ -48314,11 +48314,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "666afe184fe52ae1ad6c52779050d7cd9060b950"
+          "sha": "120da0389a7971db115b8544b67d0635e05e1d49"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "8fb3f633f1d1c3fcc993d60d54ac0e0f9e2c7620"
+          "sha": "9976d930a709761ac06fd62d092e49f53cfe9c8e"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-run-on-brev",
@@ -48332,19 +48332,19 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-run-on-docker",
-      "contentHash": "aeccbedd",
+      "contentHash": "473a349e",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "58f330deb2cba5d031a767a854301518aa21d420"
+          "sha": "da711b17781f8ddaca240c5ddcc15ddb79378225"
         },
         {
           "path": "SKILL.md",
-          "sha": "11d4d19977f92d729b6bfa099bf2af572f3dd415"
+          "sha": "274d2efe9e5887843726872f7dc110758d92357e"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "1ba13ce5915186c42b909e1c76ed23f66d901a6f"
+          "sha": "311fab8d6ce393beed22d77e0fabd0207e4a81d1"
         },
         {
           "path": "eval.config",
@@ -48352,7 +48352,7 @@
         },
         {
           "path": "evals/evals.json",
-          "sha": "5625dc41f5bb6c6467f0de46d6c34762a31bec19"
+          "sha": "38292772cbe68d793d58532d62ec5fba36a3db26"
         },
         {
           "path": "references/skill_info.yaml",
@@ -48360,11 +48360,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "09d17fe054d6afa0566e330ea26994846a6e3c1b"
+          "sha": "486ea44ae83fcda073ca005ed480b5ce8e11b0ba"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "e5a28d68f3af1da2b3d5e6e96f043a2fa0dcec40"
+          "sha": "3483ff01a698b2d16f6b20d53506d157c8f3a957"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-run-on-docker",
@@ -48378,15 +48378,15 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-run-on-kubernetes",
-      "contentHash": "f8251d3d",
+      "contentHash": "2c6d6e16",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "52cc9ef602d9c4e94960eb7eb6f7ce725459e8eb"
+          "sha": "8bf2aae55c8932628a9be32a58fcd7885b75a257"
         },
         {
           "path": "SKILL.md",
-          "sha": "7cb1e58c0849d054f17d175f6fd5831d24c0d5a5"
+          "sha": "79cd44761ed7a9c04c99a9735134d5070a134436"
         },
         {
           "path": "config.json",
@@ -48394,7 +48394,7 @@
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "c83dbb9ac23afac18a9fd0e2bf62db10c570b7e5"
+          "sha": "46ceb77f60f9b9af67de7865d10b01f56cdf654c"
         },
         {
           "path": "eval.config",
@@ -48402,11 +48402,11 @@
         },
         {
           "path": "evals/evals.json",
-          "sha": "bd110d0310866f2b7777aaa766f58553ca1bb526"
+          "sha": "0a4bf565b7182c15e1d16c64fe3e65b731d743b3"
         },
         {
           "path": "references/action-request.md",
-          "sha": "8e4dab3e08c0a9445dcbe9647095e7429bbc0ff8"
+          "sha": "a8128cf7d8e1665c1723e7c35829ba06ecc78c20"
         },
         {
           "path": "references/local-cluster.md",
@@ -48418,15 +48418,15 @@
         },
         {
           "path": "scripts/render_action_job.py",
-          "sha": "5bb128fd9379ca6f3eb0e06c53ad0934a52f70c7"
+          "sha": "0ad64d46a4bed3d4f5902622081e21755ec7896d"
         },
         {
           "path": "skill-card.md",
-          "sha": "3b34d86fd45c54b9be4de34a749062d5e25903f2"
+          "sha": "f9ca00432c0d3a5f0890803764e0c57804d71fb2"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "9b07320b0decc5eb72f17011ee9b5dcdd0ff9963"
+          "sha": "a9a90a5bfd5392fe6231b2e36baa433ce76efa16"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-run-on-kubernetes",
@@ -48440,23 +48440,23 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-run-on-slurm",
-      "contentHash": "d303fb68",
+      "contentHash": "61b28cf4",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "ff5641138636892090748e3d2ab6f32315c946d2"
+          "sha": "4b8e9a7004138c599ccf91fb4ed2f19a013177a4"
         },
         {
           "path": "SKILL.md",
-          "sha": "a6525cc4c3c51e336378334f4ba4e1573a381dc1"
+          "sha": "dcc67f8ab497bbb494452f7b3b8319b1f0fb2ec6"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "3329c64dbb51412d17cd14e4e385063c8a106bd0"
+          "sha": "72f278c2937113297d90ec350de416255d47eae9"
         },
         {
           "path": "evals/evals.json",
-          "sha": "2cc3bac1f3f5b424297e38233bcf3cace9675ff8"
+          "sha": "c5ce0cad4262bdf0ca233d8aadd8aa119979044d"
         },
         {
           "path": "references/cosmos-slurm-guardrails.md",
@@ -48476,19 +48476,19 @@
         },
         {
           "path": "references/slurm-preflight-storage.md",
-          "sha": "197104cd6c4ce7f515beb5f5a8dfd1cf73cdd472"
+          "sha": "e450bb3907ee36b4c4997e6042403b5e22538f1c"
         },
         {
           "path": "references/slurm-ssh-credentials.md",
-          "sha": "a849d59455b39f1bbb8019a4b598cb054e55e938"
+          "sha": "6cafbed7c12c43bbace72a0c9ac7eb1b73141478"
         },
         {
           "path": "skill-card.md",
-          "sha": "10d3ba008c0d9ed6634f38fc5bb86b5f450bef65"
+          "sha": "7002c4e2fc05dd5dcf8b05e1a670793f9e8f7bf6"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "9e97c03602c3d5c61e3f835a0408e0c1d5618999"
+          "sha": "957db83245dce6342d8c0a4d9afeb991479ba9da"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-run-on-slurm",
@@ -48502,23 +48502,23 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-run-on-virtualenv",
-      "contentHash": "d05a48ad",
+      "contentHash": "d9d35571",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "4722a90d051e56c00054d1c34c509a1de6dc3ac9"
+          "sha": "8f5768f8c14e577ed221c6d23a472797b91ec7cc"
         },
         {
           "path": "SKILL.md",
-          "sha": "facffb5f07f7cfa3525f1df5620e206729af4bf6"
+          "sha": "d66e8b91f0107713dccc35b35bb6d7b831a79aa9"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "903c86cecb31555178f3f60db32ae29ad6a80a70"
+          "sha": "3646d974b36f33248da60654aebf3c9d82226c6e"
         },
         {
           "path": "evals/evals.json",
-          "sha": "6628368286d7825e8cdb26db2d2929d2968d0dee"
+          "sha": "1ffe88b92ad280f9ecc42d8b016b47d15b4218e4"
         },
         {
           "path": "references/skill_info.yaml",
@@ -48538,11 +48538,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "abbffff7b3e403500adb0996f1bfb74b2db7ea7b"
+          "sha": "287ee0b7329c2161df39b47811023ce407280afa"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "279d958d7511543523ebe8b36cb9d62751d00b34"
+          "sha": "4b1e688d7f0aa3434c8980cc30ebd7e8d09a745a"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-run-on-virtualenv",
@@ -48556,27 +48556,27 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-setup-nvidia-gpu-host",
-      "contentHash": "76dbbc03",
+      "contentHash": "642a06c6",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "d6597385cdd57abb75102cb7b3cf79ed73e967c0"
+          "sha": "0e5671aa40bad34cd8611e822b71a4689c849b1e"
         },
         {
           "path": "SKILL.md",
-          "sha": "bed2d60cf473cd9024717f998e853d3f372f5287"
+          "sha": "093ef41c49d1feb330363fa9ec297f61f4d5136e"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "62f6d7c9cb55e321cb7ffc349999da9665fdb02b"
+          "sha": "e068578a8561f9678cb95b2ef29d31751327b4a2"
         },
         {
           "path": "evals/evals.json",
-          "sha": "d26af4cfaea0851b8d079c375af1780d4faf894e"
+          "sha": "64a71601f1edc7de720f83dcd1564b852f3515a9"
         },
         {
           "path": "references/skill_info.yaml",
-          "sha": "acd32ea61da70bf2f5f95eecf9f6139209024481"
+          "sha": "c2b75600e91a070eab55926fa0ad04e2b7b7d16c"
         },
         {
           "path": "scripts/setup-nvidia-gpu-host.sh",
@@ -48584,11 +48584,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "c87a49b49fd67fcf2268544cea35f22cb84d0704"
+          "sha": "2dcabd89c37ead9d74de10649dd3f06fd6ce2c3d"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "b94e3854dd15d0d8d2b998d0f210695eaabc321a"
+          "sha": "255d859e0f7906461499948744877c953315b19e"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-setup-nvidia-gpu-host",
@@ -48598,39 +48598,35 @@
       "id": "NVIDIA/skills@tao-setup",
       "trust": "trusted",
       "name": "tao-setup",
-      "description": "One-time session setup and orchestration map for the TAO skill bank. Run this first when the TAO skills were installed individually (e.g. from a public skills catalog) so the session gets the cross-skill discovery flow, credential checks, and host preflight that the bundled plugin hook would otherwise inject automatically. Trigger phrases include \"set up TAO skills\", \"TAO session setup\", \"prepare TAO environment\", \"TAO getting started\".",
+      "description": "One-time session setup and orchestration map for the TAO skill bank. Run this first, whether the TAO skills were installed as the plugin or individually (e.g. from a public skills catalog), so the session gets the cross-skill discovery flow, credential checks, and host preflight. Trigger phrases include \"set up TAO skills\", \"TAO session setup\", \"prepare TAO environment\", \"TAO getting started\".",
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-setup",
-      "contentHash": "4103b2fb",
+      "contentHash": "ad8403dd",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "4b6a545291670ef7fc219ae884c4515890815563"
+          "sha": "46ac0581178c6bcac7cbac4e57cc42a70355794d"
         },
         {
           "path": "SKILL.md",
-          "sha": "8a4674c089500beebfcc6c5cfc2461d3f0337017"
+          "sha": "ddd4648b6bd5fc7d913b34ce90e57d2f87581933"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "65c6673dca34396187e558bbc708b0bc59ff31b1"
+          "sha": "b0938872dac6207a7948b466080e51b5b2128c2c"
         },
         {
           "path": "evals/evals.json",
-          "sha": "21c7b507365be1e1d2271bb38ce54ee9698ebf12"
-        },
-        {
-          "path": "scripts/install-codex-agents.sh",
-          "sha": "96f7cd44e185348413be976080cdc3bc1d3c8de8"
+          "sha": "7d2b7ab98933ef2585d551c83dcefe1cdb710af8"
         },
         {
           "path": "skill-card.md",
-          "sha": "991b7394875688d7a8a3aac7413d6a8345ac265f"
+          "sha": "2dee3525e76946683d96b09c7cdced0687090c4a"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "7e69f3b2cd92f4e1937a4e0dad0ad926ae6108b6"
+          "sha": "325e38aec75a91d16d6bfbb68fb945d20739471b"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-setup",
@@ -48644,15 +48640,15 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-token-efficient-execution",
-      "contentHash": "e65e083c",
+      "contentHash": "93ed91c2",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "229d885343b1491fabc666a71e5420e9bbd91a22"
+          "sha": "638cbe8fed9f40331d814026bb86a391ce944c7b"
         },
         {
           "path": "SKILL.md",
-          "sha": "12c2cb9438d24ffffd435271ff73d22ad268f123"
+          "sha": "ed5375647410e4674f4f1f86a8449d8729b85b5f"
         },
         {
           "path": "adapters/claude-code/README.md",
@@ -48672,7 +48668,7 @@
         },
         {
           "path": "adapters/pi/README.md",
-          "sha": "c6617e5b39fe150f9fd41e70a7b9f8d946bd0009"
+          "sha": "4f25b2b80b77b839d4142f1cc35deefa6345a3bb"
         },
         {
           "path": "adapters/pi/guard.ts",
@@ -48688,15 +48684,15 @@
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "0ab979b8e88628b3190b02f1404810ad7a323eba"
+          "sha": "95d2295323383e83df634b47dc39dba3f640e031"
         },
         {
           "path": "evals/evals.json",
-          "sha": "f72650bac2d12d260509b10261a558bf2d65d7be"
+          "sha": "feab2ef6db6839edec4d73a7ea050b7a860d6462"
         },
         {
           "path": "references/CARD_AUTHORING.md",
-          "sha": "a6ae1dce0b12dee906b69ade656817d1daa13590"
+          "sha": "b7f236eef49bb8faef404443f7f660b64b7c14e2"
         },
         {
           "path": "references/CONTRACTS.md",
@@ -48704,7 +48700,7 @@
         },
         {
           "path": "references/MEASUREMENT.md",
-          "sha": "63c919507824b54bc9bf6949a62890469ed6e642"
+          "sha": "187ee399582ad7cce2f455d6461ee1a531e21873"
         },
         {
           "path": "references/authoring_prompt.md",
@@ -48720,7 +48716,7 @@
         },
         {
           "path": "scripts/install.sh",
-          "sha": "076ebb1d88f2f1772327e9ba4637eeac53d4609c"
+          "sha": "a96c6cbeb70e53e037cf0183dac8fb57a9d9309b"
         },
         {
           "path": "scripts/model_preflight.sh",
@@ -48732,11 +48728,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "10435b5fbddac55f06835a1f54cbe4d21e2aafb6"
+          "sha": "bc2986553878cec18087d57025ed5a4dd0da8736"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "49f2e8c18a8346918ca455d4692c712c9087f936"
+          "sha": "50c54c44b01b8228264412aca7d474c6c9498939"
         },
         {
           "path": "templates/driver.template.sh",
@@ -48744,7 +48740,7 @@
         },
         {
           "path": "templates/kit.env.template",
-          "sha": "a8469ce0758f075484f53ea94797478af359c9e3"
+          "sha": "c79c235d2d2bdb75fbcdba5fda11d0ad504fe3bc"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-token-efficient-execution",
@@ -48758,23 +48754,23 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-train-action-recognition",
-      "contentHash": "f08bafd2",
+      "contentHash": "c50e7084",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "49e07de87547a45ca95e3ad88427bb9c8d1a866e"
+          "sha": "b5e8b3a17dfc55227fe5420f71c8bebe0331bd94"
         },
         {
           "path": "SKILL.md",
-          "sha": "cf501446ca2e2d6c5993f665e3a6a11794cdd18c"
+          "sha": "615cd40f86fd1f2d5c5c807109f996a0381c302e"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "26b16b07e07b5efb1ed594a07cf69af602860ba4"
+          "sha": "0a8fcf97b39a112a2342fb12edb8482bac23a9aa"
         },
         {
           "path": "evals/evals.json",
-          "sha": "766d77cbd5b24af673ecadaeeb76571d6cfd55c6"
+          "sha": "adfe4aa929652e5281a150c0510fde109336650c"
         },
         {
           "path": "references/skill_info.yaml",
@@ -48818,11 +48814,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "8f4cef44fbd9bb3f889bb679599255607ecfe1b1"
+          "sha": "ed54d7e5c66e314415b45d4e9b8152c1fbed38c7"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "793df34b7bdd3ded90765721bf46436de62bba7e"
+          "sha": "9c28dbee881e7305681b5aeaaaded5809dc9eb14"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-train-action-recognition",
@@ -48836,23 +48832,23 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-train-bevfusion",
-      "contentHash": "813418c1",
+      "contentHash": "af83f209",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "51d47f17bcd41cbe412af098970ea35eb3f0c39b"
+          "sha": "c5792ba91431483b6e98864dc182d03a8af9a1b0"
         },
         {
           "path": "SKILL.md",
-          "sha": "1c842aab1b7fb7130912ac143675d33a97145c64"
+          "sha": "be38637b49ff8f63ad21028d88d6ba1349d6dec4"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "5ffb047d8895b9b43c9c96227ddf03b8d4abfb1c"
+          "sha": "20533cc49835b0b6c01818eb17ecbeb100ba9d62"
         },
         {
           "path": "evals/evals.json",
-          "sha": "e2a15337e7c965ed0533a9bf3f1c6ae9eb0b3487"
+          "sha": "9077ca3beebb9d64ff20f0407c826401c3ae6bcc"
         },
         {
           "path": "references/skill_info.yaml",
@@ -48896,11 +48892,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "6a9d871d9b90d9a5f1e667782a00585336ef2af0"
+          "sha": "d2882d4cc51032c0f78aac4b78fb06e622d6cda5"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "4a5944517798b684945de8e019677133e6777d17"
+          "sha": "5f0799e34c9e2a5456db1a2985434f6224fdc680"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-train-bevfusion",
@@ -48914,23 +48910,23 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-train-centerpose",
-      "contentHash": "b0b28a75",
+      "contentHash": "56293523",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "a661c27201291153818a88216107130f3dfb7bbf"
+          "sha": "e0ad0aeca48ed44fb582099b569ac6f2dd497bbf"
         },
         {
           "path": "SKILL.md",
-          "sha": "297260eff87498f1ec4269a48e4037d7ae53e1cf"
+          "sha": "f31171468f0fd83327add0e1e436625848077441"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "5ffb047d8895b9b43c9c96227ddf03b8d4abfb1c"
+          "sha": "31c937799bc472f417adaf975df32922abccd6b1"
         },
         {
           "path": "evals/evals.json",
-          "sha": "65ab606c275efab54e9a38dbe022732b8213cbfe"
+          "sha": "13ec87ca289666d5cb81621ed026147b7ed6408c"
         },
         {
           "path": "references/skill_info.yaml",
@@ -49002,11 +48998,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "87435b0d143cce0372cc3d9fca0fe37381437f39"
+          "sha": "fb8478a697b7d1f5ef96bc67155a93fa52e244c6"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "6d4c4d77e92b40364f49fe73cd9f890aa3ccaabe"
+          "sha": "6c2fc27e0636d741d361a8dc1a1c5b265603c91a"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-train-centerpose",
@@ -49020,27 +49016,27 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-train-codetr",
-      "contentHash": "8b581baa",
+      "contentHash": "95c7c546",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "af6c14115d291b001cb5366215d05347184fdb2a"
+          "sha": "38e68dc9e5618fe91dc4e340357a313f1ccb6786"
         },
         {
           "path": "SKILL.md",
-          "sha": "76b9d39801fe31519fcb4955c0b2d9afc2ee198d"
+          "sha": "28cf8a8ba2a0554cdacc27bcb380ac6a3a5e96d4"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "c4999f880e8ee4c60a60bec5b022df629a3b1cda"
+          "sha": "bf776c243131531f8cfe6ebd98e66238ff79ce92"
         },
         {
           "path": "evals/evals.json",
-          "sha": "3db83719847f3257f4828a72c42da1d1224490fc"
+          "sha": "b31552bae086c44e45903977266167b0acb1b77b"
         },
         {
           "path": "references/checkpoint-spec-pairing.md",
-          "sha": "55ee09637cee91ac821ceaa577953bcef845e2e9"
+          "sha": "96961140978f508fefda67251328c306ee19be3b"
         },
         {
           "path": "references/coco80_classmap.txt",
@@ -49056,11 +49052,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "9de1c4788212279835c3b7d8d2ca0f3c8eef010b"
+          "sha": "2d9d02541db7e97f6be4dd6ca741f9b32275a544"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "066294bb41e56068829eae203fd996307c12fc84"
+          "sha": "66f05c5343274d065183fb1661a3305fb208455a"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-train-codetr",
@@ -49074,23 +49070,23 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-train-deformable-detr",
-      "contentHash": "578578c1",
+      "contentHash": "615c9649",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "0a6dcb6cdc04a99764169e954a49141494868df3"
+          "sha": "abf7de7fe13b259e466093e25d1e76f475e73a66"
         },
         {
           "path": "SKILL.md",
-          "sha": "a7db50471ed856719c235f038c37635a4cad7e20"
+          "sha": "1ea444b5f4e005b9ec72f5d8188fa592324d36fe"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "5ffb047d8895b9b43c9c96227ddf03b8d4abfb1c"
+          "sha": "43c6bcdab8de37865c42501d755711c36ebfd5b2"
         },
         {
           "path": "evals/evals.json",
-          "sha": "a1454be56659c7bcb20a883026268a0a02943a81"
+          "sha": "dfbf02d0edb4240f9124caa331ba2e6d9f269caa"
         },
         {
           "path": "references/skill_info.yaml",
@@ -49170,11 +49166,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "385e077553c557bfcfe2685b529714c818636fe5"
+          "sha": "4e4c95548ab21e7fde5c7a3976688aff8cbca835"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "b6268dfba2a0318b418ca5e6ddf1cc059b2a15c0"
+          "sha": "1578e1301d93ebcb493732827cee5d38399f284e"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-train-deformable-detr",
@@ -49188,23 +49184,23 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-train-depth-anything-v2",
-      "contentHash": "41927f15",
+      "contentHash": "96b017d9",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "a0e4029b25da2279ae7d5be4ca1e52b97bacd41e"
+          "sha": "a5609ccb9b6a87624a3bb59e14d8635d5969a8cf"
         },
         {
           "path": "SKILL.md",
-          "sha": "e1392b2b369ba321e45e1b5b2d67239c213bcbe4"
+          "sha": "1eb1e8ccd7b737bf154c4561bcf7c27c33975022"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "4e98c9f53ac1380ccde16db8b631083dbd4b5a8e"
+          "sha": "4945e431ac79888f61bb4235413a8bccd8d4689d"
         },
         {
           "path": "evals/evals.json",
-          "sha": "ebde2bbba2f5884a25069b068e91e0fac6760945"
+          "sha": "68cf555ca9b955fdfd65cb86b3989914dd06bcfb"
         },
         {
           "path": "references/finetuning-recipes.md",
@@ -49296,11 +49292,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "c64eda6e2d111379ec8f0a83d62f1e7af1e43195"
+          "sha": "87383ae78056eaf07c9eb7f14c9ef744fa19f7cd"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "92fe1927aa024963efe98e4dcc1430ccf92eb6d6"
+          "sha": "58c2ec0a88d81fbc11c7e5dc69b30cf57d718fb7"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-train-depth-anything-v2",
@@ -49314,23 +49310,23 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-train-dino",
-      "contentHash": "e6e5334f",
+      "contentHash": "0bd2192a",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "309cf80122c959f93e4fd7149cac04e7806e32f6"
+          "sha": "ca113c2e8381d7dcd356c1fc909dd20538d3eb34"
         },
         {
           "path": "SKILL.md",
-          "sha": "db854f1eda2ff0cd9f374e2d9676f8249ca9e89a"
+          "sha": "28bc69ae54cc1e97039dadaac9f96f012978f2ee"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "5ffb047d8895b9b43c9c96227ddf03b8d4abfb1c"
+          "sha": "cdd564ad31189f80d63e7e81024a562519ae2161"
         },
         {
           "path": "evals/evals.json",
-          "sha": "1b0bc2533c8b2b7c18fc4a0bc50ae0ee149d8c8d"
+          "sha": "e3a78b562e9b36f937290c1cd9e5b3a2bd61a198"
         },
         {
           "path": "references/detailed-guide.md",
@@ -49434,11 +49430,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "67f0c6bf4244c46415cd6b078ea6e458bd8fbdae"
+          "sha": "47920384142a716d1b4c7d2f4a4cfe4b81b43e2e"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "6c769170bfa285b4fb55c354e690b60ca2025581"
+          "sha": "de669fc8924714fc08df9e88051607b45605f65a"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-train-dino",
@@ -49452,23 +49448,23 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-train-dinov3",
-      "contentHash": "ff82b351",
+      "contentHash": "bcab758d",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "32f44d3210efa69745c705f1b17c5f35fe931ce8"
+          "sha": "2054faa2b478ba13a2bb8cfa25933ec2943d99cc"
         },
         {
           "path": "SKILL.md",
-          "sha": "8e59633d8a73dbcab6316d590522284a019ed6f0"
+          "sha": "fff082f5dcd94fc22962952448ccb9d8a80f719c"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "26b16b07e07b5efb1ed594a07cf69af602860ba4"
+          "sha": "ccef506d8f800d91aab642e15bdeac22737c314d"
         },
         {
           "path": "evals/evals.json",
-          "sha": "a77ec4546b97ea5952ce4bd542f0fc94d19da7a7"
+          "sha": "562a94fa2b0ef97f673b067729d9e3cbf8b26bdd"
         },
         {
           "path": "references/dinov3-method.md",
@@ -49524,11 +49520,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "972f105ec3a62d970164b06d1353de992ac8d473"
+          "sha": "d920e002a3d470a47c9519bf946a1872e26b6fc4"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "bf8293ce8ccb976de0b4352f57c217e9c0df9fdc"
+          "sha": "13a253eb10d84294a4870ee8df3f7d271581759d"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-train-dinov3",
@@ -49542,23 +49538,23 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-train-fast-foundation-stereo",
-      "contentHash": "256e0466",
+      "contentHash": "8c0a9130",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "3245a017cc96d9553555fd50c0bc7694e5312602"
+          "sha": "ff4d02e893bb4a9830dd4fe4ac90a597cc02ff22"
         },
         {
           "path": "SKILL.md",
-          "sha": "7606031a7eba4522d139ba136182c207448f0f00"
+          "sha": "234e699758d42ba20c5020f09803aace15b6a16f"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "863d592a3b681cd702b06a421f3c4b3616577ddd"
+          "sha": "3778a145f2fa741bcb4f31e5f147a6851b99af0b"
         },
         {
           "path": "evals/evals.json",
-          "sha": "dbb5e5688fdc9bc81351b2337263134da30fc045"
+          "sha": "04a822efbfff5bbdedab1135ba4607485d1e25b4"
         },
         {
           "path": "references/error-patterns.md",
@@ -49574,7 +49570,7 @@
         },
         {
           "path": "references/setup-and-run.md",
-          "sha": "c94613d841c447b422e2b7838a320d207c32dd6d"
+          "sha": "36f724e9a276076a71b324db634afb9cde6f87b6"
         },
         {
           "path": "references/skill_info.yaml",
@@ -49618,11 +49614,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "77b27acee82978dbba93a034e98619260d759dcc"
+          "sha": "90c06a676eae70b62f1d3bfc69c33636deeee161"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "8ea51425c0a298c45ea0376173339b673b9d46d3"
+          "sha": "bbba8fbf4499de7ce8e7c4bf1003d53268d578bc"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-train-fast-foundation-stereo",
@@ -49636,23 +49632,23 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-train-foundation-stereo",
-      "contentHash": "242626cc",
+      "contentHash": "06f89e5f",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "6547f317ed2ba751e863b70fe5a53dcd6b6da773"
+          "sha": "2a72d590847d4d8d285558a1f3fb13999456ccce"
         },
         {
           "path": "SKILL.md",
-          "sha": "f90226e826c179ef2f0afce5cd85a0099eb75f5b"
+          "sha": "dbad69f75a631854a8abbe0cc9dfa0d4d4d35869"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "4e98c9f53ac1380ccde16db8b631083dbd4b5a8e"
+          "sha": "f090fdf4cfd8200ec2ed6607d5b07855303547ed"
         },
         {
           "path": "evals/evals.json",
-          "sha": "a6f1c19cde1cbcd0130ff423d93a4444fd7e499c"
+          "sha": "acf9b4510621d85ea9b2894681f4d83b9d75d10a"
         },
         {
           "path": "references/checkpoint-inference-mappings-foundation-stereo.md",
@@ -49740,11 +49736,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "a16afeb0af4edd2374b2e10cdd8a1cb7b1cb9f94"
+          "sha": "8ad9baceb7696ab4fe9de597ab65c461585bd6b8"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "951d9e524049109dec609ad56e237a6f138b74bb"
+          "sha": "3b0e32d6d790d6e5dcfb85db63ffdf3ff7d79d4c"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-train-foundation-stereo",
@@ -49758,23 +49754,23 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-train-grounding-dino",
-      "contentHash": "7cf48a2d",
+      "contentHash": "435c916b",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "1b374606060895427f354bce9a655be7cf072bee"
+          "sha": "828e35ccbfcd8e9b4be891d8838601f133e277d0"
         },
         {
           "path": "SKILL.md",
-          "sha": "a0f2576adba5efacc2373a6b96288649d234f441"
+          "sha": "e77c5278230e9fd57256fa1d9d83b95aeafda866"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "5ffb047d8895b9b43c9c96227ddf03b8d4abfb1c"
+          "sha": "aec364bd1a7f4039bc12394580a8beefe1dd1e2e"
         },
         {
           "path": "evals/evals.json",
-          "sha": "aa767fec6fcb571e0e099b69d5d821b040b46fbf"
+          "sha": "dd2b1ce668a0c6b5e750f7c2566c5b6fa456411d"
         },
         {
           "path": "references/skill_info.yaml",
@@ -49854,11 +49850,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "13e4f7f88009cdfd8ba07e59b5358e0de25011b0"
+          "sha": "92aef750d9aafedcb5be58a279fa99053775d09e"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "0d5eafbb1280ea97be0f52b307975a2b38171e1b"
+          "sha": "654383388dc019570d5d571159c7e41db0594561"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-train-grounding-dino",
@@ -49872,23 +49868,23 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-train-image-classification",
-      "contentHash": "46edcd77",
+      "contentHash": "7090082e",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "0c7370149ab9b9ca279d6ba59a3ad8836e1f79ea"
+          "sha": "b64bf8c381eff67ee726b826e07f0060d5086e14"
         },
         {
           "path": "SKILL.md",
-          "sha": "7b9d30183a91a15c0b879ef9c61318a2421507aa"
+          "sha": "b79640268bc398dbe69735dc78d223617c5b5442"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "5ffb047d8895b9b43c9c96227ddf03b8d4abfb1c"
+          "sha": "049092a155b7ce34f168ff3d682b25da2b625160"
         },
         {
           "path": "evals/evals.json",
-          "sha": "73d95e1a3968e8ebb7b2e16ab411a99f1736d29e"
+          "sha": "7ee5189b5d14a1639666aa1c64a2c6f1a185fa88"
         },
         {
           "path": "references/skill_info.yaml",
@@ -49976,11 +49972,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "2d0c2d721ce7f8d939660de06aa63007a881bab6"
+          "sha": "79acf93ecd7a763d18751d213dc840d7169355b6"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "3b619bac078213805b43375bb46e20fb6e3154e1"
+          "sha": "bec848ace842b9747cf9eec948dd50d5e843d524"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-train-image-classification",
@@ -49994,23 +49990,23 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-train-mask-auto-encoder",
-      "contentHash": "ccdffb0a",
+      "contentHash": "7246e7b3",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "760263a739bac56c228983117cd8b12046a067a6"
+          "sha": "58f74204f7b6e0faba1f7596ed3860409c34b6bf"
         },
         {
           "path": "SKILL.md",
-          "sha": "3f464635099405d127a5e19013895df0e820c78d"
+          "sha": "33cb96587f0f2d80174be5753fcc2ad2fcda8327"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "5ffb047d8895b9b43c9c96227ddf03b8d4abfb1c"
+          "sha": "739006b6d693d8d7cc2675643095dd8fe3da8b21"
         },
         {
           "path": "evals/evals.json",
-          "sha": "7b750f68c4b739238333131502e5c2d11a3c09db"
+          "sha": "ab8c4d50bd971ffef7fc5952dccea0d4e7df18aa"
         },
         {
           "path": "references/skill_info.yaml",
@@ -50074,11 +50070,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "a1c7a979acbf90fb92d8f7778e9ce87b93fbef4d"
+          "sha": "b71c72dd372fbdca9ae4b13af0fd79091c28d0fc"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "adbed5cef5f8b642223dfa86e63c3fd45e4ddfd6"
+          "sha": "23eec71a3ec40b5526a447c5634cca90b644c82f"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-train-mask-auto-encoder",
@@ -50092,23 +50088,23 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-train-mask-auto-label",
-      "contentHash": "63a9aa09",
+      "contentHash": "61b5f56e",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "5958586bf2923d8c7300991283442ea8a31e17f8"
+          "sha": "2a3c296b53d108182bc67201446d7dcdd0377b30"
         },
         {
           "path": "SKILL.md",
-          "sha": "f6b2b0462713fbdf789d206c3fa254863bef69c1"
+          "sha": "eaa087b91cd59bf0a7bd39baf3dff61f5a082876"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "26b16b07e07b5efb1ed594a07cf69af602860ba4"
+          "sha": "a4f4fe0072c7090cf97c063c4612d8d6981c76e9"
         },
         {
           "path": "evals/evals.json",
-          "sha": "4c3da9ef019dc20d08cd4106173cc8f3f47b9092"
+          "sha": "f858cf2b45e6c6b369c8128f873dbf55e3e016e4"
         },
         {
           "path": "references/skill_info.yaml",
@@ -50144,11 +50140,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "df88933d0a2efb6ca76f1e34b1dfaf2c8967f28e"
+          "sha": "ea2ca581339436ea66941ceb982c978495acce64"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "84d3c2fe28769ab26f484c3226dde4af0c6a8b7a"
+          "sha": "1ae11fc4afddc100189eccadaa7884eff162b777"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-train-mask-auto-label",
@@ -50162,23 +50158,23 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-train-mask-grounding-dino",
-      "contentHash": "b9c4ae43",
+      "contentHash": "fdbdeca1",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "bd72743e45b25e1831935dc0376079954f25fcaa"
+          "sha": "03e0046da42b4f1880cb633dce611bed92675b35"
         },
         {
           "path": "SKILL.md",
-          "sha": "a5bc73df415713f15ff1d5f2d4e6c1ada5992fce"
+          "sha": "be20ab370d5745293f656ed342f1acfeafbeaa58"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "5ffb047d8895b9b43c9c96227ddf03b8d4abfb1c"
+          "sha": "6d96c83a33a7b6de12b27f21d595596b8d875998"
         },
         {
           "path": "evals/evals.json",
-          "sha": "f4d36bd6ff67c8bfe2b292b9aa0fb000a87ad0ee"
+          "sha": "c8d082a869e94dfe3c844039f6f5d6157e0865c0"
         },
         {
           "path": "references/skill_info.yaml",
@@ -50258,11 +50254,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "5447d1ca70ae582b0621e4c61820d702ac53f64a"
+          "sha": "f6f9bde6beb5fd96184bf4586d2ae104842bae10"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "07480d5fbd0416f42730e03b1e628fcec11214d7"
+          "sha": "0c86bfb3d61d8c3c37f84ab2debcbe102be26897"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-train-mask-grounding-dino",
@@ -50276,23 +50272,23 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-train-mask2former",
-      "contentHash": "1aceeaa1",
+      "contentHash": "4274e92c",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "b52978fe5388a1ac2dcb9083c2c4635727078c67"
+          "sha": "111127933addf58d75684c77383ea77416012cbc"
         },
         {
           "path": "SKILL.md",
-          "sha": "2a1ab8c8ce9c20863a4aace246d8bfb444252be2"
+          "sha": "58e49d67e235b8d719900b48490a1ffae15bee35"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "5ffb047d8895b9b43c9c96227ddf03b8d4abfb1c"
+          "sha": "0212906d1c97bdb004712ab2c351e8af75c9f8fc"
         },
         {
           "path": "evals/evals.json",
-          "sha": "a5476723949c9cedb6c5f7d13b7c528970997a09"
+          "sha": "addd643d6d905be5a6e236780a0e42f2443e33f9"
         },
         {
           "path": "references/skill_info.yaml",
@@ -50372,11 +50368,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "2e324b3bc7a67af4a1e82f8fee85e1c3d20677fa"
+          "sha": "3efaaeb654ca830145959d8c5899c462dc574b30"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "cf432fcec47d997888861eb476945d19f6989dba"
+          "sha": "c1837c2686163378802dab6360beafd13cf4cc18"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-train-mask2former",
@@ -50390,23 +50386,23 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-train-metric-learning-recognition",
-      "contentHash": "e3371f60",
+      "contentHash": "f682bbf4",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "2bc89ef1f5b36ba5227d99ebbd1e0b289767f340"
+          "sha": "959e8dabd89484c5ce79d3d1bb959bb96b0ca1d4"
         },
         {
           "path": "SKILL.md",
-          "sha": "11c1d1f96417001a4f1688631c193471c2c631ec"
+          "sha": "fafa61b33b6895f07a02700c71a8c5b2501d0e32"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "5ffb047d8895b9b43c9c96227ddf03b8d4abfb1c"
+          "sha": "6023e7ffb9eacab4eb2fcf4f1634ef0320b8d3c2"
         },
         {
           "path": "evals/evals.json",
-          "sha": "230bddb5531e97181ff15423fcbf93d35e619432"
+          "sha": "abcf91c2cd544aa15cfd279ca16dbcb39264750d"
         },
         {
           "path": "references/skill_info.yaml",
@@ -50478,11 +50474,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "aac5f07fdbd7007516d461cd1604a5832c188ecc"
+          "sha": "4d1d08fa256950b237f01bc1101b8eb329667171"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "45d9d5281236225fca2afa98440d928cf5784df0"
+          "sha": "fc88b09bf77ef4d2c91f77579fa68a395c82650e"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-train-metric-learning-recognition",
@@ -50496,23 +50492,23 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-train-nvdinov2",
-      "contentHash": "6916847e",
+      "contentHash": "0ca31d07",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "8485bd593b71bdf211f1579f64d42177024046a3"
+          "sha": "83cf9e7f81862c777427ed5cbec17892bb509eea"
         },
         {
           "path": "SKILL.md",
-          "sha": "a3924990bccb5874f30186c79efac384a0c78eab"
+          "sha": "11eed89818c3492e78f2c539f5700a529f19fb4a"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "5ffb047d8895b9b43c9c96227ddf03b8d4abfb1c"
+          "sha": "c87e48abcca7ce25c2f9ee8b20b83a6a0e174889"
         },
         {
           "path": "evals/evals.json",
-          "sha": "271ea68fabc6b2fd576ea07206d6ddefcf681a83"
+          "sha": "b001f49a1522dfc404c7c6aa59b4dab3a1361446"
         },
         {
           "path": "references/skill_info.yaml",
@@ -50568,11 +50564,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "714ac2ec3e66778dab65db816b789b2ef5bd69fc"
+          "sha": "1d726b6e55b4b5607ca45a3c14e58d7deac76ab4"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "6458ceef4c4d41cff318fde22ed47f293d8c97c1"
+          "sha": "e8fdcf126a57916d65df51fb9014ce9c8791d622"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-train-nvdinov2",
@@ -50586,23 +50582,23 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-train-nvpanoptix3d",
-      "contentHash": "59b1318b",
+      "contentHash": "e7275e14",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "f68050fcb902539f195d67bad7ce61e6a6ba99a2"
+          "sha": "cb33182944ba2cdbcc38e04543934f827516147e"
         },
         {
           "path": "SKILL.md",
-          "sha": "1d7cefad0293802a81b33693e5da69b3bbc8fd99"
+          "sha": "10bbdaa73b0047dc2f1c301f459de109e7681c13"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "26b16b07e07b5efb1ed594a07cf69af602860ba4"
+          "sha": "26ddf91ba1580085d477459495ab3bd45eeced50"
         },
         {
           "path": "evals/evals.json",
-          "sha": "0bf8d7f435eee4399fa42f3745ca156ee7212b81"
+          "sha": "3cc415ce7df9673aeb4f1e119904b27dc798f872"
         },
         {
           "path": "references/skill_info.yaml",
@@ -50646,11 +50642,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "c38cb778e218715ae0f81456c2c1718f655376a6"
+          "sha": "0ced34c472adfa6bdb67f0de6db480ae7b45c76d"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "7f042da8b49d9fbc7536a61e7499834ffaa6580c"
+          "sha": "9e701f1edd3761c4a2decf410531b43a367f2f47"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-train-nvpanoptix3d",
@@ -50664,23 +50660,23 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-train-ocdnet",
-      "contentHash": "1a787aa5",
+      "contentHash": "41940a7b",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "8a3c35f18da44f72051590cf069779acb61b520e"
+          "sha": "fde177bd02c18b6c4d58734d3805babd25a2a02c"
         },
         {
           "path": "SKILL.md",
-          "sha": "14d19b7dda9de98e7a911146087b038c11df0cce"
+          "sha": "9f9eab80595c5a338db5331312937f11acd71b20"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "5ffb047d8895b9b43c9c96227ddf03b8d4abfb1c"
+          "sha": "dd29a23cb3ae0940b13d60e4619259088620867a"
         },
         {
           "path": "evals/evals.json",
-          "sha": "ca5f5f96ef0f6dac83d730e1687899aa66cc3f5d"
+          "sha": "7c33c6011b1e9525c60fb1c447970e05b978e6ea"
         },
         {
           "path": "references/skill_info.yaml",
@@ -50776,11 +50772,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "4022df87fb0f96ed416ee896070f4f04336fc727"
+          "sha": "0a7c0085914c71638637aa5ad1a1106ecf2294c6"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "5239b20063d6a3b6bb514ce92f6be189058f698b"
+          "sha": "7909fe1ae483ea437b1c27217e48785a15d9e408"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-train-ocdnet",
@@ -50794,23 +50790,23 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-train-ocrnet",
-      "contentHash": "29904f36",
+      "contentHash": "077ddf58",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "0d2f181ad5e5ad59e799baf9a27d3b1d8d419f61"
+          "sha": "b3d6385f9925a9212fd8b02de48eaf59a863e482"
         },
         {
           "path": "SKILL.md",
-          "sha": "31fdf6cd9ec5ed5c95f1f9ba168830350f91ff02"
+          "sha": "67705459f4acea8a59e9f37c95e153175c9cdde7"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "5ffb047d8895b9b43c9c96227ddf03b8d4abfb1c"
+          "sha": "148823e7d697b6a324636c5a40e54c9df2535c0c"
         },
         {
           "path": "evals/evals.json",
-          "sha": "ce71cd9e61137001e50ad82f6959d0ef93858280"
+          "sha": "dd05eb4cae771c5e295fd10757ce01c9312df5ff"
         },
         {
           "path": "references/skill_info.yaml",
@@ -50906,11 +50902,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "a7588e2a2cabf7714a822a077ce471b0c2571d8d"
+          "sha": "5c84577b19d6efb6e42702ec4f9f034fbb4d760e"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "b9b936b71b2975b2e878962fb09eb666627701fc"
+          "sha": "df5e95350d83e4e56b424b1eddf117f3e73c6997"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-train-ocrnet",
@@ -50924,23 +50920,23 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-train-oneformer",
-      "contentHash": "7647ed0a",
+      "contentHash": "609c4c21",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "ee5c1f032563bafb78ef4f436ce4198dc9d6931a"
+          "sha": "0a726c82074f032a7acb0d4fa928cf90e6be5464"
         },
         {
           "path": "SKILL.md",
-          "sha": "c74ad1bb6fe3bbc3af6ba10bcb8dc84e321bf21e"
+          "sha": "c33dfc29d64654d42713be9c6bc96e7e87cdefa5"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "5ffb047d8895b9b43c9c96227ddf03b8d4abfb1c"
+          "sha": "6dac08d660c98dbb5c92d4f2dea9f4775a0d753e"
         },
         {
           "path": "evals/evals.json",
-          "sha": "7fd487d393abe11c4d5d9e6d2bd80a5e7f9a9489"
+          "sha": "fb89ee5c6ab3f329fd9d5afd99c8ceeb3284268a"
         },
         {
           "path": "references/skill_info.yaml",
@@ -51020,11 +51016,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "a964a84f64cf5900e8e3cdf6a2dfcd042f37d69f"
+          "sha": "5260bc6dd7a53d1aa854d1cf83958ecf7eb9fda2"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "48b75415cd939a8b54b1a786157b5048526d1d1a"
+          "sha": "99a1c4ce268899d28b198392e8301d11d1912562"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-train-oneformer",
@@ -51038,23 +51034,23 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-train-optical-inspection",
-      "contentHash": "61461451",
+      "contentHash": "ed83aefb",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "676ed2f95cd5e8c1cc61d0adc150ed937facb70e"
+          "sha": "cfba35a93dfb2d193ab9b632d4889ce07c67734b"
         },
         {
           "path": "SKILL.md",
-          "sha": "43de625eed08fb77a96d0af47b311b0b844c2f8f"
+          "sha": "aefea6e721efd37b2813f0324a2898d1a04d74e1"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "9836549c58fd336ad30dff581808b3365991ef3d"
+          "sha": "9eac343ca1ec8a56ecdb7181f092045ec62783a8"
         },
         {
           "path": "evals/evals.json",
-          "sha": "70050f6d8fa929a290084ed968d9ecebbb44c74e"
+          "sha": "7ccd9e968063767b6ae05ca6f7667f0073a93056"
         },
         {
           "path": "references/skill_info.yaml",
@@ -51118,15 +51114,15 @@
         },
         {
           "path": "scripts/validate_dataset.py",
-          "sha": "493504f09e649bba9959e8f6c4c2c76fc2d2a3b5"
+          "sha": "87fd2b3266672317849bdde03917c71c0d28911c"
         },
         {
           "path": "skill-card.md",
-          "sha": "de95fba40f4144a7f62f5c7c6aae761d71f1593c"
+          "sha": "f412584a5f62920cd71f190a739150990526eb9b"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "0d374039d2d77e4143d10969a2e2e3e9d1937aa9"
+          "sha": "82dbd1ee56f75911ae484bfe6152784b9953aacd"
         },
         {
           "path": "tests/fixtures/dataset/invalid_label.csv",
@@ -51246,7 +51242,7 @@
         },
         {
           "path": "tests/test_validate_dataset.py",
-          "sha": "b7c5396b8b4b7d1833ef38301f91d2ca5a2b28a7"
+          "sha": "ed83ac3791b2a9e145159dbc3ae75a4e55afd686"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-train-optical-inspection",
@@ -51260,23 +51256,23 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-train-pointpillars",
-      "contentHash": "87380e7d",
+      "contentHash": "e72623a5",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "a3f56d5db7eac075f392854700d4269c7d668722"
+          "sha": "4daad484fa1a3e5c43ae32c9748421084ab0cf66"
         },
         {
           "path": "SKILL.md",
-          "sha": "44f13f3270941f74155508bccd4811867fd61db3"
+          "sha": "5664abd0bcee47bc5f709fddd934123cf783c035"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "5ffb047d8895b9b43c9c96227ddf03b8d4abfb1c"
+          "sha": "eed2e6764bdf1845513a8322d21b380d2b3add5b"
         },
         {
           "path": "evals/evals.json",
-          "sha": "fef84ad02b67a2819193f5777aa537654026e1b2"
+          "sha": "256228b81d561d7f0f3b0e0f15c9917739d50a8c"
         },
         {
           "path": "references/skill_info.yaml",
@@ -51372,11 +51368,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "9cd274551a8827bf7b23c52dfbaefb0d867d3ef0"
+          "sha": "bb2b9b88ae8cac279e99133039b1dc4d8c0ed5c0"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "df5f812fc394b7ff40acbd819507b8929192e83b"
+          "sha": "fc78e572323aa8065d51935dc1e7c951f1534c32"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-train-pointpillars",
@@ -51390,23 +51386,23 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-train-pose-classification",
-      "contentHash": "4a7ff3f2",
+      "contentHash": "84b3b3fc",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "7f3930c66accb552977658ca31f22bdf3e8a8731"
+          "sha": "4a531df716b649596e22a52f1d09c1b640530550"
         },
         {
           "path": "SKILL.md",
-          "sha": "4de8fe86bf6c86c29cabee879d44ae8b67414776"
+          "sha": "258fac2b9cc9cf2d859a2b61febc3cbc53c2a973"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "26b16b07e07b5efb1ed594a07cf69af602860ba4"
+          "sha": "9194d61b5ea03b2136b40f2a737ba11cf7e601e1"
         },
         {
           "path": "evals/evals.json",
-          "sha": "0f89243930975ebeaf5d3779d1da05f53c9f483a"
+          "sha": "aa2fc73696d7aac32a913814d3a959621207f8cc"
         },
         {
           "path": "references/skill_info.yaml",
@@ -51454,11 +51450,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "0544ab0fd383ec312d69e06f78daa6eaf5468916"
+          "sha": "e831029a38ee74ae2a00e89ff1a9020a80a23f54"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "94b84fc3bf90b086b9b44cc59ed833a3ff17c5d3"
+          "sha": "f83d5b79920930096db020ea479660bf51250174"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-train-pose-classification",
@@ -51472,23 +51468,23 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-train-reid",
-      "contentHash": "546c6106",
+      "contentHash": "e5aebcf8",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "9c23b3906b41a795d5cbfa845549a0a6812f61af"
+          "sha": "816ade99c3920510d9110eef7836a638555162d6"
         },
         {
           "path": "SKILL.md",
-          "sha": "08d004be9a42a786237c3dbb7b56f516fa1ecd4d"
+          "sha": "9e3b36617a6e0b12aca4f7d702116b270f01de4e"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "26b16b07e07b5efb1ed594a07cf69af602860ba4"
+          "sha": "8a5eac7593abb4520517be82d38fd281eef0374d"
         },
         {
           "path": "evals/evals.json",
-          "sha": "795835ca19c803f6ad753f468a8d0dbd356cbad8"
+          "sha": "dd03304f77af158dd12ef889c6a9e5af8de1bc5e"
         },
         {
           "path": "references/skill_info.yaml",
@@ -51532,11 +51528,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "071df0e04bc10a4de65a21bc2529ce7f9a7e2165"
+          "sha": "4ebd713fb8744178e796c721c2ea8fb4e3efcbbe"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "942e833f789ad2ba4989679ba530151f4bd887c4"
+          "sha": "a5727d47b19886c631724885f1061f9d9c67b431"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-train-reid",
@@ -51550,23 +51546,23 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-train-rtdetr",
-      "contentHash": "ea7b4bdd",
+      "contentHash": "e40d951b",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "a2b3b6c6be708ef1f8a0cd98033f9c926ec8e3bb"
+          "sha": "24eab87d067aa1c3fc8eb1f2380a629e4a4f827d"
         },
         {
           "path": "SKILL.md",
-          "sha": "7d00de5a81ae6d63e9c58e4e9b1fdc772285a0b9"
+          "sha": "6061d153af9d1ebfb846473e7ff5576a9e78a11c"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "5ffb047d8895b9b43c9c96227ddf03b8d4abfb1c"
+          "sha": "54d9ec86e1b65118f7eb4f8833a8e39d8136259e"
         },
         {
           "path": "evals/evals.json",
-          "sha": "d6cc07f9758f1cdac21acf606e60866d6c1d8ade"
+          "sha": "9e124a564a498d7035e94e29925dbd3f608661b2"
         },
         {
           "path": "references/skill_info.yaml",
@@ -51646,11 +51642,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "5bbb949d36af7c1d1c5291dc7f28ab23266e2ba0"
+          "sha": "88bbc36f7985a112319839982726ecf8cd878e5a"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "7d26db518560fc969bf06ca5a4b63cc6c25dde73"
+          "sha": "1e96e595ae949fb419cff8cfa56f4ae0649fb2b5"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-train-rtdetr",
@@ -51664,23 +51660,23 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-train-segformer",
-      "contentHash": "0c2de8d9",
+      "contentHash": "0872a92f",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "7ccc7a9aa2d11d5d89593c5f0d24fcf3d922487b"
+          "sha": "720c5b6f11ffff435d0839d65a613be95bf7557d"
         },
         {
           "path": "SKILL.md",
-          "sha": "097607c0481b3212501cc246c724fbf4c247f374"
+          "sha": "048d8c2778756612d02efdfc470e29006d7fe5d7"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "5ffb047d8895b9b43c9c96227ddf03b8d4abfb1c"
+          "sha": "7aac7f6d2fe45792b49cdb728881b6cd77367d8e"
         },
         {
           "path": "evals/evals.json",
-          "sha": "1ac05e818708e281a3d99b67a760aaa35692200a"
+          "sha": "110fea2ca84a5c17b864394636e6541e0cc16062"
         },
         {
           "path": "references/skill_info.yaml",
@@ -51752,11 +51748,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "4f50baa3300a6475f3a748269aec3d78eedf6d36"
+          "sha": "8e5abc0e98d294c302db5a40dbe188042b9b4072"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "a7526449ef2c092cdc0dbf4714104fa0c60d3c7d"
+          "sha": "fe78f48d9b6a469b600977f3e5186f8dc717c6d1"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-train-segformer",
@@ -51770,23 +51766,23 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-train-single-step",
-      "contentHash": "2a32bad4",
+      "contentHash": "1b4a0e68",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "7f027b30aee3198c05ee2c8bdfca8ff83662a838"
+          "sha": "eec8bb6247af669235042311f39e0545ea321e37"
         },
         {
           "path": "SKILL.md",
-          "sha": "b52ed26895e164c2f5379f136f575366fc68ac98"
+          "sha": "995f138ccdb35653263b70f9a9f35636bd56c6b7"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "5ffb047d8895b9b43c9c96227ddf03b8d4abfb1c"
+          "sha": "9de0c9ce977d8347be9e71a14f91e3c560c1f3bd"
         },
         {
           "path": "evals/evals.json",
-          "sha": "82011995f9d89c5503475d3f63ac6cbb5a37e492"
+          "sha": "a1dce49a430b46c7d100808409dccd3d31c50c93"
         },
         {
           "path": "references/skill_info.yaml",
@@ -51794,11 +51790,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "750af91561f45cf74aafd8378990b77a305fb0cb"
+          "sha": "2800c2272b41de947c5f81754f7e686002308a66"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "1af8af6376cc6d2583fe2ac6ab69793f240b84d7"
+          "sha": "a517b0e911db4b84d7f77263615f482eda3e6de8"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-train-single-step",
@@ -51812,7 +51808,7 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-train-sparse4d",
-      "contentHash": "06381ca3",
+      "contentHash": "8a95c2b9",
       "files": [
         {
           "path": ".gitleaks.toml",
@@ -51820,23 +51816,23 @@
         },
         {
           "path": ".gitleaksignore",
-          "sha": "13a2bacb3bbaa095ba9b8e9761fe3acb35364aa4"
+          "sha": "c594a31b6da81d8312cf35cc1439adfa41a04d09"
         },
         {
           "path": "BENCHMARK.md",
-          "sha": "7052cdedd7831ddffae2e1299211da17e6d464bc"
+          "sha": "8be895b745d271a083e8ade7a9ec54ec3a8e6b18"
         },
         {
           "path": "SKILL.md",
-          "sha": "5dd19de6147e2e48c62549b2fea34edd1b334389"
+          "sha": "b73b29cb0d99859174d33983e27c677fa88dfab7"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "5ffb047d8895b9b43c9c96227ddf03b8d4abfb1c"
+          "sha": "9a4ed6371cd6c74ced8a1b4eaa5e74b3edcf624e"
         },
         {
           "path": "evals/evals.json",
-          "sha": "4eff7c0293ddd67851d497b69fc83152eaccbeaf"
+          "sha": "a814583a4ec818885cb88ebfecac9363f58160a7"
         },
         {
           "path": "references/geometric_distillation.md",
@@ -51848,7 +51844,7 @@
         },
         {
           "path": "references/local_docker_conversion.md",
-          "sha": "3831d589643ee926eb1308d845ed8f0ce44c2d1a"
+          "sha": "95f125c79c07007e84237bb8570e2c374485fb9d"
         },
         {
           "path": "references/skill_info.yaml",
@@ -51916,11 +51912,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "bcbff104e4c96dc56fd711461b26afffddb1a1d4"
+          "sha": "bcb4563258fc7b3dbc77ef2782ea5905e6352553"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "ae4cf4e9ab71c276849e55f8db198ae70d366e04"
+          "sha": "412a0bb9e6e23f2c5be1be1d441bff2ceb5133bc"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-train-sparse4d",
@@ -51934,19 +51930,19 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-train-visual-changenet",
-      "contentHash": "22fc7fd3",
+      "contentHash": "ffc98401",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "9b09ca732a651c3e874b24e82740314f05df1c4b"
+          "sha": "bf40da45b5f88a2862528d96d77ce7c15beb80d6"
         },
         {
           "path": "SKILL.md",
-          "sha": "6c275c8da2f428c6cde173d194426eb8bd311b62"
+          "sha": "8eebffd39695359269eeeba0d3c604f8488b0829"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "843be26491c8d57cf9897fa86bceed8d4c44f8f4"
+          "sha": "c4714a84603ac021bb9e8da18012986da1b031a5"
         },
         {
           "path": "eval.config",
@@ -51954,7 +51950,7 @@
         },
         {
           "path": "evals/evals.json",
-          "sha": "6e0be7fb8aa44a11a71600152a1fa21242962120"
+          "sha": "b486460dd94d390870104b900e357beb8b8b0569"
         },
         {
           "path": "references/data-formats.md",
@@ -51962,7 +51958,7 @@
         },
         {
           "path": "references/dinov3-backbones.md",
-          "sha": "65a45172488f5d4e142361be4d28dd563285af05"
+          "sha": "d51c398deb46a3734e984c100c0f8c234180b764"
         },
         {
           "path": "references/local-docker.md",
@@ -52090,15 +52086,15 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "2fa9a2e33eabeab2836993e3e67efd0e08b680d0"
+          "sha": "ada7832da5dbb9919eaf8338628ea4e8d833c1c3"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "396636ff9423e3bde75dee7a7ef17af551b6e433"
+          "sha": "8c96add7a2b70315546a64df90c1b09508f02ab1"
         },
         {
           "path": "tests/test_validate_vcn_dataset.py",
-          "sha": "9e0089e8ffe480f2be0b4ee3c6f83441f1025bcc"
+          "sha": "2e95a3e8f0d5a7c1cad43bcf055ab068c3725325"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-train-visual-changenet",
@@ -52112,31 +52108,31 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-validate-dataset-format",
-      "contentHash": "50795938",
+      "contentHash": "72fc9fbf",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "bd8b39f2c17e9534fed43d6634367995380bb610"
+          "sha": "f5a47151c7c015f0d9beb01c231e7bead8617baa"
         },
         {
           "path": "SKILL.md",
-          "sha": "730c61e0f146505b4b2f9eff9408589624586fa7"
+          "sha": "e2140b79649291d77f8c9774f15c95f7391f486a"
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "5ffb047d8895b9b43c9c96227ddf03b8d4abfb1c"
+          "sha": "59181c47b11104f7ac1ee94ebec453d333c43523"
         },
         {
           "path": "evals/evals.json",
-          "sha": "08c49f25d36d603494312126445576a78017d8e3"
+          "sha": "ef62de0198f181c96f8ce933b1df65043314216a"
         },
         {
           "path": "skill-card.md",
-          "sha": "4d62dccc5db2ff599b904cdb8a425e9d6fe35635"
+          "sha": "b98ac82cb7cbc265a13657e63b4323795dd6f996"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "616a0eb481925effb91e6bfa35520e6bab5d92cb"
+          "sha": "a01a180a9b0adf74cf6ead5e00b2411262a9ffbc"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-validate-dataset-format",
@@ -52150,15 +52146,15 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/tao-validate-recipe-transfer",
-      "contentHash": "dbf74a07",
+      "contentHash": "d69e18a7",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "935402045b4d052aa59367e7601fd787b1ac8d12"
+          "sha": "0508a0a4d47178c0de1b1fa8b49a9ac8bbeb487f"
         },
         {
           "path": "SKILL.md",
-          "sha": "59750d41640098f4c468588f012c0e0d779fb15a"
+          "sha": "480333bbaea12688715eceb107a9ce7cfb496b3c"
         },
         {
           "path": "assets/status.example.json",
@@ -52166,11 +52162,11 @@
         },
         {
           "path": "config/skillspector-baseline.yaml",
-          "sha": "5ffb047d8895b9b43c9c96227ddf03b8d4abfb1c"
+          "sha": "eb1e5f02c3683eaf970726d7f79233f9a7715e05"
         },
         {
           "path": "evals/evals.json",
-          "sha": "2cee174e9268b1126855851916bf4bd291980393"
+          "sha": "bd2a6d058ce4a07343ef6df16fcbcbf947acdb91"
         },
         {
           "path": "references/failure-atlas.md",
@@ -52218,11 +52214,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "04bc900cf07ea9ba6cde495871042b2763ce6084"
+          "sha": "e1e542ab3f1ae91771c6229956cd51ea215d0488"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "21378c62c539c0692a1bb9aceb02bfa373a46c46"
+          "sha": "8e3ec8eeb22c449b14bb660d55ef25917d351969"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/tao-validate-recipe-transfer",
@@ -54523,15 +54519,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "autoplan",
-      "contentHash": "fb6a1264",
+      "contentHash": "070b9849",
       "files": [
         {
           "path": "DRIVER.md",
-          "sha": "fc12a32353236493d0b58761ff195ab16ed42ad1"
+          "sha": "dd033ef8f00b96eb7016bff9ff453448fe09a982"
         },
         {
           "path": "DRIVER.md.tmpl",
-          "sha": "0e7291005fde90c0fe95cb11513f5d64341077c8"
+          "sha": "47928660829a78680a4d1589a4b81f8b2d89ad8a"
         },
         {
           "path": "SKILL.md",
@@ -54583,11 +54579,11 @@
         },
         {
           "path": "sections/design-phase.md",
-          "sha": "dfa9afe5a2092c45fd26904fc707612b509e135f"
+          "sha": "fa906e5b80b45800fd23aec5971c1aaa6ae74b97"
         },
         {
           "path": "sections/design-phase.md.tmpl",
-          "sha": "d39e93e3142af1a2a3211f6211b7c842f60ce344"
+          "sha": "453ab8b7555339d395cf9bccc362c4b31d7d639c"
         },
         {
           "path": "sections/dx-phase.md",
@@ -54615,11 +54611,11 @@
         },
         {
           "path": "sections/intake-and-preflight.md",
-          "sha": "3436427c763dcfda23de61db8d7023d17552fc95"
+          "sha": "86aded1b6dc82d6c4f1904de14ee434608fb1e55"
         },
         {
           "path": "sections/intake-and-preflight.md.tmpl",
-          "sha": "850fb558958319efe90a64c1cf4b49262f864236"
+          "sha": "022dced43507602ed50932a62faeb8820b99bf78"
         },
         {
           "path": "sections/manifest.json",
@@ -54722,7 +54718,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "browse",
-      "contentHash": "9a67d8d0",
+      "contentHash": "b4c19164",
       "files": [
         {
           "path": "PLAN-snapshot-dropdown-interactive.md",
@@ -54782,7 +54778,7 @@
         },
         {
           "path": "src/browser-manager.ts",
-          "sha": "e86592de133f9445e61759132aba3f697cfea392"
+          "sha": "bee73deb0987aaafb927041fdc7b8029b12884ca"
         },
         {
           "path": "src/browser-skill-commands.ts",
@@ -55198,7 +55194,7 @@
         },
         {
           "path": "test/browser-manager-unit.test.ts",
-          "sha": "9b3308bec66dca808528c173ad4fc9910094225f"
+          "sha": "77ab4c0936224cddd4adaa679182dccf0d0aeafb"
         },
         {
           "path": "test/browser-skill-commands.test.ts",
@@ -55354,11 +55350,11 @@
         },
         {
           "path": "test/cookie-import-native-qualification.ts",
-          "sha": "ac776c8cdecaa70e2c2f3b4649f0d6624a55582f"
+          "sha": "7488cdf3d97a4b41a582c8f69341cf5d8e533ae0"
         },
         {
           "path": "test/cookie-import-native.test.ts",
-          "sha": "892b412707eb569aa1b257c47445e98e32363a24"
+          "sha": "31952141def38c3c8c57fd99d72fdb24debcaf63"
         },
         {
           "path": "test/cookie-import-node.test.ts",
@@ -55686,7 +55682,7 @@
         },
         {
           "path": "test/playwright-core-patch.test.ts",
-          "sha": "81746a2f381474bedac8a5dec04abd6bf2f6818f"
+          "sha": "510b3036f494ee0d620f7e2e279c2d5d467d5b62"
         },
         {
           "path": "test/poisoned-bundle-probe.test.ts",
@@ -56299,7 +56295,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "capy/skill/gstack",
-      "contentHash": "a8a2a02a",
+      "contentHash": "062273e1",
       "files": [
         {
           "path": "SKILL.md",
@@ -56319,7 +56315,7 @@
         },
         {
           "path": "scripts/install.sh",
-          "sha": "f4791d8f9ef6e0f67e0347b4e87d2b54e4d61364"
+          "sha": "9b0a16d520b60345c277b25277e3c26427aa7341"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/capy/skill/gstack"
@@ -56332,7 +56328,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "careful",
-      "contentHash": "97d63015",
+      "contentHash": "53531ad5",
       "files": [
         {
           "path": "SKILL.md",
@@ -56344,7 +56340,7 @@
         },
         {
           "path": "bin/check-careful.sh",
-          "sha": "71696e2107e0e88918ab884111420d1fc1f6af65"
+          "sha": "fc802086ffad8b51224cc17fd0e725e78d92bd21"
         },
         {
           "path": "bin/hook-extract.sh",
@@ -56361,23 +56357,23 @@
       "id": "garrytan/gstack@ci-audit",
       "trust": "trusted",
       "name": "ci-audit",
-      "description": "Audit GitHub Actions workflows, runner spend, cache reuse, concurrency, and VM defaults. Use for: ci audit, audit github actions, ci cost audit. (gstack)",
+      "description": "Audit GitHub Actions speed, critical path, runner spend, cache, concurrency, and VM defaults. Use for: ci audit, ci speed, why is ci slow. (gstack)",
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "ci-audit",
-      "contentHash": "b3a6b28c",
+      "contentHash": "468d4143",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "da3826c905f178df4178b746ad988d7b08e6d0fc"
+          "sha": "a330cae2461c52452d2d932e24aedb1c882d70b3"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "abbfc0324dc0aa621fee94a1650843eb7803531a"
+          "sha": "16eaa139688f2eef70a6e1f324298ca0dfd9574e"
         },
         {
           "path": "templates/ci-audit-pr.yml",
-          "sha": "2abc5404277addb47a7d8d93660b04cb51ce16bb"
+          "sha": "b1f336f841ba07da8e657c67e0c0c3cb160a1bea"
         },
         {
           "path": "templates/ci-audit-weekly.yml",
@@ -56790,15 +56786,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "design-taste",
-      "contentHash": "0a804e77",
+      "contentHash": "36d7aaf6",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "1fc5f535e3ac40dc2eaab97b14194c10b7ebdc6d"
+          "sha": "436000529ca5d2db90b40073dfc54c8b7b6f26a7"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "2a8e5702cd809c6889b979a3057dd84795c820f8"
+          "sha": "d1aff755c921cf53b64c2d9b8ee0bb4f44f2eaf6"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/design-taste"
@@ -56811,15 +56807,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "deslop-shared-libs",
-      "contentHash": "4d4667ff",
+      "contentHash": "49343c21",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "a5988668810021f95bf227e825e3f795d04a2bbd"
+          "sha": "1725d13c2989da5190da0429bc7adb3873e8a870"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "b87f791da63fc2298cf79bd686e56c93cf84e9ce"
+          "sha": "0294eb45a34fcccec14b3ff01919e4362c39e0ec"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/deslop-shared-libs"
@@ -56932,7 +56928,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "document-release",
-      "contentHash": "7e012ab0",
+      "contentHash": "3b8815f0",
       "files": [
         {
           "path": "SKILL.md",
@@ -56944,11 +56940,11 @@
         },
         {
           "path": "sections/audit-scope.md",
-          "sha": "18da0168c1a1c847f9549fbc4d56ed520d39d050"
+          "sha": "96f37aa02862d2f14f349f51cef50c18efdaef22"
         },
         {
           "path": "sections/audit-scope.md.tmpl",
-          "sha": "fb58ff26d4ffd58cd79d3af1c4e197969a068789"
+          "sha": "9e722c5a3741dfb83a2cde45885e586cc136a5f8"
         },
         {
           "path": "sections/manifest.json",
@@ -56960,11 +56956,11 @@
         },
         {
           "path": "sections/release-body.md",
-          "sha": "7a10da1a889d4862aa24f400610c558c422e30ce"
+          "sha": "8089146b5e431262d0aa79a79e333b97a5b9b916"
         },
         {
           "path": "sections/release-body.md.tmpl",
-          "sha": "b9e2f79a7069919b0c56f7b7a7ee478ca5c68dde"
+          "sha": "3a2a7282b2607eb185c27cc96bc602246058096d"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/document-release"
@@ -57578,7 +57574,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "make-pdf",
-      "contentHash": "022d5a82",
+      "contentHash": "3caea199",
       "files": [
         {
           "path": "SKILL.md",
@@ -57606,7 +57602,7 @@
         },
         {
           "path": "src/docx-images.ts",
-          "sha": "1df00b6d6ad36ac66169222f7089a7ddf1b507ff"
+          "sha": "c69ee1c9b65034b9438d4c5ffe6b87a7ba82d5af"
         },
         {
           "path": "src/html-to-docx.d.ts",
@@ -57626,7 +57622,7 @@
         },
         {
           "path": "src/orchestrator.ts",
-          "sha": "1e59852769f2ed290f4f2b7128ba66fa76070363"
+          "sha": "3dc6ca6c7afe19c19e9131bd92515beced9d747b"
         },
         {
           "path": "src/pdftotext.ts",
@@ -57678,7 +57674,7 @@
         },
         {
           "path": "test/docx-image-size.test.ts",
-          "sha": "41ac60a2fe96a5abf56954960eaa0f772aa2b9df"
+          "sha": "9a2e5835e716651e5c625cfa1064254cb5c46779"
         },
         {
           "path": "test/e2e/ci-prereqs.test.ts",
@@ -57880,7 +57876,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "office-hours",
-      "contentHash": "4cd24e09",
+      "contentHash": "f8996ecf",
       "files": [
         {
           "path": "SKILL.md",
@@ -57900,11 +57896,11 @@
         },
         {
           "path": "sections/design-and-handoff.md",
-          "sha": "9e1da58b9430e177d4badce4ff99950a33bc036f"
+          "sha": "3a77a59283626e5f21fdb09d585be875af045854"
         },
         {
           "path": "sections/design-and-handoff.md.tmpl",
-          "sha": "77464a9612ca06153a9f18967a4488defbb1c521"
+          "sha": "ed01897df576d64834aa100b3b4e719779d0e275"
         },
         {
           "path": "sections/landscape.md",
@@ -57948,11 +57944,11 @@
         },
         {
           "path": "sections/preflight.md",
-          "sha": "49c1edf48cb394e656669ca2ef9595689ab0762c"
+          "sha": "1aa0f316b08021f85d5f4e2dd2edbf442cbb15ca"
         },
         {
           "path": "sections/preflight.md.tmpl",
-          "sha": "6156cc52f99ce35230612fa5c4eb6110ca0ff58a"
+          "sha": "ee5c01786a38e74d6f4129cc8135d127052ec277"
         },
         {
           "path": "sections/premises.md",
@@ -58094,7 +58090,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "plan-ceo-review",
-      "contentHash": "377f8886",
+      "contentHash": "76284226",
       "files": [
         {
           "path": "SKILL.md",
@@ -58130,11 +58126,11 @@
         },
         {
           "path": "sections/review-sections.md",
-          "sha": "812d229233d6b88552e6d4af10ef4872738dd27a"
+          "sha": "f56b5aec4094b3adb16200b9fc827eedd6196e8e"
         },
         {
           "path": "sections/review-sections.md.tmpl",
-          "sha": "f2023cb6f296fee709733ebfd2081e0e712f473f"
+          "sha": "045cf2865bd6271a21e2990d4c45fd5c6c153854"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/plan-ceo-review"
@@ -58241,7 +58237,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "plan-eng-review",
-      "contentHash": "ec5ad14a",
+      "contentHash": "52b3bf60",
       "files": [
         {
           "path": "SKILL.md",
@@ -58269,11 +58265,11 @@
         },
         {
           "path": "sections/review-sections.md",
-          "sha": "f33a838860e11f70842de0d66ccaed43c42c7b8e"
+          "sha": "222bdc9a786fae46773345f95a77a7f2bcfce4f2"
         },
         {
           "path": "sections/review-sections.md.tmpl",
-          "sha": "4dfc8692ecde9a704a2d096a6e0804a6e4fed7e4"
+          "sha": "b1f1a62df766c714c4614d7e490f7c3bff734d83"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/plan-eng-review"
@@ -58589,15 +58585,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "review",
-      "contentHash": "cc872788",
+      "contentHash": "80af896c",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "e877b94485975d8c4793aec7599b147f9b0ddd1a"
+          "sha": "adb387d93bcd4a76f7dd178afe4285cf72548c67"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "2340aed1f2b238a62aa77d2366eb2db230efe657"
+          "sha": "8fad2476becd834044b7afbdab6f1acb20dacb74"
         },
         {
           "path": "TODOS-format.md",
@@ -58629,11 +58625,11 @@
         },
         {
           "path": "references/specialist-dispatch.md",
-          "sha": "c0ae36111e4e775aa6093e3e1396442312369ee0"
+          "sha": "32d91c8941ce8148c609e10b50f5c8370f6627e2"
         },
         {
           "path": "sections/edge-case-audit.md",
-          "sha": "7b39d7b416fabb2b02ff0c697ffb5808cdc2e745"
+          "sha": "c2f18f74044294930d8d77dac8338defc2fd4a6c"
         },
         {
           "path": "sections/edge-case-audit.md.tmpl",
@@ -58665,7 +58661,7 @@
         },
         {
           "path": "sections/review-army.md",
-          "sha": "9cb4cff7c6a569102ef2b93b80e9b923befab384"
+          "sha": "27ae399439156f3b9919b8ab755ebb46911b3378"
         },
         {
           "path": "sections/review-army.md.tmpl",
@@ -58986,15 +58982,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "test-audit",
-      "contentHash": "6ab370f0",
+      "contentHash": "a4b215da",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "efd1968b3c170fea66359a2ed652608f178f1ee6"
+          "sha": "48d6829e7f328a73f3eb75ca787dc8bd59755f3f"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "49ff927d468f2fa1a6e4ff5f5557b691fe9467d0"
+          "sha": "50d05b527e12fdba5a4cea31aed4fedff6bfcc11"
         },
         {
           "path": "sections/preamble.md",
