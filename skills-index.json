@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": 1796943251337,
+  "generatedAt": 1797002034986,
   "skills": [
     {
       "id": "anthropics/skills@academy-guide",
@@ -1664,12 +1664,8 @@
       "repo": "vercel-labs/agent-skills",
       "ref": "HEAD",
       "path": "skills/vercel-optimize",
-      "contentHash": "ff38ffb1",
+      "contentHash": "767f3a10",
       "files": [
-        {
-          "path": "AGENTS.md",
-          "sha": "224505b4ac6d0e2bc0c8a38d2a7ea39dbe5e9852"
-        },
         {
           "path": "CONTRIBUTING.md",
           "sha": "361b5bc5d526f2b0f553fe0ffdbd3075a62ce9fb"
@@ -1677,6 +1673,10 @@
         {
           "path": "README.md",
           "sha": "75d7327b416aaaef4b17ec3358b3b8376d40c7a0"
+        },
+        {
+          "path": "REFERENCE.md",
+          "sha": "224505b4ac6d0e2bc0c8a38d2a7ea39dbe5e9852"
         },
         {
           "path": "SKILL.md",
@@ -6200,15 +6200,15 @@
       "id": "huggingface/skills@hf-cli",
       "trust": "trusted",
       "name": "hf-cli",
-      "description": "Hugging Face Hub CLI (`hf`) for downloading, uploading, and managing models, datasets, spaces, buckets, repos, papers, jobs, and more on the Hugging Face Hub. Use when: handling authentication; managing local cache; managing Hugging Face Buckets; running or scheduling jobs on Hugging Face infrastructure; managing Hugging Face repos; discussions and pull requests; browsing models, datasets and spaces; reading, searching, or browsing academic papers; managing collections; querying datasets; configuring spaces; setting up webhooks; or deploying and managing HF Inference Endpoints. Make sure to use this skill whenever the user mentions 'hf', 'huggingface', 'Hugging Face', 'huggingface-cli', or 'hugging face cli', or wants to do anything related to the Hugging Face ecosystem and to AI and ML in general. Also use for cloud storage needs like training checkpoints, data pipelines, or agent traces. Use even if the user doesn't explicitly ask for a CLI command. Replaces the deprecated `huggingface-cli`.",
+      "description": "Requires a terminal. Hugging Face Hub CLI (`hf`): download, upload and manage models, datasets, Spaces, buckets, repos, Jobs, papers, collections, discussions, webhooks and Inference Endpoints. Use whenever the user mentions hf, Hugging Face or huggingface-cli, or needs Hub storage or compute for checkpoints, data, agent traces, training or inference. Do not use without a terminal, or for Python code that only uses Hugging Face libraries without a Hub action.",
       "repo": "huggingface/skills",
       "ref": "HEAD",
       "path": "skills/hf-cli",
-      "contentHash": "eb63e19f",
+      "contentHash": "8c771a9c",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "d709ccd80b6c30bead1d7829911160b2c2908a91"
+          "sha": "b27e22f17cf2a8dcfa76f66035ac3f446943977b"
         }
       ],
       "webUrl": "https://github.com/huggingface/skills/tree/HEAD/skills/hf-cli"
@@ -54888,7 +54888,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "browse",
-      "contentHash": "311a7635",
+      "contentHash": "380e5be4",
       "files": [
         {
           "path": "PLAN-snapshot-dropdown-interactive.md",
@@ -55160,7 +55160,7 @@
         },
         {
           "path": "src/read-commands.ts",
-          "sha": "a7a89e5bec2fc65233437e76c568cc46899fa7bd"
+          "sha": "a01388dbfa1d965b8651a88553a3354dea8b0216"
         },
         {
           "path": "src/routes/activity.ts",
@@ -55360,7 +55360,7 @@
         },
         {
           "path": "test/browse-eval-wrapping.test.ts",
-          "sha": "9da99dff6172342b3c104b024efce105f920c42e"
+          "sha": "e48b9f4f6c966d052b0255be93a274d5d4fdfd26"
         },
         {
           "path": "test/browser-manager-custom-chromium.test.ts",
@@ -55488,7 +55488,7 @@
         },
         {
           "path": "test/commands.test.ts",
-          "sha": "19ac9a730c4e11e5f29d4da02bb0a4e47b18b136"
+          "sha": "f0fa7e5094a4919d5bc27e1786289dd9a558151c"
         },
         {
           "path": "test/compare-board.test.ts",
