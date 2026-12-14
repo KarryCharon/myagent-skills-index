@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": 1797198360411,
+  "generatedAt": 1797257811164,
   "skills": [
     {
       "id": "anthropics/skills@academy-guide",
@@ -56541,11 +56541,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "capy/skill/gstack",
-      "contentHash": "5d6394eb",
+      "contentHash": "bedd4d4e",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "46ceb75301e930fe6fdc7a83f872bf2c35fe37c0"
+          "sha": "b6ddb2aef699167177120ecc1456529473219f08"
         },
         {
           "path": "captain.md",
@@ -58835,7 +58835,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "review",
-      "contentHash": "c99ea2f2",
+      "contentHash": "6bdb811d",
       "files": [
         {
           "path": "SKILL.md",
@@ -58946,6 +58946,10 @@
           "sha": "612aa285d69a3c73da37e766a8da6de489c41a6d"
         },
         {
+          "path": "specialists/reliability.md",
+          "sha": "0b29231466fcd277a33033666f8b1f64ec9aa3f2"
+        },
+        {
           "path": "specialists/security.md",
           "sha": "c3824766a8746fcd50d3eb0aff0d0848cb89dfaf"
         },
@@ -58960,6 +58964,10 @@
         {
           "path": "specialists/targeted.md",
           "sha": "3fe247af257e310e381aa4ccd0847fdeb5acd66f"
+        },
+        {
+          "path": "specialists/testing-reliability.md",
+          "sha": "edd5560528eac270d0d7e48d4575aa28a9645561"
         },
         {
           "path": "specialists/testing.md",
