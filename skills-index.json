@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": 1797410367933,
+  "generatedAt": 1797455293062,
   "skills": [
     {
       "id": "anthropics/skills@academy-guide",
@@ -56735,7 +56735,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "capy/skill/gstack",
-      "contentHash": "1816acc4",
+      "contentHash": "2647fc37",
       "files": [
         {
           "path": "SKILL.md",
@@ -56747,7 +56747,7 @@
         },
         {
           "path": "factory.md",
-          "sha": "85f202fbb7b46a8ecb31ab2ee250022670208c2b"
+          "sha": "81ccbf956b14cf5d0560ed3fedad9e544346d70d"
         },
         {
           "path": "lane-card.md",
@@ -59203,7 +59203,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "runaway-stopper",
-      "contentHash": "6c62a344",
+      "contentHash": "30682337",
       "files": [
         {
           "path": "SKILL.md",
@@ -59219,7 +59219,7 @@
         },
         {
           "path": "templates/successor-brief.md",
-          "sha": "24bd7d79df0bd416c39ccf5ec3234d199c1afccb"
+          "sha": "5c8c01f50e8494505f51dc10f0bdec886e5df7b7"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/runaway-stopper"
