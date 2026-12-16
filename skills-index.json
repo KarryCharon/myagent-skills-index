@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": 1797343259628,
+  "generatedAt": 1797410367933,
   "skills": [
     {
       "id": "anthropics/skills@academy-guide",
@@ -12584,7 +12584,7 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "plugins/nvidia-skills/skills/nvidia-skill-finder",
-      "contentHash": "72f7db77",
+      "contentHash": "e7b8237f",
       "files": [
         {
           "path": "BENCHMARK.md",
@@ -12592,7 +12592,7 @@
         },
         {
           "path": "SKILL.md",
-          "sha": "3083c8e594708e0b1057cf1d45e3fab315bbe2c6"
+          "sha": "4ef04053d5e93d9672dd1572d99824fbbc22f573"
         },
         {
           "path": "agents/openai.yaml",
@@ -12604,11 +12604,15 @@
         },
         {
           "path": "references/hermes-catalog.md",
-          "sha": "30eb8026f598ce9d53bf88e7fde8dad818195bc3"
+          "sha": "f595810b2be1e204e0cdefb25666d7b1cab78826"
         },
         {
           "path": "references/taxonomy-routing.md",
           "sha": "aea64d6fee36bb8f2a84695fe6805c5c24601245"
+        },
+        {
+          "path": "scripts/search_catalog.py",
+          "sha": "e96bb1cb8c6061f345e4b4b313f4287b6985c929"
         },
         {
           "path": "skill-card.md",
@@ -12616,7 +12620,7 @@
         },
         {
           "path": "skill.oms.sig",
-          "sha": "4a6e12ff343516a001454c9e1cb77fbcb397683d"
+          "sha": "c223781175009d62193bcc8c2040953505fd4d00"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-skills/skills/nvidia-skill-finder"
@@ -23759,19 +23763,19 @@
       "id": "NVIDIA/skills@dicom-series-to-volume",
       "trust": "trusted",
       "name": "dicom-series-to-volume",
-      "description": "Used for converting one CT DICOM series folder to a HU NIfTI volume with affine evidence. Not for multi-frame DICOM or clinical use.",
+      "description": "Used for DICOM to NIfTI conversion with a JSON geometry and header report, synthetic CT fixture generation, or affine orientation tests. Engineering verification only.",
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/dicom-series-to-volume",
-      "contentHash": "7573eb12",
+      "contentHash": "de99100a",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "a189a45ae59bbf11f3120964d10329fdcdc3cd74"
+          "sha": "1cb7671350878c6a8b7e970770f1b5ee878bfb90"
         },
         {
           "path": "SKILL.md",
-          "sha": "a2c6e84cfd5b64138b2057b5073f3d00cb7b52ce"
+          "sha": "14680c962a1d3d30932cf7f889b7afe618d530b5"
         },
         {
           "path": "evals/evals.json",
@@ -23783,19 +23787,19 @@
         },
         {
           "path": "scripts/series_to_volume.py",
-          "sha": "10efe50b1e4645da60a52d4ceca65519a5b837ff"
+          "sha": "c36d3f800e71b246f8fdb89d77657c7db0c56cd5"
         },
         {
           "path": "skill-card.md",
-          "sha": "de9377099a3060caa2cbd7459817998d428d608a"
+          "sha": "b2440cd0b12de87a63ba5f2ce032a97bb5ff58b9"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "73379de4e92e23129307e2b73d12e478e6fd122f"
+          "sha": "d4d90ed39fa78cf3dbb44aaa4939143c3b75549a"
         },
         {
           "path": "skill_manifest.yaml",
-          "sha": "d27f71404092fb2b2ba215552dfcd35dfc56f532"
+          "sha": "266acb8d5980e6e0d49cb7a6393e82a3c7cf96dc"
         },
         {
           "path": "tests/test_orientation_regression.py",
@@ -29750,11 +29754,11 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/i4h-workflow-scene-edit",
-      "contentHash": "d84635a0",
+      "contentHash": "906145af",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "5492e50de04eca208bdbbdab0edbe39bca13e820"
+          "sha": "738bc1a533b619b7fc3c3ee44edb48beaa791b02"
         },
         {
           "path": "SKILL.md",
@@ -29766,7 +29770,7 @@
         },
         {
           "path": "references/existing-scene-assets.md",
-          "sha": "4e84c3c63f7021dc3282799841731aff546768e2"
+          "sha": "f199435a9c719bbf54527b2d9e239400eb7bc49f"
         },
         {
           "path": "references/g1-reach-and-contact.md",
@@ -29782,11 +29786,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "bd934d2cc7590a79edfa3eb7e2aa114525b18f69"
+          "sha": "a4f29d4a3a696de1432da0bde915f8d9440cdd96"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "f6203f7fd4bb5ce258e2cc748b505b74a1cb9a41"
+          "sha": "fdc8fba92f4ae55d52654b86045ef478329c3782"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/i4h-workflow-scene-edit",
@@ -29800,27 +29804,27 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/i4h-workflow-setup",
-      "contentHash": "d5b8336b",
+      "contentHash": "af0b924c",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "26c8aa1469c4ec03c0f093319bd7661da0ee049a"
+          "sha": "078735ab316ca85e603a61113708ba065ccba06b"
         },
         {
           "path": "SKILL.md",
-          "sha": "9b648e6cad244df9db1a48e7594db0c722d22969"
+          "sha": "4408a99978611f23ebd6ec18a1e3be3baf07b557"
         },
         {
           "path": "evals/evals.json",
-          "sha": "b5219d51555e2013a2fecfcf2b4d9c2593956ae3"
+          "sha": "d6066dffec0338b5755515489dd7a24981db8cbf"
         },
         {
           "path": "skill-card.md",
-          "sha": "0163ec9c8c1c325602e183de9ee5c0a0c5c01f37"
+          "sha": "9a50d7fe32007602577a81e71b1166134a1871a9"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "f33f47505bf2cba96c362540e8219ed9c65e0526"
+          "sha": "23bcee310829a6a9eb8f40a1418ef1963d1433f9"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/i4h-workflow-setup",
@@ -29876,27 +29880,27 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/i4h-workflow-validate",
-      "contentHash": "8fa1e83f",
+      "contentHash": "06ffb5e9",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "16a38dad42797d69f82187828f13971f8fea1754"
+          "sha": "ab57d916291f1c3549c0717cbee8228656b8b162"
         },
         {
           "path": "SKILL.md",
-          "sha": "73379f3b4893be0a98c4d00554d0b704b4bcc2dc"
+          "sha": "50cd1da6f892a2ee5c166b951ab8d1e682744f75"
         },
         {
           "path": "evals/evals.json",
-          "sha": "d0af56ea6b57aee5880d9244327bfff7b2f32b5c"
+          "sha": "fce9acfc05217accae2cd5480864148d97d12bc9"
         },
         {
           "path": "skill-card.md",
-          "sha": "388b87eb92ab18f23ba76d4682e7c3546fbf107b"
+          "sha": "0bdc5e93cd895c6f549148e9de82616376a3745a"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "5b64a9c69df3e6187134206f6c0089938cf56773"
+          "sha": "f705fb82bcf4a41c34536b0b9d3aed60ff36c08f"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/i4h-workflow-validate",
@@ -29910,15 +29914,15 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/i4h-workflow",
-      "contentHash": "be3fcc5b",
+      "contentHash": "1c824f75",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "8bf9138bf2a5d3522d256b42ac8adca55f4ef2b1"
+          "sha": "ce542faad23f378a2e3a6d4052b3b17cdc91e7ba"
         },
         {
           "path": "SKILL.md",
-          "sha": "629ec11a0232fc865f701efc9693ab6adbfb88a4"
+          "sha": "e511d9f7b3f5b89ac3224eecc5c7a8bf3fad2f5e"
         },
         {
           "path": "evals/evals.json",
@@ -29926,15 +29930,15 @@
         },
         {
           "path": "references/repo-map.md",
-          "sha": "93fd425cbbac5b84994a48749ffec4d6228b4cd7"
+          "sha": "3d857794871d018316a5757165d234ab352020df"
         },
         {
           "path": "skill-card.md",
-          "sha": "b96948b2208686a56f39cf6b310364c270ccc325"
+          "sha": "7755d8598ca0c6bd6fdcca7dfeb94bc29f0d7df1"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "c1090403403bb752210e501fc7ae1dace097c5ef"
+          "sha": "aabf6ada275779aec5cc4e6cb3029a728136bd0a"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/i4h-workflow",
@@ -35745,35 +35749,43 @@
       "id": "NVIDIA/skills@newton-usage",
       "trust": "trusted",
       "name": "newton-usage",
-      "description": "Set up, build, or debug physics simulations with the Newton Python package. Use when installing Newton, choosing simulation components, finding examples, or diagnosing simulation and runtime problems.",
+      "description": "Install or use the released Newton Python package to find examples, build physics simulations, choose solvers, or diagnose failures.",
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/newton-usage",
-      "contentHash": "090cfe94",
+      "contentHash": "6d00cc02",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "bf993c8cd0610540aff6f8279612c8846d998e25"
+          "sha": "d16a52da09147ae6cd2356b695e387dae838754d"
         },
         {
           "path": "SKILL.md",
-          "sha": "fdced49fc96b2d6a14008a19a8118c7d96de82f6"
+          "sha": "8b618e4e9a76a5ba988b1b8df6c5ad58f1b7c283"
         },
         {
           "path": "evals/EVAL.md",
-          "sha": "7e1a358fdd39f63d309b7f9f56c6b0de8fb8d512"
+          "sha": "927eb9c87510c6fa5e6a594f133e31b9177ebc7c"
+        },
+        {
+          "path": "evals/check_sphere_drop.py",
+          "sha": "7dd1a5229ed25c1ec1be7be5cfb369e7f576d886"
         },
         {
           "path": "evals/evals.json",
-          "sha": "029ab9cb13757d5b628039565faab4260f396786"
+          "sha": "3c4e193772793182df546f6fa3c74c0639cc5793"
+        },
+        {
+          "path": "references/environment.md",
+          "sha": "d71277e7fceb1d1cc8b68eab8189c4b77a1dd9b6"
         },
         {
           "path": "skill-card.md",
-          "sha": "170f5ca1d25d3424c0a26f53bd8fa502ef9b3c83"
+          "sha": "a0fc88959ef0203ce3d9de0f7baa1abde7cae5e1"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "8660b309150a79d5c604e92d255dbc7c06899765"
+          "sha": "5a30420ebc2e528719be42040132ad617f505d27"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/newton-usage"
@@ -44075,39 +44087,43 @@
       "id": "NVIDIA/skills@rtx-remix-modding",
       "trust": "trusted",
       "name": "rtx-remix-modding",
-      "description": "Mod or remaster a game with RTX Remix - open and edit projects, swap textures and models. Connect to the Remix Toolkit App via MCP. Not for non-Remix game interaction.",
+      "description": "Mod or remaster a game with the RTX Remix Toolkit - open and edit projects, swap textures and models, change materials, tag prims, edit lights, move objects, show objects in the viewport. Connect to the Remix Toolkit App via MCP. Not for game interaction.",
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/rtx-remix-modding",
-      "contentHash": "3bb2f408",
+      "contentHash": "53db9062",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "a4db8ba2bf4a06190cff5510413b7366196ac2ba"
+          "sha": "f0dee7ba291036aec48e2d6e6cdcef345aa37320"
         },
         {
           "path": "SKILL.md",
-          "sha": "4f683ce3a29fa50eff922dd9142558f7e83604d5"
+          "sha": "7c4ddcc286b7ade45da0a5f60a630b7dffe44cbf"
         },
         {
           "path": "evals/EVAL.md",
-          "sha": "53aab48f276f55b6edb5bbc49f96cebcd909e669"
+          "sha": "5d85a485c309e45f71b6acbe14cdf504e7f7333f"
         },
         {
           "path": "evals/evals.json",
-          "sha": "ca36c3db128083320110aa09801587b326b9a327"
+          "sha": "e11883184130783f8c97eba977b47c4d46065e9a"
+        },
+        {
+          "path": "references/code-mode.md",
+          "sha": "e128ea9a627ee78aae0ef91b7e79f649107fe809"
         },
         {
           "path": "references/tool-mode.md",
-          "sha": "41c7968d705538a47973d351eccf4508d015452e"
+          "sha": "33cb34663155e379e8eccef2aadf6a0ea2fa5c0c"
         },
         {
           "path": "skill-card.md",
-          "sha": "f71608c156e858bcac894fb863aef6e87ebc5136"
+          "sha": "cc59c097de498860dfc4e4fc4c60b06c1cfeab18"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "c41d8c80ef45dc9fe468a8107aee09e25a3f9776"
+          "sha": "23466f972618c83267cb991229849c69257d69e5"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/rtx-remix-modding"
@@ -54863,7 +54879,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "autoplan",
-      "contentHash": "b3d3b46b",
+      "contentHash": "a4425e9c",
       "files": [
         {
           "path": "DRIVER.md",
@@ -54895,7 +54911,7 @@
         },
         {
           "path": "bin/owned-read.ts",
-          "sha": "7764951dff86e4374f7500dc4c672a1db270ce05"
+          "sha": "f25d9cdf3aa40ca22ae7e9d21b30e933ebdd8576"
         },
         {
           "path": "bin/phase-publication-hook",
@@ -55062,7 +55078,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "browse",
-      "contentHash": "d60b4a22",
+      "contentHash": "5b11900e",
       "files": [
         {
           "path": "PLAN-snapshot-dropdown-interactive.md",
@@ -55186,7 +55202,7 @@
         },
         {
           "path": "src/cli.ts",
-          "sha": "cd6042d36a7bac5b7f79a7d29d5a5b0dae29ea63"
+          "sha": "676e1a31d39bc007fbcbc2513453dfc99853597c"
         },
         {
           "path": "src/cloud-sync.ts",
@@ -55298,7 +55314,7 @@
         },
         {
           "path": "src/meta-commands.ts",
-          "sha": "2308948134b12b45deb79a6e7ecc7d20717c5b04"
+          "sha": "c8d0fa449d871ad347e983c16c1e37229865dd91"
         },
         {
           "path": "src/network-capture.ts",
@@ -55803,6 +55819,10 @@
         {
           "path": "test/data-platform.test.ts",
           "sha": "7dc0f5844c041307e67b5c66028ee95029a30947"
+        },
+        {
+          "path": "test/disconnect-clean-shutdown.test.ts",
+          "sha": "463089ae4e18a77f810d0f2ef046df490fb57e2c"
         },
         {
           "path": "test/domain-skills-e2e.test.ts",
@@ -58980,11 +59000,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "qm/sandbox/skills/gstack-review",
-      "contentHash": "a6b94806",
+      "contentHash": "9bc193d4",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "914357230203ee5c3072516f50e301a7ac47687d"
+          "sha": "cd36668e07621e4d48ad9df5254c825e7a3cf7ab"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/qm/sandbox/skills/gstack-review"
@@ -59034,15 +59054,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "review",
-      "contentHash": "30cddf67",
+      "contentHash": "d8c2fbf3",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "65609c02fa08ffc0b854d8c12232923cd41e1eb3"
+          "sha": "629655f89ee4afe5074f5bd0913ac9683b4d45f9"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "a5bc82772714591a44164f90cfc5153fed6dff8d"
+          "sha": "6ad3d334c92af3143ebccdf8747495d3b7489e4f"
         },
         {
           "path": "TODOS-format.md",
@@ -59066,7 +59086,7 @@
         },
         {
           "path": "references/blocker-gate.md",
-          "sha": "da904c61642ac0d60c996bf1841dbb827eecd192"
+          "sha": "ea75c4b93dbed0ea731bf873d665be9763eabcec"
         },
         {
           "path": "references/secondary-flows.md",
@@ -59086,15 +59106,15 @@
         },
         {
           "path": "sections/full-workflow.md",
-          "sha": "5db01666864215c315571742c90d6176fd82ece5"
+          "sha": "790a14b696c9c1478a946686786eab684eb1c793"
         },
         {
           "path": "sections/full-workflow.md.tmpl",
-          "sha": "5f068f3fd2fa6c1fa0d5ba05fcebd2a287d5e185"
+          "sha": "7b6ce39cd015f140ea87b0be85dcac578cdf76fe"
         },
         {
           "path": "sections/manifest.json",
-          "sha": "2cd6b96340a95f083a4292fb99e802df682de57c"
+          "sha": "01ab4a208969aff322a13107d8cc664bc77baa07"
         },
         {
           "path": "sections/plan-completion.md",
