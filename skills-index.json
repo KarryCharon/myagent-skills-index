@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": 1797487150131,
+  "generatedAt": 1797513209161,
   "skills": [
     {
       "id": "anthropics/skills@academy-guide",
@@ -6204,11 +6204,11 @@
       "repo": "huggingface/skills",
       "ref": "HEAD",
       "path": "skills/hf-cli",
-      "contentHash": "8c771a9c",
+      "contentHash": "b62e91be",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "b27e22f17cf2a8dcfa76f66035ac3f446943977b"
+          "sha": "7082a7dff3cc389078970bb8df77a8e91799b9d0"
         }
       ],
       "webUrl": "https://github.com/huggingface/skills/tree/HEAD/skills/hf-cli"
@@ -54879,23 +54879,23 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "autoplan",
-      "contentHash": "c012a69a",
+      "contentHash": "e70c2691",
       "files": [
         {
           "path": "DRIVER.md",
-          "sha": "dd033ef8f00b96eb7016bff9ff453448fe09a982"
+          "sha": "c6c7d8830eb813bb8d47a182b83105e4eac483e2"
         },
         {
           "path": "DRIVER.md.tmpl",
-          "sha": "47928660829a78680a4d1589a4b81f8b2d89ad8a"
+          "sha": "9ba163246a503e3e7939855fc1a42411cfabf839"
         },
         {
           "path": "SKILL.md",
-          "sha": "2fb82e181f6da18b36a203ce02cfea0391bb3b83"
+          "sha": "e03088a29271583f318b38c75628f599352c0997"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "ebd391819633aa647593b6c1bfc3fd3708295463"
+          "sha": "5ae2eefb8ed3aefeb1b45ddc50a29b4929026e86"
         },
         {
           "path": "bin/guard-journal.ts",
@@ -54963,11 +54963,11 @@
         },
         {
           "path": "sections/gate-and-completion.md",
-          "sha": "84b98fe618da5a2acdfd7fc05decaac60c9c7a9d"
+          "sha": "6db9e99d0d14540c6922258b089494420909c26a"
         },
         {
           "path": "sections/gate-and-completion.md.tmpl",
-          "sha": "329a92a7c9c0ba1d251a4587835ef27c6712f6a0"
+          "sha": "6b6e52e6f23ad1b4df703a1d3b282c000e8c78a7"
         },
         {
           "path": "sections/intake-and-preflight.md",
@@ -56874,6 +56874,27 @@
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/codex"
+    },
+    {
+      "id": "garrytan/gstack@complexity-killer",
+      "trust": "trusted",
+      "name": "complexity-killer",
+      "description": "Rank safe simplifications across CI, hooks, rules, and docs: cost, harm,\nsafe cut, and rollback. Read-only. (gstack)",
+      "repo": "garrytan/gstack",
+      "ref": "HEAD",
+      "path": "complexity-killer",
+      "contentHash": "4af9db2a",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha": "da9a61edcf0409939a05c9985030de5f93c93c48"
+        },
+        {
+          "path": "SKILL.md.tmpl",
+          "sha": "96de645421bce35f9f91861d61e30384944278b7"
+        }
+      ],
+      "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/complexity-killer"
     },
     {
       "id": "garrytan/gstack@context-restore",
