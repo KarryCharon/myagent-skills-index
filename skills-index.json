@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": 1797571775431,
+  "generatedAt": 1797631528017,
   "skills": [
     {
       "id": "anthropics/skills@academy-guide",
@@ -44078,39 +44078,39 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/rtx-remix-modding",
-      "contentHash": "951d7537",
+      "contentHash": "ea450ed9",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "2e273825e60d6e7c3c76e269c81976741c6e4e72"
+          "sha": "4eff45bd318e8dd53cd7e1f54e6d85587e71fcfd"
         },
         {
           "path": "SKILL.md",
-          "sha": "3ba550a31830bc1f7c86d953d2b61afc283d651e"
+          "sha": "bc7e8a8ae3a04db95b132faca0d04d87fa02256f"
         },
         {
           "path": "evals/EVAL.md",
-          "sha": "5d85a485c309e45f71b6acbe14cdf504e7f7333f"
+          "sha": "7ac2e9eb206c465e988502b0b3949eb67dd3477f"
         },
         {
           "path": "evals/evals.json",
-          "sha": "e11883184130783f8c97eba977b47c4d46065e9a"
+          "sha": "0cf06f2a510941302f585fa0c56b22975cfe81f5"
         },
         {
           "path": "references/code-mode.md",
-          "sha": "29237deb2c3d5e6099e734287eae9dd07b151b77"
+          "sha": "5fec2d3ec6186aa700af5476fb195d209effd41b"
         },
         {
           "path": "references/tool-mode.md",
-          "sha": "f7485afa5427307fb58d061c465b19d37261dc54"
+          "sha": "1fe9c1f8ce8bb6adfdf3f7c696fe7ad5076ba1fc"
         },
         {
           "path": "skill-card.md",
-          "sha": "7eb2cb3f55fe4f8008b6d5a4f27509a56002b2ac"
+          "sha": "a32c4f826539499469f663c90a01d6255ab57210"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "4d41537bae2784f1741995c3a74254ff282db10f"
+          "sha": "89b1325f4af1c5b955960a2993731a811aed3f87"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/rtx-remix-modding"
