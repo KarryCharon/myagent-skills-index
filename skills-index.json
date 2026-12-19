@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": 1797657531346,
+  "generatedAt": 1797715468198,
   "skills": [
     {
       "id": "anthropics/skills@academy-guide",
@@ -57367,23 +57367,23 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "careful",
-      "contentHash": "12b88f35",
+      "contentHash": "f00c47cd",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "634d0303183896024f2addb3b0e3b59c280806e4"
+          "sha": "167bde371c003d022f6bc53de687e5af0094d7a8"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "b9e8c84e63ef695636e3adfe09eff32167810aee"
+          "sha": "4da8cb6ae5039d4b85aad343fc2449fcfe6b1305"
         },
         {
           "path": "bin/check-careful.sh",
-          "sha": "fc802086ffad8b51224cc17fd0e725e78d92bd21"
+          "sha": "03d0494c4bec161f286806c5543bcf6975bdd433"
         },
         {
           "path": "bin/hook-extract.sh",
-          "sha": "8ccaae5a2a942dae5e787037c20ee8bd553f2011"
+          "sha": "87c1df085ace31573702de4d4bb3c834991ed0d4"
         },
         {
           "path": "bin/mask-commit-message.awk",
@@ -58058,19 +58058,19 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "freeze",
-      "contentHash": "e2c905ae",
+      "contentHash": "fef74e17",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "da4b5100801234079968c374efa53d8b7f21f4e6"
+          "sha": "863a883bbcb06f98a796ed820fa3b783f49742a5"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "6f2f9847e78b48e798a94d018e6a98defc672db9"
+          "sha": "1d60af4091353462add892ec1fd119eb51363012"
         },
         {
           "path": "bin/check-freeze.sh",
-          "sha": "b26f43b6aac5d7c65978ed5c372c3d140e9987b1"
+          "sha": "3222ac7343fe86121c7f08674cdc277f2e63ad79"
         },
         {
           "path": "bin/freeze-state.sh",
@@ -58172,15 +58172,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "guard",
-      "contentHash": "b0c2c64d",
+      "contentHash": "44175eb3",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "a6c1230e297f4e5175d66d8aa70ee383b4923d79"
+          "sha": "35d1c13cbc428b333299f437ac37fd730d6a581f"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "4bb6184292620f5128ea12c923445cc84870d6e1"
+          "sha": "2385a8051af8499896ef13c082065a2c0884fef0"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/guard"
@@ -58965,7 +58965,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "office-hours",
-      "contentHash": "91459b3a",
+      "contentHash": "c1d24635",
       "files": [
         {
           "path": "SKILL.md",
@@ -58985,11 +58985,11 @@
         },
         {
           "path": "sections/design-and-handoff.md",
-          "sha": "add611285af88d8c7a652ca78d12362e6f0e9745"
+          "sha": "9e98570639d080c2efb3fb1395887a2999a1660c"
         },
         {
           "path": "sections/design-and-handoff.md.tmpl",
-          "sha": "67cc737997cc4140b6e2b4fc6cedb936a899afa6"
+          "sha": "aac6385aa8c463b8b38848ee7aa9a02955d57a17"
         },
         {
           "path": "sections/landscape.md",
@@ -60179,15 +60179,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "unfreeze",
-      "contentHash": "5f63d930",
+      "contentHash": "02f23297",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "5c86cd3aa1b3c962560424a444bfce88713d406c"
+          "sha": "6b174cb86e57e0f2a58b7d15f485ddd666e46d61"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "1e08fc7b58ce43a3f4f66e3e22b436ad34e54602"
+          "sha": "e3404955a5be433255d69a089b6ff09700351fff"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/unfreeze"
