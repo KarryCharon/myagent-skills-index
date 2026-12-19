@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": 1797631528017,
+  "generatedAt": 1797657531346,
   "skills": [
     {
       "id": "anthropics/skills@academy-guide",
@@ -19010,6 +19010,618 @@
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/accelerated-computing-cugraph"
+    },
+    {
+      "id": "NVIDIA/skills@ai4m-afx-sdk-dev",
+      "trust": "trusted",
+      "name": "ai4m-afx-sdk-dev",
+      "description": "Use for NVIDIA Audio Effects (AFX) C/C++ integration, code review or fixes: NvAFX_* lifecycle, buffers, streams and sample I/O.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "skills/ai4m-afx-sdk-dev",
+      "contentHash": "96c447e5",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "a2bf84e496a57363e044fed75af74e937863705d"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "b654696ea1bb8d4b808528730b5b50a019797fdf"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "fafcb27461fd78ac6d63b738e5fa8299cceb875e"
+        },
+        {
+          "path": "references/effect-selection.md",
+          "sha": "7f654318a10ff425f99f254c20e7babd4ea73eed"
+        },
+        {
+          "path": "references/platform-and-audio.md",
+          "sha": "7504f085d9f147f8a9d02ff9eb3dd7637657c2ae"
+        },
+        {
+          "path": "references/public-api-lifecycle.md",
+          "sha": "04e3d6ab97d760dfcab66196c4dbfaa394830cf8"
+        },
+        {
+          "path": "references/release-evidence-checklist.md",
+          "sha": "0e4ece8c3e59a448e82498179a73c243226ed8a0"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "f01c85e8267428b8df99cb00fb82ea7c8bf93775"
+        },
+        {
+          "path": "skill.oms.sig",
+          "sha": "9665567cfc4a27f89adc1bc7b6752d3a4ad2ae4f"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/ai4m-afx-sdk-dev",
+      "version": "3.1.0"
+    },
+    {
+      "id": "NVIDIA/skills@ai4m-afx-sdk-run",
+      "trust": "trusted",
+      "name": "ai4m-afx-sdk-run",
+      "description": "Use for NVIDIA Audio Effects (AFX) WAV sample runs, effect or chain selection, and Windows or Linux sample configuration.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "skills/ai4m-afx-sdk-run",
+      "contentHash": "8c92c2d5",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "f4268ec558fc3af00c45ebcc8f6ed3070a75d1b2"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "e9c62ed5e67dec72f22b0f37167a21783b0553ae"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "569792b9b9808f52d17f70b3a5d72938ba63f94b"
+        },
+        {
+          "path": "references/effect-selection.md",
+          "sha": "58ecfa433f1c951caca13d5f80b374a53e7e0a37"
+        },
+        {
+          "path": "references/performance-and-deployment.md",
+          "sha": "7a6a5eb821c0ba5a0197d6b765ca3370aafb026b"
+        },
+        {
+          "path": "references/platform-and-audio.md",
+          "sha": "f2ce1c052fcf4ac8409151e27e1f0c1885baf7bc"
+        },
+        {
+          "path": "references/release-evidence-checklist.md",
+          "sha": "ba1ee3fb14b57ee2a8ff13f42059d64b2a707946"
+        },
+        {
+          "path": "references/run-record.md",
+          "sha": "ab562071996cbf9446b1b1d61c651460c2c5d11a"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "95ff26ff61222140e6c410b999832b3b3f29325f"
+        },
+        {
+          "path": "skill.oms.sig",
+          "sha": "4c2c0b556ffa71ebddbe26c36a52b661906262e5"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/ai4m-afx-sdk-run",
+      "version": "3.1.0"
+    },
+    {
+      "id": "NVIDIA/skills@ai4m-afx-sdk-setup",
+      "trust": "trusted",
+      "name": "ai4m-afx-sdk-setup",
+      "description": "Use to set up NVIDIA Audio Effects (AFX) Core, features, models and samples, build a sample, or stage an offline bundle.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "skills/ai4m-afx-sdk-setup",
+      "contentHash": "8060b513",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "16ff1d727970d542b865c7a1299e5845b8d2b801"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "9489f5f51ae7d4b6ce9af18e66fac7f37759a92f"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "e3bb4a7185c04f26586f23a7687a6d88c268571e"
+        },
+        {
+          "path": "references/acquisition-and-environment.md",
+          "sha": "2893900de3560baf34382d3a0d9330fc276f3bfa"
+        },
+        {
+          "path": "references/checkpoint-contract.md",
+          "sha": "33492d557ef4b1f0d16df7754a26986df7137007"
+        },
+        {
+          "path": "references/effect-selection.md",
+          "sha": "709832fa5a182e4b59aed4d96bd9554bfface420"
+        },
+        {
+          "path": "references/release-evidence-checklist.md",
+          "sha": "e0c1d4fc1dfdf9868568c1ba33bf8fa7b4128fe3"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "ae00f6c2e6cff58275a151bb5e61ba0f258aaffb"
+        },
+        {
+          "path": "skill.oms.sig",
+          "sha": "c99022e3d5aa0d997e5fa1dd0f30af4d4b9bb49f"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/ai4m-afx-sdk-setup",
+      "version": "3.1.0"
+    },
+    {
+      "id": "NVIDIA/skills@ai4m-afx-sdk-troubleshoot",
+      "trust": "trusted",
+      "name": "ai4m-afx-sdk-troubleshoot",
+      "description": "Use to diagnose NVIDIA AFX setup, loader, API, audio and performance failures; chat-only hypotheses, user-run checks and retry/verification plans.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "skills/ai4m-afx-sdk-troubleshoot",
+      "contentHash": "f8df84f5",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "c69fa9a94a0f26abdc1f55095e86f093409d2eff"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "dd749c39a46cd823a352a8edac89fd010d701457"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "cf1eaad158ccc5e93644f6a3004eaef8069248d7"
+        },
+        {
+          "path": "references/acquisition-and-environment.md",
+          "sha": "a72c3e7a9dc8ddbc755f4b70a215c17104ac3fea"
+        },
+        {
+          "path": "references/effect-selection.md",
+          "sha": "7f654318a10ff425f99f254c20e7babd4ea73eed"
+        },
+        {
+          "path": "references/handoff-contract.md",
+          "sha": "a3383f4773f9ff8913918be19b9c961b93c43f4f"
+        },
+        {
+          "path": "references/platform-and-audio.md",
+          "sha": "7504f085d9f147f8a9d02ff9eb3dd7637657c2ae"
+        },
+        {
+          "path": "references/public-api-lifecycle.md",
+          "sha": "271f31d9a88b391fd961e43929a2a27774095383"
+        },
+        {
+          "path": "references/release-evidence-checklist.md",
+          "sha": "e0c1d4fc1dfdf9868568c1ba33bf8fa7b4128fe3"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "3d261f97113d751cf817023ab60b9869b858e08d"
+        },
+        {
+          "path": "skill.oms.sig",
+          "sha": "1f09c8c7b0ea8c33d3f9732926b4776ec7d02a41"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/ai4m-afx-sdk-troubleshoot",
+      "version": "3.1.0"
+    },
+    {
+      "id": "NVIDIA/skills@ai4m-ar-sdk-dev",
+      "trust": "trusted",
+      "name": "ai4m-ar-sdk-dev",
+      "description": "Use when writing or reviewing C or C++ code calling the NVIDIA Augmented Reality (AR) SDK. Not for install (ai4m-ar-sdk-setup), sample runs (ai4m-ar-sdk-run) or errors (ai4m-ar-sdk-troubleshoot).",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "skills/ai4m-ar-sdk-dev",
+      "contentHash": "3fd11331",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "22d177b3a7e59f76784455102fb6697778a3bb13"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "b5da2cfcb436e4c05efc9e65c8733f63126cd2e3"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "be53dfd363df71617bfb5de9b62675301d7dc91c"
+        },
+        {
+          "path": "evals/files/frame.png",
+          "sha": "f3d5ee0b4555db1ffe30e45eb2b575861e23d480"
+        },
+        {
+          "path": "evals/files/pipeline.cpp",
+          "sha": "98c8052ecc7bb25f39f49b52b253364744c4767a"
+        },
+        {
+          "path": "references/finding-ground-truth.md",
+          "sha": "9c519d53659c3b0f8ea99c75eeb2bbddae9ae7c2"
+        },
+        {
+          "path": "references/project-setup.md",
+          "sha": "c87f2db28bc1c787107a0601a177ad70623f930c"
+        },
+        {
+          "path": "references/sdk-usage.md",
+          "sha": "0b8328401c08900bf30e2c704fb25158354e2e1e"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "ede73a8782bdf37bb1b1762feb8cc560f5559d46"
+        },
+        {
+          "path": "skill.oms.sig",
+          "sha": "54a9a3d3170e9a2de1e82fdc8b13c69b0332720d"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/ai4m-ar-sdk-dev",
+      "version": "1.2.1"
+    },
+    {
+      "id": "NVIDIA/skills@ai4m-ar-sdk-run",
+      "trust": "trusted",
+      "name": "ai4m-ar-sdk-run",
+      "description": "Use when running NVIDIA Augmented Reality (AR) SDK sample apps on videos without code. Not for install (ai4m-ar-sdk-setup), code (ai4m-ar-sdk-dev) or errors (ai4m-ar-sdk-troubleshoot).",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "skills/ai4m-ar-sdk-run",
+      "contentHash": "fb2c8437",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "c14c66e8687cbdc327635fc175734610aa9b4812"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "ec5d9ae5e6f26cf303afda010e323dfa39d3c900"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "039cf5a35caa9f853099109e0de1dccbffd15bc9"
+        },
+        {
+          "path": "evals/files/clip.mp4",
+          "sha": "18093f9538021fd9e55fd17345c84077a5bc23eb"
+        },
+        {
+          "path": "evals/files/photo.jpg",
+          "sha": "5afdc1cfdb716d5bbacb566a0037e7553ffcc303"
+        },
+        {
+          "path": "evals/files/voice.wav",
+          "sha": "93c5ecc2f7107c5b96c8ab3fd5b46a97cda8cf6e"
+        },
+        {
+          "path": "references/chaining.md",
+          "sha": "608f508edaba5496ddbac43d5c6ff89c648b7a6c"
+        },
+        {
+          "path": "references/choosing-an-app.md",
+          "sha": "0e04101c1c4fc963ef85b17b314b8da00b5288f2"
+        },
+        {
+          "path": "references/output-validation.md",
+          "sha": "77a1cd412c03b8fe6e1abf216abb0f1ef2440d2e"
+        },
+        {
+          "path": "references/running-apps.md",
+          "sha": "65707b824043c1ee4b030d0a638bc5326aa48e63"
+        },
+        {
+          "path": "references/triton-clients.md",
+          "sha": "585f34400b599aaf6769d52dcbce7df48ee36147"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "d1bbfcea95443ff5d17eaff2ecb6aa3f82f6266f"
+        },
+        {
+          "path": "skill.oms.sig",
+          "sha": "9a64adf9dbc32a30fc6a0a6e4e952cec52b8290f"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/ai4m-ar-sdk-run",
+      "version": "1.2.1"
+    },
+    {
+      "id": "NVIDIA/skills@ai4m-ar-sdk-setup",
+      "trust": "trusted",
+      "name": "ai4m-ar-sdk-setup",
+      "description": "Use when installing the NVIDIA Augmented Reality (AR) SDK, features and models, or building samples. Not for runs (ai4m-ar-sdk-run), code (ai4m-ar-sdk-dev) or errors (ai4m-ar-sdk-troubleshoot).",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "skills/ai4m-ar-sdk-setup",
+      "contentHash": "3d3c2860",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "32fc67dda259fd08745c760497c96175ad59cfb5"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "f8a3fdb888d51dd913e5ab92fe9e5750d9f8cd9c"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "cdb01c1661933e17ab9ab18b7b189e82d69f8079"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "20ba735700dba5935cd9375950b80ff48dd07a4e"
+        },
+        {
+          "path": "skill.oms.sig",
+          "sha": "9e0618e566115d3b09abde1f55cea3e007d99b3e"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/ai4m-ar-sdk-setup",
+      "version": "1.2.1"
+    },
+    {
+      "id": "NVIDIA/skills@ai4m-ar-sdk-troubleshoot",
+      "trust": "trusted",
+      "name": "ai4m-ar-sdk-troubleshoot",
+      "description": "Use when the NVIDIA Augmented Reality (AR) SDK or samples fail: errors, crashes, bad output, slowness. Not for new installs (ai4m-ar-sdk-setup), runs (ai4m-ar-sdk-run) or code (ai4m-ar-sdk-dev).",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "skills/ai4m-ar-sdk-troubleshoot",
+      "contentHash": "ea5168b1",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "fddc20259204509a0cf33dfd9e262ba71f7ba514"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "975a188a0e5c43c7c0316b6fd62ab32f22adf771"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "f4149ec1982e4cf70da105f84d0f669ab39eca4b"
+        },
+        {
+          "path": "references/common-pitfalls.md",
+          "sha": "eb2b88be315ee1487f2bb262c1fdc628d61aa50d"
+        },
+        {
+          "path": "references/integration-pitfalls.md",
+          "sha": "a3a9af7bd1451e0ffdf91ec29d982db2209bbe42"
+        },
+        {
+          "path": "references/sources-of-truth.md",
+          "sha": "8cdbe95b7fc3f013807b0d3029f1c0034607a0e1"
+        },
+        {
+          "path": "references/support-report.md",
+          "sha": "3b38524102f884345d454ecdbe9ea57a5c770085"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "408adebd00f7cdd5b7726766ec3cdb37dad769af"
+        },
+        {
+          "path": "skill.oms.sig",
+          "sha": "d881b0f8976623e076d7209ed3ca9d3849daf1f3"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/ai4m-ar-sdk-troubleshoot",
+      "version": "1.2.1"
+    },
+    {
+      "id": "NVIDIA/skills@ai4m-vfx-sdk-dev",
+      "trust": "trusted",
+      "name": "ai4m-vfx-sdk-dev",
+      "description": "Use when writing, fixing, reviewing or porting C or C++ code that calls the NVIDIA Video Effects (VFX) SDK (NvVFX_* and NvCVImage_* functions): a new app, an effect added to an existing pipeline, or a CMake integration. Produces code checked against the installed headers and samples. Do not use for installing (ai4m-vfx-sdk-setup), diagnosing errors or wrong output (ai4m-vfx-sdk-troubleshoot) or running the sample apps without code (ai4m-vfx-sdk-run).",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "skills/ai4m-vfx-sdk-dev",
+      "contentHash": "648b084a",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "6f6cf29981dab3b6e386ef20a7b958ecac6b77db"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "b4996c388e8c8ccfaec6c8d7fdb09e19de046826"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "0dbf9553fc9e6275decf88150c20be37fa4e052b"
+        },
+        {
+          "path": "evals/files/photo.png",
+          "sha": "8059a36f050097dc90442d371a3b7178d1a33fcf"
+        },
+        {
+          "path": "references/finding-ground-truth.md",
+          "sha": "49cde2d79ca80d32c6047061f49577063a1972c6"
+        },
+        {
+          "path": "references/project-setup.md",
+          "sha": "fd48e53589e5a4704c7ef8b0a656a7cc800e1304"
+        },
+        {
+          "path": "references/sdk-usage.md",
+          "sha": "898397ca642e3f87782b0b6237d813bdb3538a0d"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "bf8aad1f15608509d0bb4a5b2390005676fefac3"
+        },
+        {
+          "path": "skill.oms.sig",
+          "sha": "6b1478766faef99728e57a527ab78ced2da9240a"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/ai4m-vfx-sdk-dev",
+      "version": "1.3.1"
+    },
+    {
+      "id": "NVIDIA/skills@ai4m-vfx-sdk-run",
+      "trust": "trusted",
+      "name": "ai4m-vfx-sdk-run",
+      "description": "Use when running NVIDIA Video Effects (VFX) SDK sample apps on images or videos without code. Not for install (ai4m-vfx-sdk-setup), code (ai4m-vfx-sdk-dev) or errors (ai4m-vfx-sdk-troubleshoot).",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "skills/ai4m-vfx-sdk-run",
+      "contentHash": "a12b8fab",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "1974bd4b4bb1f3cd2c3ac668cf8e18c9d9a70de8"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "c354d3ecbc9b0d817f26908ce7b9a9d563f72b7a"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "ebfede06d62bdf2dca427a129c26fdd4135bc0e2"
+        },
+        {
+          "path": "evals/files/clip.mp4",
+          "sha": "04da0454b19bd4acb7bb625d8773ceeb60844d20"
+        },
+        {
+          "path": "evals/files/photo.jpg",
+          "sha": "eb4288f60f0fe1abc99a5c3ea87d3b65448ed605"
+        },
+        {
+          "path": "references/chaining.md",
+          "sha": "286d0ab7955ad538713c997dbaba82619eeb4511"
+        },
+        {
+          "path": "references/choosing-an-app.md",
+          "sha": "ce5c201f68414c6f04943f67fd3bb208e000364b"
+        },
+        {
+          "path": "references/output-validation.md",
+          "sha": "0f8a97d065e31fff5b40624474d18ea33842e847"
+        },
+        {
+          "path": "references/running-apps.md",
+          "sha": "edbeb4742d3da3552564d29c7a50d60cabbc26bf"
+        },
+        {
+          "path": "references/triton-clients.md",
+          "sha": "610c8d865be093d4ee2af3f94ec93414e7469f34"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "ae7a279aead9a9dd1c1efbc3b50d57f51ae1ac98"
+        },
+        {
+          "path": "skill.oms.sig",
+          "sha": "18f3d4b9f217565dae2323aaa819ec2078e4432f"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/ai4m-vfx-sdk-run",
+      "version": "1.3.1"
+    },
+    {
+      "id": "NVIDIA/skills@ai4m-vfx-sdk-setup",
+      "trust": "trusted",
+      "name": "ai4m-vfx-sdk-setup",
+      "description": "Use when installing or setting up the NVIDIA Video Effects (VFX) SDK: SDK Core, features and models from NGC, building the VFX SDK samples, Triton client setup, and a first smoke test. Not for running samples on the user's own media (ai4m-vfx-sdk-run), diagnosing errors after setup (ai4m-vfx-sdk-troubleshoot) or writing code (ai4m-vfx-sdk-dev).",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "skills/ai4m-vfx-sdk-setup",
+      "contentHash": "c635abe0",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "76ec6cdc704183e1ec7b0e347434f57809a78599"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "85c50e9728d9fdd2be43be27b54482e085ab7561"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "d4d1aef54d3304300392d47ae766e6bb7c0c66db"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "556b2ef0cc86f5ca7054d42988deab2c9ad5cc96"
+        },
+        {
+          "path": "skill.oms.sig",
+          "sha": "cd505a13f6061dcacb970223370549f747ccb393"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/ai4m-vfx-sdk-setup",
+      "version": "1.3.1"
+    },
+    {
+      "id": "NVIDIA/skills@ai4m-vfx-sdk-troubleshoot",
+      "trust": "trusted",
+      "name": "ai4m-vfx-sdk-troubleshoot",
+      "description": "Use when diagnosing errors, crashes, wrong output or slow performance in the NVIDIA Video Effects (VFX) SDK or its samples. Not for install (ai4m-vfx-sdk-setup), runs (ai4m-vfx-sdk-run) or code (ai4m-vfx-sdk-dev).",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "skills/ai4m-vfx-sdk-troubleshoot",
+      "contentHash": "58cfa3d9",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "087e22df9f8f6fca2c7f3f05446e7f1c718de0d2"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "c85f64e80a335a9d5a8fb0498bf17be9bbf9bcdb"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "12df43e42173f700db8103fd4b6f65681fc325a9"
+        },
+        {
+          "path": "references/common-pitfalls.md",
+          "sha": "482ca3f5a7f2007ed06d1a055f0ceab49c5a35cd"
+        },
+        {
+          "path": "references/integration-pitfalls.md",
+          "sha": "132e729abe9df57615594b9acfb96512be783b22"
+        },
+        {
+          "path": "references/sources-of-truth.md",
+          "sha": "3b1b7a5bebf7de4f4fe61ddc257d5dbe3a3dc580"
+        },
+        {
+          "path": "references/support-report.md",
+          "sha": "9b19fbe6c9b07cfdba5f9e407c3b03a00b9264e2"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "c9065be25b934f60f387e6a76b687eb0c38d4908"
+        },
+        {
+          "path": "skill.oms.sig",
+          "sha": "62dac6e8ce29bbbffb29c9a9eb4081bff69c0c98"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/ai4m-vfx-sdk-troubleshoot",
+      "version": "1.3.1"
     },
     {
       "id": "NVIDIA/skills@aisim-deployment-search",
@@ -44078,11 +44690,11 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/rtx-remix-modding",
-      "contentHash": "ea450ed9",
+      "contentHash": "bba3bc8f",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "4eff45bd318e8dd53cd7e1f54e6d85587e71fcfd"
+          "sha": "4149e3bc700bf490ecf013b551aaa8f3b36535a0"
         },
         {
           "path": "SKILL.md",
@@ -44090,11 +44702,11 @@
         },
         {
           "path": "evals/EVAL.md",
-          "sha": "7ac2e9eb206c465e988502b0b3949eb67dd3477f"
+          "sha": "fcc11d2650de547b75c9bdc0a3c8b2c370f03293"
         },
         {
           "path": "evals/evals.json",
-          "sha": "0cf06f2a510941302f585fa0c56b22975cfe81f5"
+          "sha": "ce89d5c2187caf527cb38eb53eafe0c815b367e6"
         },
         {
           "path": "references/code-mode.md",
@@ -44106,11 +44718,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "a32c4f826539499469f663c90a01d6255ab57210"
+          "sha": "79489b50f0a106eccb2b13577b8b40f602c177c7"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "89b1325f4af1c5b955960a2993731a811aed3f87"
+          "sha": "01096706803927ce41f76daecc6adbcda8caff92"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/rtx-remix-modding"
