@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": 1797769547510,
+  "generatedAt": 1797802898737,
   "skills": [
     {
       "id": "anthropics/skills@academy-guide",
@@ -57334,7 +57334,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "capy/skill/gstack",
-      "contentHash": "dc52964f",
+      "contentHash": "512b4042",
       "files": [
         {
           "path": "SKILL.md",
@@ -57346,7 +57346,7 @@
         },
         {
           "path": "factory.md",
-          "sha": "062c06a6f6b2327ac09b9e9c1cb4f6b54596c0cc"
+          "sha": "e07c42ad83499fde9afa296bf50c2552fabe372f"
         },
         {
           "path": "lane-card.md",
@@ -59674,7 +59674,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "review",
-      "contentHash": "5bb94803",
+      "contentHash": "ed400694",
       "files": [
         {
           "path": "SKILL.md",
@@ -59706,7 +59706,7 @@
         },
         {
           "path": "references/blocker-gate.md",
-          "sha": "4365f4f3486166c5dc2d25e480ccaab5fed55596"
+          "sha": "262fe398fa61ef5ab889e00473648ced8eda544c"
         },
         {
           "path": "references/secondary-flows.md",
