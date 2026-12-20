@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": 1797715468198,
+  "generatedAt": 1797743372740,
   "skills": [
     {
       "id": "anthropics/skills@academy-guide",
@@ -57334,7 +57334,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "capy/skill/gstack",
-      "contentHash": "fe1bcd68",
+      "contentHash": "e1e8b682",
       "files": [
         {
           "path": "SKILL.md",
@@ -57346,7 +57346,7 @@
         },
         {
           "path": "factory.md",
-          "sha": "7d69d65132d6301f4565878eaffef3a9876e3b94"
+          "sha": "5ed3a3922b6ea16ae4e77514216d8e689303a8d8"
         },
         {
           "path": "lane-card.md",
@@ -59674,15 +59674,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "review",
-      "contentHash": "eca82b91",
+      "contentHash": "63a64264",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "7d03db670290276ab6ef30e1995e69a3fb0f3918"
+          "sha": "06f1e87b35030ea258a876e6d0055dab8828cf85"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "6ad3d334c92af3143ebccdf8747495d3b7489e4f"
+          "sha": "66f12a42c55c7ce0a9370e7d5465aaa5e2acbc9a"
         },
         {
           "path": "TODOS-format.md",
