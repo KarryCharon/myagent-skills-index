@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": 1797802898737,
+  "generatedAt": 1797832038419,
   "skills": [
     {
       "id": "anthropics/skills@academy-guide",
@@ -59326,7 +59326,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "plan-eng-review",
-      "contentHash": "49f1ded5",
+      "contentHash": "5b970949",
       "files": [
         {
           "path": "SKILL.md",
@@ -59354,7 +59354,7 @@
         },
         {
           "path": "sections/review-sections.md",
-          "sha": "a34aaaa6940255924543cae96713bb64531cd0a6"
+          "sha": "3c47b80c54b32a2be1d15bee320a401bfb251abc"
         },
         {
           "path": "sections/review-sections.md.tmpl",
@@ -59674,15 +59674,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "review",
-      "contentHash": "ed400694",
+      "contentHash": "c1ff3c8e",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "a588a6890dac6bf573a3b056de1728af2e0c1cda"
+          "sha": "a2c1fe4905e5dcddf8813e9ee8bfe219750ec6d3"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "66efe24d6514cb134478b34c9d594086cf0d14d0"
+          "sha": "dbe6ee92642e40f8f5d358e5d6aebe2ef0ad8070"
         },
         {
           "path": "TODOS-format.md",
@@ -59706,7 +59706,7 @@
         },
         {
           "path": "references/blocker-gate.md",
-          "sha": "262fe398fa61ef5ab889e00473648ced8eda544c"
+          "sha": "9f1703912cae41691d9589a51b4a4849eec1ba90"
         },
         {
           "path": "references/secondary-flows.md",
@@ -59726,11 +59726,11 @@
         },
         {
           "path": "sections/full-workflow.md",
-          "sha": "2c09d9ff56ba68238b4c8e59f03870fdaa17ae91"
+          "sha": "3d5610c1acedbf24dc68cadbef82f0a97fb2adcc"
         },
         {
           "path": "sections/full-workflow.md.tmpl",
-          "sha": "33ed9c3f6b4f2e0643088845333c1950416359ae"
+          "sha": "5e1570d3f6d2668c4a1ba712e2e4d0faadc23ed4"
         },
         {
           "path": "sections/manifest.json",
