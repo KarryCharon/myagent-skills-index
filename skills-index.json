@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": 1797867098156,
+  "generatedAt": 1797948637517,
   "skills": [
     {
       "id": "anthropics/skills@academy-guide",
@@ -57334,7 +57334,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "capy/skill/gstack",
-      "contentHash": "512b4042",
+      "contentHash": "b5fc9e76",
       "files": [
         {
           "path": "SKILL.md",
@@ -57342,7 +57342,7 @@
         },
         {
           "path": "captain.md",
-          "sha": "1bf5c2a68318eefe2c6746ff006490c941a50ea7"
+          "sha": "c604b92cd51523c8d2baff32297592cb1578a460"
         },
         {
           "path": "factory.md",
@@ -57350,7 +57350,7 @@
         },
         {
           "path": "lane-card.md",
-          "sha": "81b83261f4a649ad275c5b7a6b724e33a1a9d8e2"
+          "sha": "712e86722a85299872763812b3a2e2f275e8d93b"
         },
         {
           "path": "scripts/install.sh",
@@ -57988,7 +57988,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "document-release",
-      "contentHash": "6767c7ad",
+      "contentHash": "b5d375ad",
       "files": [
         {
           "path": "SKILL.md",
@@ -58000,11 +58000,11 @@
         },
         {
           "path": "sections/audit-scope.md",
-          "sha": "18e1d0b3bc6483ba08fe3273eadd7b7df0bdd64f"
+          "sha": "8a04ee006285e306c54e762aa2e32b5d44287c15"
         },
         {
           "path": "sections/audit-scope.md.tmpl",
-          "sha": "bd7c45231ffc0430c8a823a34a42a26b286b0548"
+          "sha": "8f5799fe2e3b0aa20ffd97ffc5bafe9daf248a96"
         },
         {
           "path": "sections/manifest.json",
@@ -58033,15 +58033,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "eval-plan",
-      "contentHash": "a8354f5e",
+      "contentHash": "0f1b91e9",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "5c1ad653dbc652497454aaea33c9d5701c28a978"
+          "sha": "916d487af1499f84ee5e5d671fc1b198bd2ae1ff"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "4a9d8e2f08a6b73331f97c989ec5ee54c653ac4c"
+          "sha": "64cc35207b0dd8a6ea38fd38c84f96fc35b9d949"
         },
         {
           "path": "sections/preamble.md",
