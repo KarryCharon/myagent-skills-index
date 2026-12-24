@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": 1798067036733,
+  "generatedAt": 1798092797356,
   "skills": [
     {
       "id": "anthropics/skills@academy-guide",
@@ -55478,15 +55478,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "autoplan",
-      "contentHash": "763757c7",
+      "contentHash": "c2e6ba80",
       "files": [
         {
           "path": "DRIVER.md",
-          "sha": "038692b52743a6eed2ae031488ef27643d74c470"
+          "sha": "7de1f2c117c3fb7b6f3f759bb9f74576f0033922"
         },
         {
           "path": "DRIVER.md.tmpl",
-          "sha": "cf59f8519c25914743b4de052ddbbfc51db130d7"
+          "sha": "02954951b9542a28fb40cd2cf2813f5467e65109"
         },
         {
           "path": "SKILL.md",
@@ -55573,7 +55573,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "browse",
-      "contentHash": "b56443b7",
+      "contentHash": "2e401bf6",
       "files": [
         {
           "path": "PLAN-snapshot-dropdown-interactive.md",
@@ -55637,7 +55637,7 @@
         },
         {
           "path": "src/browser-manager.ts",
-          "sha": "c3a9f35441f654bb13de032d805eeacbf3b0f978"
+          "sha": "e0fbafb26e0c2aea30b9b6ff936476d766ecd0dc"
         },
         {
           "path": "src/browser-skill-commands.ts",
@@ -55681,7 +55681,7 @@
         },
         {
           "path": "src/chromium-profiles.ts",
-          "sha": "d0fd32eaec7b8507c1126b32a681be59f5b269d6"
+          "sha": "f56656ca1752cdbccc7015472a4c5006fd771017"
         },
         {
           "path": "src/chromium-sandbox.ts",
@@ -55697,7 +55697,7 @@
         },
         {
           "path": "src/cli.ts",
-          "sha": "27c5b522a48beaffb73fa0b7283763ceba8e7389"
+          "sha": "d3dcbc49ffabc8e413d1f8f12409ad598df14465"
         },
         {
           "path": "src/cloud-sync.ts",
@@ -56169,7 +56169,7 @@
         },
         {
           "path": "test/chromium-profile-isolation.test.ts",
-          "sha": "d7c16f232c2850498b8ae1d69316155536ab1396"
+          "sha": "a0b98a1e5595c34ba2069e84f70a0398ca723da6"
         },
         {
           "path": "test/chromium-sandbox.test.ts",
@@ -56541,7 +56541,7 @@
         },
         {
           "path": "test/headless-launch-options.test.ts",
-          "sha": "3d569fa95f81eb48953b3165031e623a8b06b2b7"
+          "sha": "becf8d78ff017bd1646c8337deb9da0c84ea7a32"
         },
         {
           "path": "test/helpers/connect-proxy.ts",
@@ -56629,7 +56629,7 @@
         },
         {
           "path": "test/proxy-direct-launch-paths.test.ts",
-          "sha": "65bff98f01eb79f63135fb822f64640611944a5e"
+          "sha": "305c46105bbf7aec23285ae31bb36769538af589"
         },
         {
           "path": "test/proxy-direct-launch.test.ts",
@@ -56853,7 +56853,7 @@
         },
         {
           "path": "test/snapshot.test.ts",
-          "sha": "0d5b9528a187e71426266ad1058a08d63fa53881"
+          "sha": "01824dd2f69f36a95a00da222308765f90f01b5f"
         },
         {
           "path": "test/socks-bridge.test.ts",
@@ -57234,11 +57234,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "capy/skill/gstack",
-      "contentHash": "19bcf9dd",
+      "contentHash": "befc76b2",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "6ada0b6e10bcd6189a344cfed9450eef709eaaeb"
+          "sha": "7101a8f4ed64901fae72d814841618d056b635ac"
         },
         {
           "path": "captain.md",
@@ -57267,27 +57267,31 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "careful",
-      "contentHash": "68b351bb",
+      "contentHash": "d64e232d",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "8f6cfce82e6fad1049e0fd473d8c63107a845543"
+          "sha": "b0339fe0af6b26ea80b5863d351b2af4bb6d96fe"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "82ee65c1e24db1724049937585b089e8f09a4121"
+          "sha": "d84df71bbeddffa1ef220001876d00ca1f65d371"
         },
         {
           "path": "bin/check-careful.sh",
-          "sha": "1e2c568bc6d464adc1c88eae58a4fcdf09c00ab9"
+          "sha": "c648df7d98a2fff7e7267650a0167ffcbb7ec3f8"
         },
         {
           "path": "bin/hook-extract.sh",
-          "sha": "4dcba2f320e463ca42bd4715ffa28b41c5756cfb"
+          "sha": "932a66fa050437968f22038a4a02c7f4c0d63e88"
         },
         {
           "path": "bin/mask-commit-message.awk",
           "sha": "4f55934bdbd2e29d513ccdeebc4677c7e2dcfb5a"
+        },
+        {
+          "path": "bin/mask-search-pattern.awk",
+          "sha": "8e165f77808dbd34ae828ea037fa35c638941fa2"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/careful"
@@ -57494,15 +57498,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "design-html",
-      "contentHash": "55fd8b61",
+      "contentHash": "f7bbdde8",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "c0f22daa0499f23470dae593b2bb0b35dc4d25ba"
+          "sha": "048a17117870eb1660c6b41b71d3eb827dd7e97c"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "3a53987b395b6e140fd74871cd68366e4d05d318"
+          "sha": "136ba5de4552c65c1f236fcb8bc3f3ce7c3ba296"
         },
         {
           "path": "sections/craft.md",
@@ -57624,15 +57628,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "design-review",
-      "contentHash": "d849ca59",
+      "contentHash": "508a59eb",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "6a51c13a3d5e994ccb74977511513aff6f951bf6"
+          "sha": "6cf86af64d7de47b3621f0e38525cf66434bdce6"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "34e2d9c9319c0415c071ab3470808a30de329f4e"
+          "sha": "75b78d04a08f820c4f747d8bd9eb6a8c19b4c529"
         },
         {
           "path": "sections/build-loop.md",
@@ -57958,23 +57962,23 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "freeze",
-      "contentHash": "fef74e17",
+      "contentHash": "7363f713",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "863a883bbcb06f98a796ed820fa3b783f49742a5"
+          "sha": "de46ac0511f9ffcaca31d471c8022a5f44ffda86"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "1d60af4091353462add892ec1fd119eb51363012"
+          "sha": "6e478528de6e137997c405ca809f4277d72021d6"
         },
         {
           "path": "bin/check-freeze.sh",
-          "sha": "3222ac7343fe86121c7f08674cdc277f2e63ad79"
+          "sha": "bc03b0e905dad3cc1aaf479e78884614d924d6da"
         },
         {
           "path": "bin/freeze-state.sh",
-          "sha": "98582fa11a451e9ab76d824021bb6498506d514d"
+          "sha": "1842b6b44bcf5759c5dc95153600db67e4e9221c"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/freeze"
@@ -58072,15 +58076,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "guard",
-      "contentHash": "62a4fd82",
+      "contentHash": "caed8b7c",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "bf9c24f19442ccdc2d2331132e7fd09ef8aac286"
+          "sha": "9e8981d4a0fbcab7f4efad508a815652b22fe564"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "f8b6861013140bfd6e48afefc1ebbb9be7295ae0"
+          "sha": "05b267c41e2bb804075700cf8ff53381b8785059"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/guard"
@@ -58865,7 +58869,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "office-hours",
-      "contentHash": "1587dd8e",
+      "contentHash": "168d8e0d",
       "files": [
         {
           "path": "SKILL.md",
@@ -58885,11 +58889,11 @@
         },
         {
           "path": "sections/design-and-handoff.md",
-          "sha": "ff25bb16e54d2274a0d09bf50d401c040fc537f7"
+          "sha": "b54298215916a8cda254fe7f1c20b82a30c0e080"
         },
         {
           "path": "sections/design-and-handoff.md.tmpl",
-          "sha": "b66766fc6dfba0aca32d3c4667b11b9cccdc1fef"
+          "sha": "97659a3d03c85e80a3397bf8fdb64ea8d54ac058"
         },
         {
           "path": "sections/landscape.md",
@@ -59079,7 +59083,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "plan-ceo-review",
-      "contentHash": "66e78532",
+      "contentHash": "890993e0",
       "files": [
         {
           "path": "SKILL.md",
@@ -59115,11 +59119,11 @@
         },
         {
           "path": "sections/review-sections.md",
-          "sha": "1c7829e468cd2d7693251a78212398366f565f17"
+          "sha": "41eec6801f9f2b7b8f3a011801e202c0367dfe13"
         },
         {
           "path": "sections/review-sections.md.tmpl",
-          "sha": "06e4a7bd2ff213403b97407903ac9eaff5127294"
+          "sha": "c36483bfe780b43ef46df9d48f74cc26ee453bed"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/plan-ceo-review"
@@ -59132,7 +59136,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "plan-design-review",
-      "contentHash": "3a8d6ed4",
+      "contentHash": "9034572f",
       "files": [
         {
           "path": "SKILL.md",
@@ -59160,11 +59164,11 @@
         },
         {
           "path": "sections/review-sections.md",
-          "sha": "5c8beadf6a6b2f3a30184810bded0053728ab5e5"
+          "sha": "9768beecb3de65ad2000b3aca4546a30896c86ed"
         },
         {
           "path": "sections/review-sections.md.tmpl",
-          "sha": "321783640d897f58123e165b3aa1d18d6c1a4650"
+          "sha": "9116e90248712e3c27a6979a51c9318381e7c50e"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/plan-design-review"
@@ -59177,7 +59181,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "plan-devex-review",
-      "contentHash": "0740098b",
+      "contentHash": "97c64df3",
       "files": [
         {
           "path": "SKILL.md",
@@ -59209,11 +59213,11 @@
         },
         {
           "path": "sections/review-sections.md",
-          "sha": "26d1875a71c5bea0fe140fa3aa2b9d9d8401d23b"
+          "sha": "770887a55ad7c44da9ebf91db424b643b149a23b"
         },
         {
           "path": "sections/review-sections.md.tmpl",
-          "sha": "7ad879c6a334e2ef86b3a2ec3a1010255079cde1"
+          "sha": "6702ab6e02701ac54d504b77c92ecf48f3ed3321"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/plan-devex-review"
@@ -59226,7 +59230,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "plan-eng-review",
-      "contentHash": "da8c843a",
+      "contentHash": "5e13113a",
       "files": [
         {
           "path": "SKILL.md",
@@ -59254,11 +59258,11 @@
         },
         {
           "path": "sections/review-sections.md",
-          "sha": "11b03bcb46d625f62d097bd719b646060b863554"
+          "sha": "22f10d05eb10433c9fc1a7bf1c0138d70ebe663a"
         },
         {
           "path": "sections/review-sections.md.tmpl",
-          "sha": "9005484c14c65ed9bd5e5f0d7d7ac9a374d64f84"
+          "sha": "2d80616c3d43fb33cba9cde63ad7101187176b29"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/plan-eng-review"
@@ -59341,19 +59345,19 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "qa-only",
-      "contentHash": "54fac918",
+      "contentHash": "83b28b47",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "ed6267fd23b42d0a7dc5e7fb2bcb6afa8cb89912"
+          "sha": "cb244e7ef39a09e957e3c046f977e766c6060e34"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "f8c1720a72f4087958f0fc4f4234f299fd5736e8"
+          "sha": "c7d5526704cb940c0c4e79975dcb8a4714e10721"
         },
         {
           "path": "sections/exploratory.md",
-          "sha": "63feec807a385a7f94b20fc998ac1e198669325c"
+          "sha": "77aa1df5fd773cab62d5a47a17ddef14cb8cb45d"
         },
         {
           "path": "sections/exploratory.md.tmpl",
@@ -59369,11 +59373,11 @@
         },
         {
           "path": "sections/reporting.md",
-          "sha": "2c16f56e3e1e824d5e44473bbd17755bf038eded"
+          "sha": "3ffb740d4d090baa4cc120221c7b309e19f9a892"
         },
         {
           "path": "sections/reporting.md.tmpl",
-          "sha": "6d86743e69daa7474a7d187097b129ce0d1ce6ed"
+          "sha": "de7847e65e7e138a4993c5321f8c1641044e174f"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/qa-only"
@@ -59386,43 +59390,47 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "qa",
-      "contentHash": "ed9dd6b5",
+      "contentHash": "40455285",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "e7af9100ef7733f0969ef87c2d735015f92412c7"
+          "sha": "d6ad979c94af94504455f80db763e473f2fd9249"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "6d4adf43a9b378c44633809d6c206c22e48f41db"
-        },
-        {
-          "path": "references/issue-taxonomy.md",
-          "sha": "a06a95cb25494093c2226f897da4deef8e73911d"
+          "sha": "97bec8c8bd7cd990ab96f540708e5b4ed2502a6e"
         },
         {
           "path": "references/worst-case-values.md",
           "sha": "1d03b8fe690b045f6406dad3da967bdeb38f9ece"
         },
         {
+          "path": "sections/browser-aside.md",
+          "sha": "6c5c84fc2d23e9ad82c2d6223aa7a4de47e5a652"
+        },
+        {
+          "path": "sections/browser-aside.md.tmpl",
+          "sha": "7d2c9789c4419a450ef1bd115d9835f85e3b5509"
+        },
+        {
           "path": "sections/browser-setup.md",
-          "sha": "c1657da0c4ebc7205b5ee5f415e71c1e8ed49a0c"
+          "sha": "5b758b4438363340370516f01dfb9742d86b50ca"
         },
         {
           "path": "sections/browser-setup.md.tmpl",
-          "sha": "eae84eb31c761e691fd54783f47683492b364764"
+          "sha": "dc67287aaa2b1d358da955cb2f3d9f6dfe04c172"
         },
         {
           "path": "sections/browser-verify.md",
-          "sha": "64de35c46eb9b5f44e3fdf1244cb9fdafc9f2c40"
+          "sha": "1ac24f166b7d99b731c38aefcd5798cd66332ae5"
         },
         {
           "path": "sections/browser-verify.md.tmpl",
-          "sha": "ccafa4eb875db47fa5e537e97f69a2a946779ea3"
+          "sha": "66b12ee8c48a8205897476451db719aa183a2ddb"
         },
         {
           "path": "sections/exploratory.md",
-          "sha": "f12ebdb972290159af397467893c5bad1c64ffac"
+          "sha": "434ba193ba91007b31dbcf35decc683ab4d1d285"
         },
         {
           "path": "sections/exploratory.md.tmpl",
@@ -59430,15 +59438,15 @@
         },
         {
           "path": "sections/fix-loop-and-report.md",
-          "sha": "f29e5939a8c7a9eacd5ec65df98b343473da4e47"
+          "sha": "e9b5027de20ae3a2443dbd65feeca7ba96043573"
         },
         {
           "path": "sections/fix-loop-and-report.md.tmpl",
-          "sha": "08028ed3de15f1bcd277cefefc80db6f45f73cb9"
+          "sha": "76929558e12b102968cc2ba7bd1ab873ea0d4c1c"
         },
         {
           "path": "sections/manifest.json",
-          "sha": "f6611fe61bbefdc0bc0485ecb9c0f9d9b40e8420"
+          "sha": "aa445a5eb93750bb7881efb7a6326c669e7395e1"
         },
         {
           "path": "sections/preamble.md",
@@ -59446,15 +59454,15 @@
         },
         {
           "path": "sections/qa-patterns.md",
-          "sha": "a423e362690c31870bbe2e3084690fe9c7767bcd"
+          "sha": "136de93caa6cb28942fd73b27c25ff00516b9cb7"
         },
         {
           "path": "sections/qa-patterns.md.tmpl",
-          "sha": "9a50026e04171961fcab358430f81577526a1d82"
+          "sha": "0cfefe1fe50e0410e6b7a6424b44d2006a9db964"
         },
         {
           "path": "sections/scope.md",
-          "sha": "248ba4ab3a8e1e66335e0b1518d0c03898e1065f"
+          "sha": "11ccd7441cc95e2e6c2a8439282d8e61818bd8ba"
         },
         {
           "path": "sections/scope.md.tmpl",
@@ -59478,19 +59486,15 @@
         },
         {
           "path": "sections/worst-case.md",
-          "sha": "ac49e7e9344d42d1d029bc9217aec163cbc4d05c"
+          "sha": "ef046ddc14b351332680f0c916e1d724bb2cf6ae"
         },
         {
           "path": "sections/worst-case.md.tmpl",
-          "sha": "095c2988ba40e9b9d5f4ce8109de15b3a6f86863"
+          "sha": "a69429e1c8d612160abf49b270c49952adbc50e9"
         },
         {
           "path": "templates/functional-report-template.md",
           "sha": "294e5cbc99f76e9f813202bcb4da584e55df5d95"
-        },
-        {
-          "path": "templates/qa-report-template.md",
-          "sha": "c3d88b74b494e532ace779d33b301305dc5f9762"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/qa"
@@ -59731,15 +59735,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "setup-gbrain",
-      "contentHash": "022e9583",
+      "contentHash": "677dedb4",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "381d6e320b89c5ea47ea71a5c58a2041af31d863"
+          "sha": "a8dfc5d63d9dd00a5945ba00b9463c7b6b247b1a"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "25912eb1fccd97c3bc436d85661e255ae232843f"
+          "sha": "07d89f4faea7757f8aa27e4246755db7ffd0480a"
         },
         {
           "path": "memory.md",
@@ -59829,7 +59833,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "spec",
-      "contentHash": "9caf3844",
+      "contentHash": "15cbea32",
       "files": [
         {
           "path": "SKILL.md",
@@ -59845,7 +59849,7 @@
         },
         {
           "path": "sections/gate-and-file.md.tmpl",
-          "sha": "4618d009f4cb4fcfd39784de9aa8062c6d4b5c12"
+          "sha": "4d0cb804085ec95dd562d44202e5683ca61de4d1"
         },
         {
           "path": "sections/manifest.json",
@@ -59991,15 +59995,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "unfreeze",
-      "contentHash": "02f23297",
+      "contentHash": "64035204",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "6b174cb86e57e0f2a58b7d15f485ddd666e46d61"
+          "sha": "245381ac107fd041b774b1374e2346511c2157fa"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "e3404955a5be433255d69a089b6ff09700351fff"
+          "sha": "e3174130944ec76e2b1c4d352d04dc6fdafc3006"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/unfreeze"
