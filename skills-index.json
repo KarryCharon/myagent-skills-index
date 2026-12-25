@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": 1798153273642,
+  "generatedAt": 1798178963728,
   "skills": [
     {
       "id": "anthropics/skills@academy-guide",
@@ -57142,15 +57142,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "capy/skill/gstack",
-      "contentHash": "58ba918a",
+      "contentHash": "a6322116",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "8d9c50b8e1d6219312cb16c0f908daa18a63eb00"
+          "sha": "93e0acc4f83b579c958360e3b80598fd519c69bb"
         },
         {
           "path": "captain.md",
-          "sha": "06c24c27f7f75f9e8c1c990da3ff7390bc4777d9"
+          "sha": "cf21dd2282794869b82c313d65a675cf355a777e"
         },
         {
           "path": "factory.md",
@@ -57158,7 +57158,7 @@
         },
         {
           "path": "lane-card.md",
-          "sha": "eeea6fed107d38bff62523e14ed2dad66396dc3c"
+          "sha": "d587a4260088d49a510c0c9cb3f055dea6fa49e9"
         },
         {
           "path": "scripts/install.sh",
@@ -57241,7 +57241,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "codex",
-      "contentHash": "0ad21900",
+      "contentHash": "5e6292e7",
       "files": [
         {
           "path": "SKILL.md",
@@ -57277,11 +57277,11 @@
         },
         {
           "path": "sections/review-mode.md",
-          "sha": "6d42273202c4f90ad8ed3253f73aa7682a225490"
+          "sha": "855acf76411a4639815e1194126848346dc47311"
         },
         {
           "path": "sections/review-mode.md.tmpl",
-          "sha": "323016938c4d6ebe79273b132be7b02538835c09"
+          "sha": "40f96261ffa16947187420746d384ab81ef4973e"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/codex"
@@ -58250,7 +58250,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "land-and-deploy",
-      "contentHash": "2942dcaf",
+      "contentHash": "338ec6a0",
       "files": [
         {
           "path": "SKILL.md",
@@ -58270,11 +58270,11 @@
         },
         {
           "path": "sections/first-run-validation.md",
-          "sha": "1bfb333770070de3d48b321fb64b031f90948a8b"
+          "sha": "fcdaacc17bec21279cf81d772ef6f8fce440c62c"
         },
         {
           "path": "sections/first-run-validation.md.tmpl",
-          "sha": "31e738f9cc27fa696a3b0ce206b69b557aece06e"
+          "sha": "d41c172ec4e23a34d8788a69cb38608ae7dbdc0d"
         },
         {
           "path": "sections/manifest.json",
@@ -58282,11 +58282,11 @@
         },
         {
           "path": "sections/merge-and-deploy.md",
-          "sha": "88153256340f79259373013739fa5a32dcd4e6fa"
+          "sha": "5fceece673a368c4932dfb8f68be789408f94f17"
         },
         {
           "path": "sections/merge-and-deploy.md.tmpl",
-          "sha": "67f0e7801c7c2e8e39e8a0985fcb50349e60d25f"
+          "sha": "0732601eaccff76e7ed6f5a7649c63e675b5c764"
         },
         {
           "path": "sections/preamble.md",
@@ -58294,11 +58294,11 @@
         },
         {
           "path": "sections/readiness-gate.md",
-          "sha": "99e95465f19b9cfe0419bfa1d761340cc03358e5"
+          "sha": "45a7e53d7e43829f8dd1ded9caf019a8ee965864"
         },
         {
           "path": "sections/readiness-gate.md.tmpl",
-          "sha": "2ac91a69cde1f9f83452a9dd81de70809392b2e6"
+          "sha": "dc03dd40650f0fc78fcb4ca52ba7ce8da68f9c3e"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/land-and-deploy"
@@ -59251,15 +59251,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "review",
-      "contentHash": "3c47590a",
+      "contentHash": "196dc6af",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "84eaca285da2a2f8c04a578dae7304d7fdcfc41d"
+          "sha": "9a4d4fbac00e162d4c81959661613246cdde0fff"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "b21fdfcafabd5a289b60ceb56f51bc088644f975"
+          "sha": "a80bcd17ced6fda34a1fbe9179f72fe3829bd46d"
         },
         {
           "path": "TODOS-format.md",
@@ -59272,6 +59272,10 @@
         {
           "path": "greptile-triage.md",
           "sha": "6e9ed14e0d0ff4c7cc1f470e37614527f87ceb79"
+        },
+        {
+          "path": "second-look.md",
+          "sha": "fd8e18110c2bdb7f55102f7fb602f916f72054a1"
         },
         {
           "path": "sections/edge-case-audit.md",
