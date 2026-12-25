@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": 1798178963728,
+  "generatedAt": 1798206947735,
   "skills": [
     {
       "id": "anthropics/skills@academy-guide",
@@ -55478,11 +55478,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "autoplan",
-      "contentHash": "c2e6ba80",
+      "contentHash": "00b9a5b9",
       "files": [
         {
           "path": "DRIVER.md",
-          "sha": "7de1f2c117c3fb7b6f3f759bb9f74576f0033922"
+          "sha": "878c8a379249717c0618afad357b9976d44db996"
         },
         {
           "path": "DRIVER.md.tmpl",
@@ -59506,7 +59506,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "spec",
-      "contentHash": "15cbea32",
+      "contentHash": "911cc310",
       "files": [
         {
           "path": "SKILL.md",
@@ -59518,7 +59518,7 @@
         },
         {
           "path": "sections/gate-and-file.md",
-          "sha": "e3def497947329f399b69679ca4420c89b4a4cea"
+          "sha": "11b4796c950df226a5ff61fdd89f76b220d44c62"
         },
         {
           "path": "sections/gate-and-file.md.tmpl",
