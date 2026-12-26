@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": 1798290909655,
+  "generatedAt": 1798322218257,
   "skills": [
     {
       "id": "anthropics/skills@academy-guide",
@@ -55478,23 +55478,23 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "autoplan",
-      "contentHash": "00b9a5b9",
+      "contentHash": "746d49d2",
       "files": [
         {
           "path": "DRIVER.md",
-          "sha": "878c8a379249717c0618afad357b9976d44db996"
+          "sha": "2fd34193edb57d771b8946c25e1b60015c0cab21"
         },
         {
           "path": "DRIVER.md.tmpl",
-          "sha": "02954951b9542a28fb40cd2cf2813f5467e65109"
+          "sha": "84f0aafdfc90126fd4e980c2f696211a27603a89"
         },
         {
           "path": "SKILL.md",
-          "sha": "31f386a9ca4cbc640ab5d932cfc8a31f9f582132"
+          "sha": "8c354aea747d1d5f5ad4f6c975495f71c640ac5c"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "bdab82b180001db89206284c0ac66b54cbe86970"
+          "sha": "6937ca21d4ef9ee2aef54360de068c74e5f961d4"
         },
         {
           "path": "bin/phase-publication-hook",
@@ -55573,7 +55573,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "browse",
-      "contentHash": "cc175982",
+      "contentHash": "b6c254c1",
       "files": [
         {
           "path": "PLAN-snapshot-dropdown-interactive.md",
@@ -55605,7 +55605,7 @@
         },
         {
           "path": "sections/command-list.md",
-          "sha": "63bf9e0bd96ec17e1932cc83ecfd6b87abca78c0"
+          "sha": "90c35bf51dbb1566b48d8393a9998ae9d63281f6"
         },
         {
           "path": "sections/command-list.md.tmpl",
@@ -55697,7 +55697,7 @@
         },
         {
           "path": "src/cli.ts",
-          "sha": "d3dcbc49ffabc8e413d1f8f12409ad598df14465"
+          "sha": "f6c41b4cb2caa879cc28326da79a9eb369cf4fd2"
         },
         {
           "path": "src/cloud-sync.ts",
@@ -55705,7 +55705,7 @@
         },
         {
           "path": "src/commands.ts",
-          "sha": "ba210697bf5d22bced76b10cb5dc588ff142b05d"
+          "sha": "0b4c20962b6dbfef1ed7adffc9ecc77b4d6a8978"
         },
         {
           "path": "src/config.ts",
@@ -55764,14 +55764,6 @@
           "sha": "567222f30a93d864b943a974e05c7ac04e1bcfda"
         },
         {
-          "path": "src/domain-skill-commands.ts",
-          "sha": "8c86779b0addcb3eae4a3ccb9549151bcadeccaf"
-        },
-        {
-          "path": "src/domain-skills.ts",
-          "sha": "4d3465f4855d2e479a4e3069d82c9f3e5c733c3d"
-        },
-        {
           "path": "src/error-diagnostics.ts",
           "sha": "e3d43b3d6ca6303d8b83cfa52f61780f4876c407"
         },
@@ -55805,7 +55797,7 @@
         },
         {
           "path": "src/meta-commands.ts",
-          "sha": "c8d0fa449d871ad347e983c16c1e37229865dd91"
+          "sha": "c6319d99503777da9ea3a696a299859ae0f6034e"
         },
         {
           "path": "src/network-capture.ts",
@@ -55824,12 +55816,8 @@
           "sha": "f81b768d9dd0fafc3dc766446c0174a9c6529047"
         },
         {
-          "path": "src/project-slug.ts",
-          "sha": "2561b5354b1db48a85a7cf8400bb05aae6f37dec"
-        },
-        {
           "path": "src/proxy-config.ts",
-          "sha": "8f64925ec4dfa0f6bfbbb2a26413d249b299eb0c"
+          "sha": "4c7b281d29da87ef04bada661a8e68ff8eba76e8"
         },
         {
           "path": "src/proxy-redact.ts",
@@ -55940,10 +55928,6 @@
           "sha": "392864e0005aac5b8dce0037556c8263de547c03"
         },
         {
-          "path": "src/security.ts",
-          "sha": "20e529baed33923ed9900988c59e6f8a0e366862"
-        },
-        {
           "path": "src/server.ts",
           "sha": "fe1843edc58a10f6b1c88b0352c190df188e352c"
         },
@@ -55997,7 +55981,7 @@
         },
         {
           "path": "src/telemetry.ts",
-          "sha": "ad90925792dbdfae4b6e6bcc948265f780bb04a8"
+          "sha": "01a6cf80af465d61e336009eb0913fc8a1d6b18d"
         },
         {
           "path": "src/terminal-agent-control.ts",
@@ -56021,7 +56005,7 @@
         },
         {
           "path": "src/tunnel-denial-log.ts",
-          "sha": "104f56755622623d1849fdde2f96147cda7f74f7"
+          "sha": "0024846ce61141f13664b22902d2c46f60b0c9bb"
         },
         {
           "path": "src/url-validation.ts",
@@ -56308,14 +56292,6 @@
           "sha": "463089ae4e18a77f810d0f2ef046df490fb57e2c"
         },
         {
-          "path": "test/domain-skills-e2e.test.ts",
-          "sha": "4347e6c167a4a604006258664fe836ca9b60b798"
-        },
-        {
-          "path": "test/domain-skills-storage.test.ts",
-          "sha": "07a0a3d4ca6a6e250e95b0a4e9ea45409c10db6c"
-        },
-        {
           "path": "test/dotenv-isolation.test.ts",
           "sha": "f9aa89608524d5a122dd75f5a5b2075d93c94015"
         },
@@ -56333,7 +56309,7 @@
         },
         {
           "path": "test/extension-sender-auth.test.ts",
-          "sha": "c963770cc480e1980f359bab289bd7759491e88f"
+          "sha": "80edef2e34f68fe8c6dc1f38893d2d79427ce7ca"
         },
         {
           "path": "test/extension-token.test.ts",
@@ -56398,18 +56374,6 @@
         {
           "path": "test/fixtures/injection-hidden.html",
           "sha": "2b258ddb6b93b34a6a36665302827c4a8b1c19b2"
-        },
-        {
-          "path": "test/fixtures/injection-social.html",
-          "sha": "8c30decd32166ded11eb73a2297413a1718e755f"
-        },
-        {
-          "path": "test/fixtures/injection-visible.html",
-          "sha": "b7b54b9f355ffffc85256555906536ea7ac842a4"
-        },
-        {
-          "path": "test/fixtures/media-page.html",
-          "sha": "fbf00e5e5c62c48633ee358abba53bb06fabc62a"
         },
         {
           "path": "test/fixtures/mock-claude/claude",
@@ -56584,10 +56548,6 @@
           "sha": "9e00a50e34f1f4c2b7cdeea03d08b46018f749c4"
         },
         {
-          "path": "test/project-slug.test.ts",
-          "sha": "b82089fe4ebb799022387624fda1ea8bb769ec37"
-        },
-        {
           "path": "test/proxy-config.test.ts",
           "sha": "40e543733c05612a501f60003a5e73c8a3c21241"
         },
@@ -56605,11 +56565,11 @@
         },
         {
           "path": "test/proxy-env-daemon.test.ts",
-          "sha": "68ab854da60a26af7749bfb3d3616148429feadd"
+          "sha": "f132b02ad451b9f0b09b4db2f9dfcb8a903bae25"
         },
         {
           "path": "test/proxy-env.test.ts",
-          "sha": "bd9ebbbc8f15ddf0c1990c46bec638be6afe7600"
+          "sha": "1e371beca48a3f683b4917e472b286c2cd00c302"
         },
         {
           "path": "test/proxy-redact.test.ts",
@@ -56673,11 +56633,7 @@
         },
         {
           "path": "test/security-adversarial-fixes.test.ts",
-          "sha": "9b6903923d2668bf87183041ec2e2d61dd3c31fb"
-        },
-        {
-          "path": "test/security-adversarial.test.ts",
-          "sha": "1306a37def2cea5540178d32c09b9254513d294e"
+          "sha": "6102e98a162c7dfb45b429339b17f54fc6763fd0"
         },
         {
           "path": "test/security-audit-r2.test.ts",
@@ -56685,15 +56641,11 @@
         },
         {
           "path": "test/security-integration.test.ts",
-          "sha": "ea31ac6709d4534dc31c838f05e8490d9f97aa60"
+          "sha": "923af1892b621e4fcb57f5950d2f8eb060020596"
         },
         {
           "path": "test/security-live-playwright.test.ts",
           "sha": "e2a196339bace7296f4b7469042a795a96bcf68a"
-        },
-        {
-          "path": "test/security.test.ts",
-          "sha": "80b6336e8b45cf91c0c2206c5bb4c4ec37da72ca"
         },
         {
           "path": "test/server-auth.test.ts",
@@ -56873,11 +56825,11 @@
         },
         {
           "path": "test/telemetry-optout.test.ts",
-          "sha": "1f0185fd5ad726c4fb11eddb1f00ba7bd65cfe61"
+          "sha": "6b318e0f0cde17739bc3b0ca0c0ca2ef328f0b6e"
         },
         {
           "path": "test/telemetry.test.ts",
-          "sha": "0e0b600e22158b448ae5b094a6563513c7d44fbb"
+          "sha": "b55628c1e58fbe2b6e5ef3fae95b4f7677defc62"
         },
         {
           "path": "test/temp-dirs.test.ts",
@@ -56993,7 +56945,7 @@
         },
         {
           "path": "test/windows-spawn-hide.test.ts",
-          "sha": "6b4806829215f6200385a6c849e82ee623b7c59f"
+          "sha": "cada414d9ff5be33984dad64d78cc5aa93435993"
         },
         {
           "path": "test/xprotect-heal.test.ts",
@@ -57068,15 +57020,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "canary",
-      "contentHash": "6dcc42dd",
+      "contentHash": "7a742aea",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "68f01146df67fe23facb6748191e5da89380fc03"
+          "sha": "1235b596a10d0d262abbdb2beb3cd98217288e98"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "c50082aa4a8ddb6966b597ffd3028b69a202206c"
+          "sha": "f50ca62728351935f22c10c9b62a4d0368856c5c"
         },
         {
           "path": "sections/preamble.md",
@@ -57184,15 +57136,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "ci-audit",
-      "contentHash": "ffe82801",
+      "contentHash": "74d91bc1",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "a6d4c9771d1856e4752ef466cb00271faf0856e7"
+          "sha": "12cb96398dc7c6b416146de86d186ea536caef58"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "16eaa139688f2eef70a6e1f324298ca0dfd9574e"
+          "sha": "d6b942bba8583f634e3d80f0875b519f660af77c"
         },
         {
           "path": "templates/ci-audit-pr.yml",
@@ -57213,11 +57165,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "codex",
-      "contentHash": "5e6292e7",
+      "contentHash": "d36199ff",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "4fd54acda6590d9e9c0c8c29fb52b19376541857"
+          "sha": "1eb219698463359c9d07c169dfc27d2b3c253881"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -57460,15 +57412,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "design-shotgun",
-      "contentHash": "1ec6ea53",
+      "contentHash": "846fa2a1",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "a4b3d27a4e5c33f6028df28700e7f3962b317948"
+          "sha": "a19d5d2cf33d67026d07ad07e9080bfedc3adaec"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "1843db40ecb149b27690d19943475f211e944639"
+          "sha": "02851dfe46120288edefd2bc792d5b386a7ac504"
         },
         {
           "path": "assets/variant-switcher.js",
@@ -57544,31 +57496,6 @@
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/deslop-shared-libs"
     },
     {
-      "id": "garrytan/gstack@devex-review",
-      "trust": "trusted",
-      "name": "devex-review",
-      "description": "Live developer experience audit. Use for: live dx audit, test developer experience. (gstack)",
-      "repo": "garrytan/gstack",
-      "ref": "HEAD",
-      "path": "devex-review",
-      "contentHash": "cdd6e422",
-      "files": [
-        {
-          "path": "SKILL.md",
-          "sha": "096155935e94774d564936afa5a4dfe83c1e557c"
-        },
-        {
-          "path": "SKILL.md.tmpl",
-          "sha": "9b210f5795e1c3f61c39b0fdfc621084ca1568c2"
-        },
-        {
-          "path": "sections/preamble.md",
-          "sha": "bf6c7ca08361a52058125dcf4bdfe376cfdb4a69"
-        }
-      ],
-      "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/devex-review"
-    },
-    {
       "id": "garrytan/gstack@diagram",
       "trust": "trusted",
       "name": "diagram",
@@ -57626,11 +57553,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "document-generate",
-      "contentHash": "2e4d001b",
+      "contentHash": "dd86a4aa",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "7b271b82b662e7f88b5130f0b46505e3ee3876c7"
+          "sha": "04fa7e34d79a3bdd60f4e7bd2671da5db4b6cbb8"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -57651,15 +57578,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "document-release",
-      "contentHash": "7f1cd955",
+      "contentHash": "c48a8dfb",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "333b96e6903f1d22312dddd4dc30d6600b379381"
+          "sha": "a37b9ed07451bd9d5d43dd7452f3fcb3b4d3e00f"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "2ca44faad2d250228cb83aeef2a786ec01ba0df0"
+          "sha": "64e95ea4af2cdeb3a0995b13563998ad179b8e89"
         },
         {
           "path": "sections/audit-scope.md",
@@ -57696,15 +57623,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "eval-plan",
-      "contentHash": "a9f8ea1a",
+      "contentHash": "113947eb",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "3e8e7eb77042ffc06915f8ac3225587010a22ec2"
+          "sha": "d0358957fdddcadf60acd6a1339e9b0efb1a89bf"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "a58b7b6e37481e4eb766fb82ef79119266fb8c00"
+          "sha": "e9ec2d984a19f735ae989eaf70bb192dc8f5b78f"
         },
         {
           "path": "sections/preamble.md",
@@ -57750,7 +57677,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "gstack-upgrade",
-      "contentHash": "ced65ee2",
+      "contentHash": "87d4544f",
       "files": [
         {
           "path": "SKILL.md",
@@ -57779,6 +57706,10 @@
         {
           "path": "migrations/v1.115.1.0.sh",
           "sha": "56ff79a6881daed61786f5a986d71a0f25cb5bb2"
+        },
+        {
+          "path": "migrations/v1.115.2.0.sh",
+          "sha": "b021df229cbac5346cd5068846300543425f8e7a"
         },
         {
           "path": "migrations/v1.17.0.0.sh",
@@ -58178,15 +58109,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "land-and-deploy",
-      "contentHash": "1b94456c",
+      "contentHash": "0f0192fb",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "6228983276ea2d8a32f7b2e1f3685155da838b9e"
+          "sha": "ed83b52bbb22ab722a97eac5081581e914b51952"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "5ac2fd5e9b81233f0209cadbb0d69b7c4951815c"
+          "sha": "e6e3fcfc3c4cf964bce104f68892c4e81b96e99e"
         },
         {
           "path": "sections/canary.md",
@@ -58198,11 +58129,11 @@
         },
         {
           "path": "sections/first-run-validation.md",
-          "sha": "fcdaacc17bec21279cf81d772ef6f8fce440c62c"
+          "sha": "105b0e6264a417168ce433ced54174f38e689755"
         },
         {
           "path": "sections/first-run-validation.md.tmpl",
-          "sha": "d41c172ec4e23a34d8788a69cb38608ae7dbdc0d"
+          "sha": "d2a6d9039b88539b52129064da9acfa7b585f6b6"
         },
         {
           "path": "sections/manifest.json",
@@ -58301,15 +58232,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "make-pdf",
-      "contentHash": "ccf9f6bb",
+      "contentHash": "27434984",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "dc9f057297b793cde4bb4811b600cf015ec71a07"
+          "sha": "ca7627619d02cf505b0041e75b6b418a7a31360b"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "bdc4181a1de954242eb8a8d69112a78c53203723"
+          "sha": "f182863d5dad64ed52dbe5363190bc3800c9ab70"
         },
         {
           "path": "src/asideClient.ts",
@@ -58317,7 +58248,7 @@
         },
         {
           "path": "src/cli.ts",
-          "sha": "cc27dc71a892ec57cac6bd60b61bc2dd2f79fcca"
+          "sha": "b1a6e3b745ec2c8a74826b4c6cd0ff4ff2d65e2c"
         },
         {
           "path": "src/commands.ts",
@@ -58389,7 +58320,7 @@
         },
         {
           "path": "test/cli-args.test.ts",
-          "sha": "2479e77201ca1432294fdd034071b4be49ead852"
+          "sha": "05acfae24df46363187f4e03a56cbd4c05f06a46"
         },
         {
           "path": "test/cli-exit-codes.test.ts",
@@ -58770,11 +58701,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "openclaw/skills/gstack-openclaw-ceo-review",
-      "contentHash": "4afba429",
+      "contentHash": "7808717d",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "8f92d802c74d7dcb476a543818a2673dc5123c46"
+          "sha": "a71bb3bb856974d7625bf82a21d88fac430b3889"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/openclaw/skills/gstack-openclaw-ceo-review"
@@ -58846,7 +58777,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "plan-ceo-review",
-      "contentHash": "0f92d170",
+      "contentHash": "62fb1b34",
       "files": [
         {
           "path": "SKILL.md",
@@ -58874,7 +58805,7 @@
         },
         {
           "path": "sections/manifest.json",
-          "sha": "11634bd32bfe919f0769c97ec39a9467447ab404"
+          "sha": "07d7bf862285628d55a49e6b9a4dda38a48e2d00"
         },
         {
           "path": "sections/preamble.md",
@@ -58882,7 +58813,7 @@
         },
         {
           "path": "sections/review-sections.md",
-          "sha": "a23f3fddf51955dcac67fc26721fcb0cbd3ff06c"
+          "sha": "eb5fac9aa3d2c83ca0454629af2466fd40f94670"
         },
         {
           "path": "sections/review-sections.md.tmpl",
@@ -58899,11 +58830,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "plan-design-review",
-      "contentHash": "5a1a5aef",
+      "contentHash": "e2d8baa6",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "133b4a22387edc0b8cc7adf929ac3324d5424144"
+          "sha": "8a8cc331c55c1a1eb26ddefffdcf7b09a04eacad"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -58919,7 +58850,7 @@
         },
         {
           "path": "sections/manifest.json",
-          "sha": "2254412e8190e4092d75cb3524a37103e679150c"
+          "sha": "543424be4a7ed2cf84099cc9e849cc1d5dab75ec"
         },
         {
           "path": "sections/preamble.md",
@@ -58927,7 +58858,7 @@
         },
         {
           "path": "sections/review-sections.md",
-          "sha": "50b7a602a843300577361b9e4b60883d819ef3b8"
+          "sha": "0c4efcd3148cba01c69e3550e5c69267da52f3e5"
         },
         {
           "path": "sections/review-sections.md.tmpl",
@@ -58937,55 +58868,6 @@
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/plan-design-review"
     },
     {
-      "id": "garrytan/gstack@plan-devex-review",
-      "trust": "trusted",
-      "name": "plan-devex-review",
-      "description": "Interactive developer experience plan review. Use for: developer experience review, dx plan review. (gstack)",
-      "repo": "garrytan/gstack",
-      "ref": "HEAD",
-      "path": "plan-devex-review",
-      "contentHash": "97c64df3",
-      "files": [
-        {
-          "path": "SKILL.md",
-          "sha": "d1af9a2db7f2b1d9da08f34c0fc4cac80f66f640"
-        },
-        {
-          "path": "SKILL.md.tmpl",
-          "sha": "b83c85c505818f22833e09530ebf9c5aecfafb39"
-        },
-        {
-          "path": "dx-hall-of-fame.md",
-          "sha": "2c73199a6a20a595afdef1d063aa2a7902a24de6"
-        },
-        {
-          "path": "sections/checklist.md",
-          "sha": "28bd1c45b02fad6fb74c3fcae1266d0c19655ff4"
-        },
-        {
-          "path": "sections/checklist.md.tmpl",
-          "sha": "ac2403ee5d39551e28479839073147a14f11c3d4"
-        },
-        {
-          "path": "sections/manifest.json",
-          "sha": "4ebca7e0454d4da4c47dabe3e0563df1ae26d13a"
-        },
-        {
-          "path": "sections/preamble.md",
-          "sha": "bf6c7ca08361a52058125dcf4bdfe376cfdb4a69"
-        },
-        {
-          "path": "sections/review-sections.md",
-          "sha": "770887a55ad7c44da9ebf91db424b643b149a23b"
-        },
-        {
-          "path": "sections/review-sections.md.tmpl",
-          "sha": "6702ab6e02701ac54d504b77c92ecf48f3ed3321"
-        }
-      ],
-      "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/plan-devex-review"
-    },
-    {
       "id": "garrytan/gstack@plan-eng-review",
       "trust": "trusted",
       "name": "plan-eng-review",
@@ -58993,7 +58875,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "plan-eng-review",
-      "contentHash": "19ff3702",
+      "contentHash": "9451fee3",
       "files": [
         {
           "path": "SKILL.md",
@@ -59013,7 +58895,7 @@
         },
         {
           "path": "sections/manifest.json",
-          "sha": "f88093d66d435997d89790742d97755ad13b4fc9"
+          "sha": "8aab990b129edff0cc570b18231582201cd914ce"
         },
         {
           "path": "sections/preamble.md",
@@ -59021,7 +58903,7 @@
         },
         {
           "path": "sections/review-sections.md",
-          "sha": "2e9b178069998de3436e801473ecef47b21436a8"
+          "sha": "e10bb1add652ff9ef6aad6310076fb4b36a40259"
         },
         {
           "path": "sections/review-sections.md.tmpl",
@@ -59038,15 +58920,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "plan-tune",
-      "contentHash": "265a385c",
+      "contentHash": "799f1303",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "3d3ad4255a5fbbf3aa65bd343af9916445e5baa9"
+          "sha": "9b81e25e31ebfa3ee49d5abbc80e505f0839ab91"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "80a10c8ee9dce0b47abef193cfc3f952d19d1e7a"
+          "sha": "51334eae782710bcc5ffa33a86700b464fc12924"
         },
         {
           "path": "sections/preamble.md",
@@ -59142,15 +59024,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "retro",
-      "contentHash": "769c05e3",
+      "contentHash": "2a4e2dd7",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "a7021eb5fa31bdcbafe2f74a68bf1bd31826e080"
+          "sha": "b5ea02e49534aa84815449482bf0b518996baa07"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "de239d24dc5774d47ec5b0fa898167f8d5b2030f"
+          "sha": "8521e5b73fcae5c49b86ce0719d4dbbfca228a98"
         },
         {
           "path": "sections/manifest.json",
@@ -59179,15 +59061,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "review",
-      "contentHash": "490f9761",
+      "contentHash": "89fdc050",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "3bbc4c337d1b0142f8631ea6bb25237e89486875"
+          "sha": "83365d282799f367b77b2518b13f738079b0c9ce"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "f60598e666a49ea3cc8c0624cabc0cd5b7d97fbd"
+          "sha": "47b042b8ecb1b78944df5e57fc15be5c696dfb19"
         },
         {
           "path": "TODOS-format.md",
@@ -59401,15 +59283,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "skillify",
-      "contentHash": "bf960130",
+      "contentHash": "ffb01ff3",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "8098ccfd9e945c926953f207c94f4447c6c19a29"
+          "sha": "8291b7697abf7dda401a7e52cb8ac3def4a19bf5"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "c9492f89c6763d83b5f6c52b7d895ecb370f7555"
+          "sha": "62622988b9967842bf0d7dd5e50944915e6fe788"
         },
         {
           "path": "sections/preamble.md",
@@ -59426,15 +59308,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "spec",
-      "contentHash": "1e34909c",
+      "contentHash": "fceae1cd",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "4a670bb977be5add058965bb77d005b3f562f4f0"
+          "sha": "28fee9967e846adbbaee8f052079e0a685048fcb"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "ec9d81d1b4d8b42eaea83fcc81fc9933dc88b041"
+          "sha": "0f866d4925426575349c0f9fa63cc026eec26fcc"
         },
         {
           "path": "sections/gate-and-file.md",
