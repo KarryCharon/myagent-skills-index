@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": 1798322218257,
+  "generatedAt": 1798350794559,
   "skills": [
     {
       "id": "anthropics/skills@academy-guide",
@@ -55478,23 +55478,23 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "autoplan",
-      "contentHash": "746d49d2",
+      "contentHash": "00b9a5b9",
       "files": [
         {
           "path": "DRIVER.md",
-          "sha": "2fd34193edb57d771b8946c25e1b60015c0cab21"
+          "sha": "878c8a379249717c0618afad357b9976d44db996"
         },
         {
           "path": "DRIVER.md.tmpl",
-          "sha": "84f0aafdfc90126fd4e980c2f696211a27603a89"
+          "sha": "02954951b9542a28fb40cd2cf2813f5467e65109"
         },
         {
           "path": "SKILL.md",
-          "sha": "8c354aea747d1d5f5ad4f6c975495f71c640ac5c"
+          "sha": "31f386a9ca4cbc640ab5d932cfc8a31f9f582132"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "6937ca21d4ef9ee2aef54360de068c74e5f961d4"
+          "sha": "bdab82b180001db89206284c0ac66b54cbe86970"
         },
         {
           "path": "bin/phase-publication-hook",
@@ -55573,7 +55573,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "browse",
-      "contentHash": "b6c254c1",
+      "contentHash": "bab33320",
       "files": [
         {
           "path": "PLAN-snapshot-dropdown-interactive.md",
@@ -55981,7 +55981,7 @@
         },
         {
           "path": "src/telemetry.ts",
-          "sha": "01a6cf80af465d61e336009eb0913fc8a1d6b18d"
+          "sha": "d9cf9f15b02bde6d5dccae574c95907bf95c4905"
         },
         {
           "path": "src/terminal-agent-control.ts",
@@ -57165,11 +57165,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "codex",
-      "contentHash": "d36199ff",
+      "contentHash": "80a5bc0d",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "1eb219698463359c9d07c169dfc27d2b3c253881"
+          "sha": "cca09728d0500ebf74caee9caef27dbac3f1f9e1"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -57494,6 +57494,31 @@
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/deslop-shared-libs"
+    },
+    {
+      "id": "garrytan/gstack@devex-review",
+      "trust": "trusted",
+      "name": "devex-review",
+      "description": "Live developer experience audit. Use for: live dx audit, test developer experience. (gstack)",
+      "repo": "garrytan/gstack",
+      "ref": "HEAD",
+      "path": "devex-review",
+      "contentHash": "3c6ae0fa",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha": "0d79f201f7b075ffd2eecf238af2b9c189741ce8"
+        },
+        {
+          "path": "SKILL.md.tmpl",
+          "sha": "9b210f5795e1c3f61c39b0fdfc621084ca1568c2"
+        },
+        {
+          "path": "sections/preamble.md",
+          "sha": "bf6c7ca08361a52058125dcf4bdfe376cfdb4a69"
+        }
+      ],
+      "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/devex-review"
     },
     {
       "id": "garrytan/gstack@diagram",
@@ -58777,7 +58802,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "plan-ceo-review",
-      "contentHash": "62fb1b34",
+      "contentHash": "0f92d170",
       "files": [
         {
           "path": "SKILL.md",
@@ -58805,7 +58830,7 @@
         },
         {
           "path": "sections/manifest.json",
-          "sha": "07d7bf862285628d55a49e6b9a4dda38a48e2d00"
+          "sha": "11634bd32bfe919f0769c97ec39a9467447ab404"
         },
         {
           "path": "sections/preamble.md",
@@ -58813,7 +58838,7 @@
         },
         {
           "path": "sections/review-sections.md",
-          "sha": "eb5fac9aa3d2c83ca0454629af2466fd40f94670"
+          "sha": "a23f3fddf51955dcac67fc26721fcb0cbd3ff06c"
         },
         {
           "path": "sections/review-sections.md.tmpl",
@@ -58830,7 +58855,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "plan-design-review",
-      "contentHash": "e2d8baa6",
+      "contentHash": "10384a18",
       "files": [
         {
           "path": "SKILL.md",
@@ -58850,7 +58875,7 @@
         },
         {
           "path": "sections/manifest.json",
-          "sha": "543424be4a7ed2cf84099cc9e849cc1d5dab75ec"
+          "sha": "2254412e8190e4092d75cb3524a37103e679150c"
         },
         {
           "path": "sections/preamble.md",
@@ -58858,7 +58883,7 @@
         },
         {
           "path": "sections/review-sections.md",
-          "sha": "0c4efcd3148cba01c69e3550e5c69267da52f3e5"
+          "sha": "50b7a602a843300577361b9e4b60883d819ef3b8"
         },
         {
           "path": "sections/review-sections.md.tmpl",
@@ -58868,6 +58893,55 @@
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/plan-design-review"
     },
     {
+      "id": "garrytan/gstack@plan-devex-review",
+      "trust": "trusted",
+      "name": "plan-devex-review",
+      "description": "Interactive developer experience plan review. Use for: developer experience review, dx plan review. (gstack)",
+      "repo": "garrytan/gstack",
+      "ref": "HEAD",
+      "path": "plan-devex-review",
+      "contentHash": "9d38264c",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha": "6cc0e1532a1d79e22e923d2c783b1f6699421327"
+        },
+        {
+          "path": "SKILL.md.tmpl",
+          "sha": "b83c85c505818f22833e09530ebf9c5aecfafb39"
+        },
+        {
+          "path": "dx-hall-of-fame.md",
+          "sha": "2c73199a6a20a595afdef1d063aa2a7902a24de6"
+        },
+        {
+          "path": "sections/checklist.md",
+          "sha": "28bd1c45b02fad6fb74c3fcae1266d0c19655ff4"
+        },
+        {
+          "path": "sections/checklist.md.tmpl",
+          "sha": "ac2403ee5d39551e28479839073147a14f11c3d4"
+        },
+        {
+          "path": "sections/manifest.json",
+          "sha": "4ebca7e0454d4da4c47dabe3e0563df1ae26d13a"
+        },
+        {
+          "path": "sections/preamble.md",
+          "sha": "bf6c7ca08361a52058125dcf4bdfe376cfdb4a69"
+        },
+        {
+          "path": "sections/review-sections.md",
+          "sha": "770887a55ad7c44da9ebf91db424b643b149a23b"
+        },
+        {
+          "path": "sections/review-sections.md.tmpl",
+          "sha": "6702ab6e02701ac54d504b77c92ecf48f3ed3321"
+        }
+      ],
+      "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/plan-devex-review"
+    },
+    {
       "id": "garrytan/gstack@plan-eng-review",
       "trust": "trusted",
       "name": "plan-eng-review",
@@ -58875,7 +58949,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "plan-eng-review",
-      "contentHash": "9451fee3",
+      "contentHash": "19ff3702",
       "files": [
         {
           "path": "SKILL.md",
@@ -58895,7 +58969,7 @@
         },
         {
           "path": "sections/manifest.json",
-          "sha": "8aab990b129edff0cc570b18231582201cd914ce"
+          "sha": "f88093d66d435997d89790742d97755ad13b4fc9"
         },
         {
           "path": "sections/preamble.md",
@@ -58903,7 +58977,7 @@
         },
         {
           "path": "sections/review-sections.md",
-          "sha": "e10bb1add652ff9ef6aad6310076fb4b36a40259"
+          "sha": "2e9b178069998de3436e801473ecef47b21436a8"
         },
         {
           "path": "sections/review-sections.md.tmpl",
