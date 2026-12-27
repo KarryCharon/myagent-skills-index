@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": 1798350794559,
+  "generatedAt": 1798377993852,
   "skills": [
     {
       "id": "anthropics/skills@academy-guide",
@@ -56999,15 +56999,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "build-check",
-      "contentHash": "7b180a2a",
+      "contentHash": "2d7f879e",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "d49fa26c1f30d64f48d575d62b536abf5651e331"
+          "sha": "9fcecea05ef21be1acd78434bd47643a091ff261"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "2b268edc711a50407971560de4f9cc34d2941be6"
+          "sha": "e0446341bdb1aa8dab3aecb568a0875be0c70096"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/build-check"
@@ -58134,23 +58134,23 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "land-and-deploy",
-      "contentHash": "0f0192fb",
+      "contentHash": "29330944",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "ed83b52bbb22ab722a97eac5081581e914b51952"
+          "sha": "b0f070a34db259e1c69f3facdb227a69f0d619ad"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "e6e3fcfc3c4cf964bce104f68892c4e81b96e99e"
+          "sha": "634ccd1340ac8f0d0ac5a7506cd33f804e70f21d"
         },
         {
           "path": "sections/canary.md",
-          "sha": "d9178de29c5b753c92227707c481b2fdf905f2c0"
+          "sha": "b751e65995d0c996325676887dadd0742e8a18f3"
         },
         {
           "path": "sections/canary.md.tmpl",
-          "sha": "b4aeb29003b6e5b0a9da3eb9e012062e444bd65c"
+          "sha": "40153df3d5679142078e6c5f5357f27c695b7e4c"
         },
         {
           "path": "sections/first-run-validation.md",
