@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": 1798377993852,
+  "generatedAt": 1798410131762,
   "skills": [
     {
       "id": "anthropics/skills@academy-guide",
@@ -55540,11 +55540,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "benchmark",
-      "contentHash": "6fd17303",
+      "contentHash": "ead426fe",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "482bd117adcc2c26dd356eab09a12ecbd57d9f91"
+          "sha": "b19b4068f23fde9bbe14718ee45c84d2f92450bc"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -55573,7 +55573,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "browse",
-      "contentHash": "bab33320",
+      "contentHash": "496cc9a4",
       "files": [
         {
           "path": "PLAN-snapshot-dropdown-interactive.md",
@@ -55581,7 +55581,7 @@
         },
         {
           "path": "SKILL.md",
-          "sha": "034aa0df978e6f5458a28372d5318adc1537fe83"
+          "sha": "98b9bc22131b7f4bf5a406ce05a47006ea0d6ea4"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -57020,11 +57020,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "canary",
-      "contentHash": "7a742aea",
+      "contentHash": "4c5e1091",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "1235b596a10d0d262abbdb2beb3cd98217288e98"
+          "sha": "6acca6a942e9444de899fbb148bd80be9ea441e5"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -57293,11 +57293,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "design-consultation",
-      "contentHash": "efd71bc2",
+      "contentHash": "4ae047dd",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "de766e9cc150bc80b05badaf9af8b5078a3973e7"
+          "sha": "c8cd23e73c30d5988af2b5487c464962c0ec8fbb"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -57503,11 +57503,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "devex-review",
-      "contentHash": "3c6ae0fa",
+      "contentHash": "c07ec18e",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "0d79f201f7b075ffd2eecf238af2b9c189741ce8"
+          "sha": "c40dfd9281693090ed11b08fb0ef9f026bdba739"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -58134,7 +58134,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "land-and-deploy",
-      "contentHash": "29330944",
+      "contentHash": "fac3e77c",
       "files": [
         {
           "path": "SKILL.md",
@@ -58146,7 +58146,7 @@
         },
         {
           "path": "sections/canary.md",
-          "sha": "b751e65995d0c996325676887dadd0742e8a18f3"
+          "sha": "e74927e868d0c98db7f4e3ab40196bfdbf8f2a76"
         },
         {
           "path": "sections/canary.md.tmpl",
@@ -58588,7 +58588,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "office-hours",
-      "contentHash": "e2a81940",
+      "contentHash": "da6e91dd",
       "files": [
         {
           "path": "SKILL.md",
@@ -58616,7 +58616,7 @@
         },
         {
           "path": "sections/landscape.md",
-          "sha": "72658897077227720a01f4f4110dae628af8d349"
+          "sha": "d3521d9374994923af88a279fae60f913b86ad75"
         },
         {
           "path": "sections/landscape.md.tmpl",
@@ -58680,7 +58680,7 @@
         },
         {
           "path": "sections/third-party-actions.md",
-          "sha": "12b7245b78a82189c180bd14b014d2f169a965e3"
+          "sha": "617750a9862a557d912a9fd303b29f9ae74d41aa"
         },
         {
           "path": "sections/third-party-actions.md.tmpl",
@@ -58802,7 +58802,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "plan-ceo-review",
-      "contentHash": "0f92d170",
+      "contentHash": "e2f86460",
       "files": [
         {
           "path": "SKILL.md",
@@ -58838,7 +58838,7 @@
         },
         {
           "path": "sections/review-sections.md",
-          "sha": "a23f3fddf51955dcac67fc26721fcb0cbd3ff06c"
+          "sha": "f31b79ed00fe192686a8399433a64e27747c302b"
         },
         {
           "path": "sections/review-sections.md.tmpl",
@@ -58900,11 +58900,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "plan-devex-review",
-      "contentHash": "9d38264c",
+      "contentHash": "a3f9e2d9",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "6cc0e1532a1d79e22e923d2c783b1f6699421327"
+          "sha": "54d976b9a0ee18d014d74d9c2be3d753a549eace"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -58949,7 +58949,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "plan-eng-review",
-      "contentHash": "19ff3702",
+      "contentHash": "d0fa8665",
       "files": [
         {
           "path": "SKILL.md",
@@ -58977,7 +58977,7 @@
         },
         {
           "path": "sections/review-sections.md",
-          "sha": "2e9b178069998de3436e801473ecef47b21436a8"
+          "sha": "c0cde59f0c380e8a27839640594efed100d788c3"
         },
         {
           "path": "sections/review-sections.md.tmpl",
@@ -59225,11 +59225,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "scrape",
-      "contentHash": "7aa86181",
+      "contentHash": "d973607c",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "fbf861081740deacad464cf4716916b80300b59d"
+          "sha": "dab8c29432d076ecca1640f28d58020993ff6190"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -59267,11 +59267,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "setup-deploy",
-      "contentHash": "d7d76a8a",
+      "contentHash": "3b2090d1",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "fb24475f7981bc08ddc889134a0d609e10a50af2"
+          "sha": "c0bd0a27387ac7a95b82523eb60084aa53b0bc07"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -59382,11 +59382,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "spec",
-      "contentHash": "fceae1cd",
+      "contentHash": "053fe1db",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "28fee9967e846adbbaee8f052079e0a685048fcb"
+          "sha": "07d591a4515d099fa2deff1005efaefb69976ea7"
         },
         {
           "path": "SKILL.md.tmpl",
