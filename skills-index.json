@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": 1798440343414,
+  "generatedAt": 1798497249277,
   "skills": [
     {
       "id": "anthropics/skills@academy-guide",
@@ -55573,7 +55573,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "browse",
-      "contentHash": "b5bade06",
+      "contentHash": "e0d2b333",
       "files": [
         {
           "path": "PLAN-snapshot-dropdown-interactive.md",
@@ -55601,7 +55601,7 @@
         },
         {
           "path": "scripts/extension-id.ts",
-          "sha": "9eec2b1fbe157b576e10bef133dd1d51d9dd3dbd"
+          "sha": "85b2303987b15ab1e16fe3aaa37548cd5f4168f0"
         },
         {
           "path": "sections/command-list.md",
@@ -55628,6 +55628,10 @@
           "sha": "6610d930d338e7067fe521ee8df36423b5d361a1"
         },
         {
+          "path": "src/agent-sites.ts",
+          "sha": "b1b7823c9d3b9ba8260141714044f317675d45ee"
+        },
+        {
           "path": "src/audit.ts",
           "sha": "77eb430de2e53aea6c4f5cd3af1d1af560d5f3d4"
         },
@@ -55637,7 +55641,7 @@
         },
         {
           "path": "src/browser-manager.ts",
-          "sha": "a2eef2f0ed1e951c06e47ca400aa209e836d6a4e"
+          "sha": "02ee0a1eaa5bd589831becb273511ffe87342111"
         },
         {
           "path": "src/browser-skill-commands.ts",
@@ -55657,7 +55661,7 @@
         },
         {
           "path": "src/buffers.ts",
-          "sha": "ee601d7251591538b3ce956e34a16cf7fe374e70"
+          "sha": "b37ce4be0520513625a6a8acbd59fda079474088"
         },
         {
           "path": "src/bun-child-config.ts",
@@ -55673,7 +55677,7 @@
         },
         {
           "path": "src/cdp-bridge.ts",
-          "sha": "3e03f37a93b0760b63ed580f7e8fe4f01ac569cb"
+          "sha": "7051d421b7616a3c910514315930822ca4a4a97a"
         },
         {
           "path": "src/cdp-commands.ts",
@@ -55685,7 +55689,7 @@
         },
         {
           "path": "src/checked-redirects.ts",
-          "sha": "bc1b868ad5ecd4d1bdeae4976081045bb43a40b7"
+          "sha": "1cd57dd88f188e24fe90aacb619b5fa408a46b9d"
         },
         {
           "path": "src/chromium-profiles.ts",
@@ -55693,7 +55697,7 @@
         },
         {
           "path": "src/chromium-sandbox.ts",
-          "sha": "a00be9fef21994a7388bd3d79b3ab26a5c3fc77b"
+          "sha": "5d5d070f18bc5d6986071020e2b4a9f19ec00d8d"
         },
         {
           "path": "src/claude-bin.ts",
@@ -55705,7 +55709,7 @@
         },
         {
           "path": "src/cli.ts",
-          "sha": "f6c41b4cb2caa879cc28326da79a9eb369cf4fd2"
+          "sha": "081e913b8a19a65bb607ef52041cc0f13ab1fbf3"
         },
         {
           "path": "src/cloud-sync.ts",
@@ -55781,7 +55785,7 @@
         },
         {
           "path": "src/extension-id.ts",
-          "sha": "e921797c7b8c707f846abc480f43b21e3bdb58d5"
+          "sha": "3634fc6b9eb458dfd8d2abe3a3ea534edec179e9"
         },
         {
           "path": "src/file-permissions.ts",
@@ -55805,15 +55809,23 @@
         },
         {
           "path": "src/meta-commands.ts",
-          "sha": "c6319d99503777da9ea3a696a299859ae0f6034e"
+          "sha": "c23f63b1a22bdc399260ca719efc1158fb75dd9b"
         },
         {
           "path": "src/network-capture.ts",
-          "sha": "48dc5a3bd47b37ae60d72010e57fbf24e82d315a"
+          "sha": "249c8ff5b522947b7708aa2f36a06d48201be666"
+        },
+        {
+          "path": "src/panel-key-cli.ts",
+          "sha": "c556579245d4f06dc697d6a785a4acf8c1a34767"
+        },
+        {
+          "path": "src/panel-key.ts",
+          "sha": "80f5ca1a95c970070420d040f5ef8adf4875f5c6"
         },
         {
           "path": "src/path-security.ts",
-          "sha": "a20423da7e79d2fa073907575a16ae7304e57135"
+          "sha": "8b8c6cd6e174eafa68cf885fabbfad2fc5182176"
         },
         {
           "path": "src/platform.ts",
@@ -55849,7 +55861,7 @@
         },
         {
           "path": "src/read-commands.ts",
-          "sha": "6934cb6812de8b8d49621b410d70dd22eedfaf44"
+          "sha": "4ff3790f9227cd3616d9b93a933be1d4507f7ce7"
         },
         {
           "path": "src/routes/activity.ts",
@@ -55861,15 +55873,15 @@
         },
         {
           "path": "src/routes/core.ts",
-          "sha": "67ac5df98df651c92511c908a3b3cc2cafeac093"
+          "sha": "094ec49e2dc35a9356ec17c0110d5fe594b87ae5"
         },
         {
           "path": "src/routes/files.ts",
-          "sha": "cc43a0485836028e226545e013cb20308bcadd17"
+          "sha": "27492fba080277da8d3f80d964c97fa0b376ff99"
         },
         {
           "path": "src/routes/index.ts",
-          "sha": "dea0eabf97c1149e65574406af6d6469bd715b31"
+          "sha": "cd8112d9f62b7bf1c2ed6c0afb9b506d48a1cefa"
         },
         {
           "path": "src/routes/inspector.ts",
@@ -55880,12 +55892,16 @@
           "sha": "91ff66760359b23c6f36f744de7f55f8b181d03b"
         },
         {
+          "path": "src/routes/panel.ts",
+          "sha": "876856fc348a42753ed595bd8371475da12b33ff"
+        },
+        {
           "path": "src/routes/pty.ts",
           "sha": "b3a1522e4e3ed4d6cf2efeb208b82796cadaa161"
         },
         {
           "path": "src/routes/table.ts",
-          "sha": "d6e2f8439266636de311379599239eac235afae6"
+          "sha": "435f8b2db50130c6a435208d9f13ab1918db433c"
         },
         {
           "path": "src/routes/tokens.ts",
@@ -55893,7 +55909,7 @@
         },
         {
           "path": "src/routes/tunnel.ts",
-          "sha": "32c4ab5222a0ab16fc6a544bb58c0296d56b04aa"
+          "sha": "dee9c65cad1bdd4d4ebb538f3bcc5e22a2537c4d"
         },
         {
           "path": "src/run-code-cdp-allowlist.ts",
@@ -55937,7 +55953,7 @@
         },
         {
           "path": "src/server.ts",
-          "sha": "fe1843edc58a10f6b1c88b0352c190df188e352c"
+          "sha": "4669ddbdc992939f5e4eb530eff0e41d277f6755"
         },
         {
           "path": "src/session-cookie-store.ts",
@@ -55956,6 +55972,10 @@
           "sha": "ee0de452797537fbbfbe687464699c865311d8e7"
         },
         {
+          "path": "src/site-guard.ts",
+          "sha": "f2227f48af0ab491ae4ddf9a482cd0a6a16de831"
+        },
+        {
           "path": "src/skill-token.ts",
           "sha": "4cf876081f385daedd913e0eb26bae9267793dda"
         },
@@ -55965,7 +55985,7 @@
         },
         {
           "path": "src/snapshot.ts",
-          "sha": "f5b2850439c3ea424f6380e27e80dd7d662d9271"
+          "sha": "0e1bb87fcf817820769d9cef61c41ced8271be10"
         },
         {
           "path": "src/socks-bridge.ts",
@@ -55985,7 +56005,7 @@
         },
         {
           "path": "src/tab-session.ts",
-          "sha": "47cfb5837f1e3443195a11b61790cbed360119fc"
+          "sha": "f3026d882c6ab164524d1ab6fe1ef78b59452b78"
         },
         {
           "path": "src/telemetry.ts",
@@ -56017,7 +56037,7 @@
         },
         {
           "path": "src/url-validation.ts",
-          "sha": "cf7088cd4a416d1d65b8a89aec8c556c4971cb6d"
+          "sha": "506f8c07bfea4b2437db2d9afd82192cc661a1e8"
         },
         {
           "path": "src/welcome.html",
@@ -56025,7 +56045,7 @@
         },
         {
           "path": "src/write-commands.ts",
-          "sha": "4a91b3a60919b179d5700396c6bf2cebc84229d7"
+          "sha": "36c82727f23baae996ba15201c37113e52beb3c4"
         },
         {
           "path": "src/xprotect-heal.ts",
@@ -56046,6 +56066,10 @@
         {
           "path": "test/adversarial-security.test.ts",
           "sha": "46b52a26f5c08b076388e98fd0185c764e07f2e9"
+        },
+        {
+          "path": "test/agent-sites.test.ts",
+          "sha": "981df8c6630de893dd0161bf96515fd2bdeb8770"
         },
         {
           "path": "test/audit-redaction.test.ts",
@@ -56073,7 +56097,7 @@
         },
         {
           "path": "test/browser-manager-unit.test.ts",
-          "sha": "77ab4c0936224cddd4adaa679182dccf0d0aeafb"
+          "sha": "3bfb905a58a7b73b8fae4509af62144e627f8ca0"
         },
         {
           "path": "test/browser-skill-commands.test.ts",
@@ -56149,7 +56173,7 @@
         },
         {
           "path": "test/chromium-sandbox.test.ts",
-          "sha": "8ea1a5debcb268f65055070cb1686f303d84ed00"
+          "sha": "a860438973e3b6ba4309c259c6f192c89c84086c"
         },
         {
           "path": "test/claude-bin.test.ts",
@@ -56309,7 +56333,7 @@
         },
         {
           "path": "test/dual-listener.test.ts",
-          "sha": "47f1f5fbf9ba0b6afa087a8c9f817302bb3d5c8f"
+          "sha": "4845471b7c28efee0a62737cd517c49294af4ae3"
         },
         {
           "path": "test/dx-polish.test.ts",
@@ -56321,11 +56345,11 @@
         },
         {
           "path": "test/extension-sender-auth.test.ts",
-          "sha": "80edef2e34f68fe8c6dc1f38893d2d79427ce7ca"
+          "sha": "3cdea868fd84ec7b67935dad3e5a71528f64a35a"
         },
         {
           "path": "test/extension-token.test.ts",
-          "sha": "87dcffd96b921d8ac5b78ea297c784f01283082a"
+          "sha": "e6492997406a778111775ac2d8a47f7723af877f"
         },
         {
           "path": "test/file-drop.test.ts",
@@ -56525,7 +56549,7 @@
         },
         {
           "path": "test/pair-agent-e2e.test.ts",
-          "sha": "52f6bfe1809752ed7776f8a066670bb61ed9e7a4"
+          "sha": "a6e8c7c54e0bc5f6296ab88a3a77ae6c078e4548"
         },
         {
           "path": "test/pair-agent-optin-gate.test.ts",
@@ -56534,6 +56558,10 @@
         {
           "path": "test/pair-agent-tunnel-eval.test.ts",
           "sha": "309d6d78e7292f26a3e11eb1e6dd971e7b9552c2"
+        },
+        {
+          "path": "test/panel-key.test.ts",
+          "sha": "e437e656fde2104edabdb262082013f35f38545a"
         },
         {
           "path": "test/path-security-realpath.test.ts",
@@ -56621,7 +56649,7 @@
         },
         {
           "path": "test/route-test-harness.ts",
-          "sha": "137dab742b70e99ba7b6fa0eeb586b2f26726ba7"
+          "sha": "3fd0ed53691bbd41b48960775713bc17603c211c"
         },
         {
           "path": "test/run-code-cdp-proxy.test.ts",
@@ -56629,11 +56657,11 @@
         },
         {
           "path": "test/run-code-cli.test.ts",
-          "sha": "97284bf6b08ad0892723f4cc16c0decb3426aca7"
+          "sha": "fa2f5108ba4d10ccf77662439840c943239bbd80"
         },
         {
           "path": "test/run-code.test.ts",
-          "sha": "32c04e05e19c60c0959aa8ad74f4658d97639118"
+          "sha": "fbf780bc1bc04791173b47149393f5e19776fde4"
         },
         {
           "path": "test/runtime-root-server-bundle.test.ts",
@@ -56665,7 +56693,7 @@
         },
         {
           "path": "test/server-auth.test.ts",
-          "sha": "204fbefca61a6260fed1912f52454d3d36ffbbe2"
+          "sha": "e1c99f7eb29dcd815a133da3e8bcd3975275c4b0"
         },
         {
           "path": "test/server-embedder-terminal-port.test.ts",
@@ -56701,7 +56729,7 @@
         },
         {
           "path": "test/server-route-auth-blackbox.test.ts",
-          "sha": "4a050384649e3892b1c63fdb8701826a22dbb892"
+          "sha": "c6632cb049045d5138f40b9b1d2f8cc4f76127aa"
         },
         {
           "path": "test/server-route-dispatch-ratchet.test.ts",
@@ -56709,7 +56737,7 @@
         },
         {
           "path": "test/server-route-table.test.ts",
-          "sha": "17e46327ceff9279431bd9f567d418d69972a32e"
+          "sha": "278970c5165b7f82fdf999cae56048e3d77749bf"
         },
         {
           "path": "test/server-sanitize-surrogates.test.ts",
@@ -56749,7 +56777,7 @@
         },
         {
           "path": "test/sidepanel-page-text.test.ts",
-          "sha": "58e9018b14d840b7a515db42e2c8c1cac34451fc"
+          "sha": "64d956c028caad8edc68ec55598134298d23fde3"
         },
         {
           "path": "test/sidepanel-patient-autoconnect.test.ts",
@@ -57061,15 +57089,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "captain",
-      "contentHash": "411bc45b",
+      "contentHash": "4f996c11",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "748a77c5b7397fa2002ff16f1a27f512d053109b"
+          "sha": "4e5342e676df1762bc4eb6147cf894ec5d566e62"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "35ecb9c69c1cca6523137cfd121f91c878157539"
+          "sha": "7834a0213a8edf77ac87991cb8538c62404516ce"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/captain"
@@ -57115,19 +57143,19 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "careful",
-      "contentHash": "d64e232d",
+      "contentHash": "3c57501d",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "b0339fe0af6b26ea80b5863d351b2af4bb6d96fe"
+          "sha": "c66237dab1d64bd044b027e54434fd5d2072d4f9"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "d84df71bbeddffa1ef220001876d00ca1f65d371"
+          "sha": "4afc4984ff77ee3cf5a8cf65b0f1f841687dd875"
         },
         {
           "path": "bin/check-careful.sh",
-          "sha": "c648df7d98a2fff7e7267650a0167ffcbb7ec3f8"
+          "sha": "fe80849984ea17259a34b9294cf35a90dec10d12"
         },
         {
           "path": "bin/hook-extract.sh",
@@ -57140,6 +57168,10 @@
         {
           "path": "bin/mask-search-pattern.awk",
           "sha": "8e165f77808dbd34ae828ea037fa35c638941fa2"
+        },
+        {
+          "path": "bin/shell-words.awk",
+          "sha": "4227d1c16585201590dce531551497eabf5d0bbd"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/careful"
@@ -57181,7 +57213,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "codex",
-      "contentHash": "80a5bc0d",
+      "contentHash": "9d432b99",
       "files": [
         {
           "path": "SKILL.md",
@@ -57201,11 +57233,11 @@
         },
         {
           "path": "sections/consult-mode.md",
-          "sha": "6ece37bd8d4fe1f91282b20e4debedded6e77630"
+          "sha": "1cf37ac9367836d0f850d2197597104d8e09f9c3"
         },
         {
           "path": "sections/consult-mode.md.tmpl",
-          "sha": "569f574840f857f75b0cbef4b0d8818d51020fb8"
+          "sha": "a98a13d5a8b5e66feaace33f98d707c52d0f3445"
         },
         {
           "path": "sections/manifest.json",
@@ -59010,15 +59042,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "plan-tune",
-      "contentHash": "799f1303",
+      "contentHash": "0998dd74",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "9b81e25e31ebfa3ee49d5abbc80e505f0839ab91"
+          "sha": "bbff89bbf4b0df08db2e7f085213355a5ebd4027"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "51334eae782710bcc5ffa33a86700b464fc12924"
+          "sha": "87fb1d754cdcd0ebc922eee692e0b27345d3335f"
         },
         {
           "path": "sections/preamble.md",
@@ -59151,7 +59183,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "review",
-      "contentHash": "89fdc050",
+      "contentHash": "155506c1",
       "files": [
         {
           "path": "SKILL.md",
@@ -59159,7 +59191,7 @@
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "47b042b8ecb1b78944df5e57fc15be5c696dfb19"
+          "sha": "c5eca7ae4872d5c4f0443f7a9f8fc30d6349ce7a"
         },
         {
           "path": "TODOS-format.md",
@@ -59175,7 +59207,7 @@
         },
         {
           "path": "second-look.md",
-          "sha": "fd8e18110c2bdb7f55102f7fb602f916f72054a1"
+          "sha": "75eb83a2456a1875876d79a91ed3e7dd47dc738a"
         },
         {
           "path": "sections/edge-case-audit.md",
@@ -59216,19 +59248,19 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "runaway-stopper",
-      "contentHash": "58c97ea0",
+      "contentHash": "8fa31eca",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "9ca0cf1276c5ec19760c6d2c34972b8c6253574a"
+          "sha": "00076db61371dec9f19b3db5ef58f22f936d4f11"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "f91f1b04de7e78ae56d1163187524f0beb512bf6"
+          "sha": "d8d23f26cbc7f58c01f635f85b29599d8c193cf9"
         },
         {
           "path": "check.js",
-          "sha": "a6f940be108a1afcfd34559583d0bc1e8dfa2972"
+          "sha": "11db4b57a453938f8be800a4f14806649d46a70d"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/runaway-stopper"
@@ -59308,19 +59340,19 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "setup-gbrain",
-      "contentHash": "cb395e52",
+      "contentHash": "fdc987f4",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "8b8e2a10ac05e8873b4775906cd2a322473ba0e9"
+          "sha": "bfad7a7f4caa83f8ed8c515e8c32a8913c509108"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "2e64051ea7790cb63fa6a1f6e1e0fd36c3671480"
+          "sha": "c7f1f34ab2e8f72d873bf2793eb7187fe6e50cf5"
         },
         {
           "path": "memory.md",
-          "sha": "40a6e137912a82465e7a7ac657f86b37eb4409bd"
+          "sha": "6ffa7fec0efdf8d6a133d3f80e28dde601cf8350"
         },
         {
           "path": "sections/brain-init.md",
