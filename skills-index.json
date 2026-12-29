@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": 1798528572735,
+  "generatedAt": 1798574536672,
   "skills": [
     {
       "id": "anthropics/skills@academy-guide",
@@ -55471,6 +55471,47 @@
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/warp-eval"
     },
     {
+      "id": "garrytan/gstack@autoplan",
+      "trust": "trusted",
+      "name": "autoplan",
+      "description": "One plan, one approval, before coding a feature: CEO, design, eng and DX in one pass, then one read by another model. Use for: autoplan, review plan. (gstack)",
+      "repo": "garrytan/gstack",
+      "ref": "HEAD",
+      "path": "autoplan",
+      "contentHash": "ff4dad1b",
+      "files": [
+        {
+          "path": "DRIVER.md",
+          "sha": "3701639d668d5f64d2599d694b2a3da2d0540668"
+        },
+        {
+          "path": "DRIVER.md.tmpl",
+          "sha": "02954951b9542a28fb40cd2cf2813f5467e65109"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "31f386a9ca4cbc640ab5d932cfc8a31f9f582132"
+        },
+        {
+          "path": "SKILL.md.tmpl",
+          "sha": "bdab82b180001db89206284c0ac66b54cbe86970"
+        },
+        {
+          "path": "bin/phase-publication-hook",
+          "sha": "b0ea450e3a65724c8b388d932cf57fa89dbd3387"
+        },
+        {
+          "path": "sections/preamble.md",
+          "sha": "bf6c7ca08361a52058125dcf4bdfe376cfdb4a69"
+        },
+        {
+          "path": "shadow-decider.md",
+          "sha": "b26bf91f0fd69a761030ca9ffe85dee204eeffcc"
+        }
+      ],
+      "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/autoplan"
+    },
+    {
       "id": "garrytan/gstack@benchmark-models",
       "trust": "trusted",
       "name": "benchmark-models",
@@ -57110,19 +57151,23 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "careful",
-      "contentHash": "c7f69ed1",
+      "contentHash": "b48d98cf",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "c66237dab1d64bd044b027e54434fd5d2072d4f9"
+          "sha": "9dd04d9aef78fc9363d9b50be4ec21d060efdef6"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "4afc4984ff77ee3cf5a8cf65b0f1f841687dd875"
+          "sha": "04d6db0a96af7ffb1ff339e891776fb7ca0bf9a2"
+        },
+        {
+          "path": "bin/careful-session.sh",
+          "sha": "5882641edf7abb643ce9f925dd533bf421e3b930"
         },
         {
           "path": "bin/check-careful.sh",
-          "sha": "bd912694a5e778894b5a4f4b499e080d8bba7837"
+          "sha": "a46755f619209b426ec62b1a7593bb856efb8360"
         },
         {
           "path": "bin/hook-extract.sh",
@@ -57138,7 +57183,7 @@
         },
         {
           "path": "bin/shell-words.awk",
-          "sha": "4227d1c16585201590dce531551497eabf5d0bbd"
+          "sha": "907d57b91545c60ee03eb943b7a79fe03dc6a00e"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/careful"
@@ -57790,15 +57835,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "guard",
-      "contentHash": "caed8b7c",
+      "contentHash": "102b8fe4",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "9e8981d4a0fbcab7f4efad508a815652b22fe564"
+          "sha": "1beee2a2aa112f3ac5af98e1b72c137146a4a24d"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "05b267c41e2bb804075700cf8ff53381b8785059"
+          "sha": "cb9cc198605b75fda214d7d11ec1e8ecda0b4b39"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/guard"
@@ -58125,59 +58170,23 @@
       "id": "garrytan/gstack@land-and-deploy",
       "trust": "trusted",
       "name": "land-and-deploy",
-      "description": "Land and deploy workflow. Use for: merge and deploy, land the pr, ship to production. (gstack)",
+      "description": "Merge a pull request once its checks pass, release it, and use what changed on the live site, now and ten minutes later. Use for: merge and deploy. (gstack)",
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "land-and-deploy",
-      "contentHash": "14f35b2f",
+      "contentHash": "df2af106",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "b0f070a34db259e1c69f3facdb227a69f0d619ad"
+          "sha": "a4f5ed53800022e9589bd8ae0af694a042f3a366"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "634ccd1340ac8f0d0ac5a7506cd33f804e70f21d"
-        },
-        {
-          "path": "sections/canary.md",
-          "sha": "f2dc77da948265fd39deb32c70ca712f3fa71c78"
-        },
-        {
-          "path": "sections/canary.md.tmpl",
-          "sha": "40153df3d5679142078e6c5f5357f27c695b7e4c"
-        },
-        {
-          "path": "sections/first-run-validation.md",
-          "sha": "105b0e6264a417168ce433ced54174f38e689755"
-        },
-        {
-          "path": "sections/first-run-validation.md.tmpl",
-          "sha": "d2a6d9039b88539b52129064da9acfa7b585f6b6"
-        },
-        {
-          "path": "sections/manifest.json",
-          "sha": "7ffa63771fef1edbe0ebd13114b939838b37f5d1"
-        },
-        {
-          "path": "sections/merge-and-deploy.md",
-          "sha": "5fceece673a368c4932dfb8f68be789408f94f17"
-        },
-        {
-          "path": "sections/merge-and-deploy.md.tmpl",
-          "sha": "0732601eaccff76e7ed6f5a7649c63e675b5c764"
+          "sha": "e64923d2b2ead1e6edb78c0bca7a7c5db13690d9"
         },
         {
           "path": "sections/preamble.md",
           "sha": "bf6c7ca08361a52058125dcf4bdfe376cfdb4a69"
-        },
-        {
-          "path": "sections/readiness-gate.md",
-          "sha": "52fddfba96686db751fa66117631c8d4ef46dfc7"
-        },
-        {
-          "path": "sections/readiness-gate.md.tmpl",
-          "sha": "a00a8b8521105ab971389c82b2b7688abd647c23"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/land-and-deploy"
@@ -58583,7 +58592,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "office-hours",
-      "contentHash": "faded8a3",
+      "contentHash": "12e956e6",
       "files": [
         {
           "path": "SKILL.md",
@@ -58603,11 +58612,11 @@
         },
         {
           "path": "sections/design-and-handoff.md",
-          "sha": "0c37d8482c41689ceed81eded81abda1a445f357"
+          "sha": "91e17d6a6385830b3fa01ef4bd28fe1d0b130cd1"
         },
         {
           "path": "sections/design-and-handoff.md.tmpl",
-          "sha": "d7eb147aaac053acd2cb5a6fbd6d460fce544609"
+          "sha": "af0b193cf20642456654ccbc6e6c20de42d2ecb9"
         },
         {
           "path": "sections/landscape.md",
@@ -58940,43 +58949,23 @@
       "id": "garrytan/gstack@plan-eng-review",
       "trust": "trusted",
       "name": "plan-eng-review",
-      "description": "Use when planning a feature or reviewing a plan: locks in architecture, data flow, edge cases, tests. Use for: plan a feature, review architecture. (gstack)",
+      "description": "Makes a plan ready to build: checks it against the code, finds what it forgot (existing data, parallel runs, half-failed steps) and fixes the plan. (gstack)",
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "plan-eng-review",
-      "contentHash": "d0fa8665",
+      "contentHash": "98bf7fa9",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "0eb944a818ad143a507b94f0435734cdad0df41f"
+          "sha": "afbe8f5fece579a3997178e2b3f1c98c837ba55b"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "3292eee5c23eb088309a77ad6ad4bf613337ba0d"
-        },
-        {
-          "path": "sections/checklist.md",
-          "sha": "f1c73f08cda84ddf1f7ffc7e7e46f435ee000f3f"
-        },
-        {
-          "path": "sections/checklist.md.tmpl",
-          "sha": "dc7fc2328d24ac81e14b0aa1ff7e59a6c7da77ef"
-        },
-        {
-          "path": "sections/manifest.json",
-          "sha": "f88093d66d435997d89790742d97755ad13b4fc9"
+          "sha": "284e4d82bd7aa95e209ed1c172988f8e1b2a49a9"
         },
         {
           "path": "sections/preamble.md",
           "sha": "bf6c7ca08361a52058125dcf4bdfe376cfdb4a69"
-        },
-        {
-          "path": "sections/review-sections.md",
-          "sha": "c0cde59f0c380e8a27839640594efed100d788c3"
-        },
-        {
-          "path": "sections/review-sections.md.tmpl",
-          "sha": "a193343383ec1848c89ad43468be4290b40ea802"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/plan-eng-review"
@@ -59055,15 +59044,15 @@
       "id": "garrytan/gstack@gstack-plan",
       "trust": "trusted",
       "name": "gstack-plan",
-      "description": "Use before building a feature: challenge the scope, then review architecture, code quality, tests and performance, and end with a plan to build. (gstack)",
+      "description": "Use before building a feature: check the plan against the code, find what it forgot, and put the fixes in. (gstack)",
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "qm/sandbox/skills/gstack-plan",
-      "contentHash": "4752b333",
+      "contentHash": "7cfd6cdd",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "cfd09bf39b3aac7c787318f5ffea81a105a0f930"
+          "sha": "3ee959672a0e757d3c2848d83827c209a5375d47"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/qm/sandbox/skills/gstack-plan"
@@ -59262,15 +59251,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "setup-deploy",
-      "contentHash": "3b2090d1",
+      "contentHash": "b634c3d2",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "c0bd0a27387ac7a95b82523eb60084aa53b0bc07"
+          "sha": "918cc540fc68b26dc3257cb0fbc6016f1468a7d6"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "38b06b6399030901ee2e0c2f26baceca28d695ad"
+          "sha": "f0f4f31f65374e1bff3689c9f2d9ea89549a27a6"
         },
         {
           "path": "sections/preamble.md",
@@ -59439,15 +59428,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "test-audit",
-      "contentHash": "32a1d3fb",
+      "contentHash": "741ca97e",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "ee6cda0a8361953afdda97548ac77756df236f01"
+          "sha": "72cd5a248bb9e0eb52beab48a854e6d8f2e6444a"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "206e222303d7a10e2c2637658ca0d7b6ffc8bd92"
+          "sha": "5cc50a4936f12db082397a1c6d9262376a28341a"
         },
         {
           "path": "sections/preamble.md",
