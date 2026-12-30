@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": 1798612625888,
+  "generatedAt": 1798659551724,
   "skills": [
     {
       "id": "anthropics/skills@academy-guide",
@@ -6204,11 +6204,11 @@
       "repo": "huggingface/skills",
       "ref": "HEAD",
       "path": "skills/hf-cli",
-      "contentHash": "b62e91be",
+      "contentHash": "fdfd7e90",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "7082a7dff3cc389078970bb8df77a8e91799b9d0"
+          "sha": "e93572d0e9e314fe4f92ce8323036d65a019fa4e"
         }
       ],
       "webUrl": "https://github.com/huggingface/skills/tree/HEAD/skills/hf-cli"
@@ -23223,6 +23223,55 @@
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/dali-dynamic-mode"
     },
     {
+      "id": "NVIDIA/skills@dali",
+      "trust": "trusted",
+      "name": "dali",
+      "description": "Use when writing or changing DL data loading, decoding, preprocessing or augmentation, or when DL training or inference is slow. Picks the DALI API. Not for generic ETL, bug fixes or model-side optimization.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "skills/dali",
+      "contentHash": "a5bce0d8",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "73a7d30b04a6e5f2bf777ab483c727cb23ce932b"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "bdb359fa2b5fe1b3fce0d24a2d5595b7811f012f"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "sha": "e9e3e2a237c90c5110673bd48be7f5021cc31c10"
+        },
+        {
+          "path": "evals/config.yml",
+          "sha": "170a5e1d24429bbbfa449e0d9186949bf62657e0"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "fb616d6b35d3e4fc5e87b00511bf0fb076c2eb21"
+        },
+        {
+          "path": "evals/files/timm_augmix_crash.log",
+          "sha": "f4e06aa41863c662d0806d514430c4261c4f9538"
+        },
+        {
+          "path": "references/migration-validation.md",
+          "sha": "d0873cf26ca42f80f4e9e2638db64edaec0df9ea"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "45fc4bfebfbf74a799f4b31b1ca1315e52d08170"
+        },
+        {
+          "path": "skill.oms.sig",
+          "sha": "bf9f1b8925ecbcb161398034bd70ad48f672f57b"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/dali"
+    },
+    {
       "id": "NVIDIA/skills@daqiri-onboarding",
       "trust": "trusted",
       "name": "daqiri-onboarding",
@@ -23375,6 +23424,72 @@
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/data-designer"
+    },
+    {
+      "id": "NVIDIA/skills@data-loading-bottleneck",
+      "trust": "trusted",
+      "name": "data-loading-bottleneck",
+      "description": "Diagnose input-bound PyTorch training. Use for low or bursty GPU utilization, slow batches, num_workers tuning, preprocessing regressions, or input stalls. Not for model/kernel optimization.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "skills/data-loading-bottleneck",
+      "contentHash": "fbc39742",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "2649ed7301b50291c9f59b10f3d7a949d4f8dfa0"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "46edf189cc771b8c2511d720a1808cb9f8b13df0"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "sha": "6126aa2f4e9cf04908b254dc161e9149e95ebdd7"
+        },
+        {
+          "path": "assets/report-template.md",
+          "sha": "49186547ad4173da5ddb1d502b4a6006bdbffccb"
+        },
+        {
+          "path": "evals/.reference/Dockerfile.dali-gpu-image",
+          "sha": "3ab4f392e9ac3e548ee76bd4c2d46b4775f840d3"
+        },
+        {
+          "path": "evals/config.yml",
+          "sha": "e86a9476e2f204834bd31a93091ec8feea762d47"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "c5bf3c51e0a6bb003678050773f1a6ffe7fb73c1"
+        },
+        {
+          "path": "references/profiling.md",
+          "sha": "d7fa7472c8d2c013d6c9576b466de3b14e0385cb"
+        },
+        {
+          "path": "references/pytorch-dali.md",
+          "sha": "ee6a3e5f5d82812cb0060c6921daf8f04564ecdf"
+        },
+        {
+          "path": "scripts/collect_preflight.py",
+          "sha": "4aede07ff92676f7d8393ad92083f842b14affd3"
+        },
+        {
+          "path": "scripts/summarize_nsys.py",
+          "sha": "32347ddc823db159c1128270ee4c0cdcfef3375a"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "6a02b4494dd59daec9b818700199c37e7e6db09c"
+        },
+        {
+          "path": "skill.oms.sig",
+          "sha": "80f9d2b0a4df7cd636654a1f8af66cbec1ed069d"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/data-loading-bottleneck",
+      "version": "1.0.0"
     },
     {
       "id": "NVIDIA/skills@deepstream-dev",
@@ -55535,23 +55650,23 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "autoplan",
-      "contentHash": "ff4dad1b",
+      "contentHash": "d14ec679",
       "files": [
         {
           "path": "DRIVER.md",
-          "sha": "3701639d668d5f64d2599d694b2a3da2d0540668"
+          "sha": "076e2441d0fa335c435fb26b4989e98ecd9646ae"
         },
         {
           "path": "DRIVER.md.tmpl",
-          "sha": "02954951b9542a28fb40cd2cf2813f5467e65109"
+          "sha": "472afa1d75c704df1a360951e98c18bc967f8a88"
         },
         {
           "path": "SKILL.md",
-          "sha": "31f386a9ca4cbc640ab5d932cfc8a31f9f582132"
+          "sha": "0acc3837d0bbab8bc1ede3fc1f3cac000b14b486"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "bdab82b180001db89206284c0ac66b54cbe86970"
+          "sha": "13dcda797492a89eb2435f4f6e5f756ea4b55832"
         },
         {
           "path": "bin/phase-publication-hook",
@@ -55593,19 +55708,19 @@
       "id": "garrytan/gstack@benchmark",
       "trust": "trusted",
       "name": "benchmark",
-      "description": "Check web page speed against a baseline; --hunt finds slow code and proves each speedup. Use for: web performance benchmark, check page speed. (gstack)",
+      "description": "Check web page speed, or find slow code and prove each speedup (--hunt). Use for: web performance benchmark. (gstack)",
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "benchmark",
-      "contentHash": "dbce1c39",
+      "contentHash": "df41f32b",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "b2406b4103b117dfd6eb3159860f6e1c01954966"
+          "sha": "184f54907477b1fdbd8c7a241a7d6ba5f98d8133"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "d1aa7fa9e7c81345a56bacb6ec3032a3cee77f7a"
+          "sha": "b1c5c0db44c228018c6de83ea3c515d9f0e034f1"
         },
         {
           "path": "sections/manifest.json",
@@ -55621,11 +55736,11 @@
         },
         {
           "path": "sections/win-hunt.md",
-          "sha": "b69b4fd36fd397e414875d003e515d91ffabcc86"
+          "sha": "7f32f51ecdf3880a1dcb6807e61bfaa8228fb88a"
         },
         {
           "path": "sections/win-hunt.md.tmpl",
-          "sha": "5e64d4567d78fa86b0b42f311614f01817634095"
+          "sha": "fb357bbc8b446a535827b28dbf2b1bdbdaace90a"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/benchmark"
@@ -55638,7 +55753,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "browse",
-      "contentHash": "1d61476b",
+      "contentHash": "a744566c",
       "files": [
         {
           "path": "PLAN-snapshot-dropdown-interactive.md",
@@ -55770,7 +55885,7 @@
         },
         {
           "path": "src/clean-text.ts",
-          "sha": "e02b3fe2ce8ab77340403ccf1205d5e8e7266c37"
+          "sha": "e6343f2ca542b8893362200ed2a7113bbd7c74b8"
         },
         {
           "path": "src/cli.ts",
@@ -55790,7 +55905,7 @@
         },
         {
           "path": "src/content-security.ts",
-          "sha": "87173e671576687758d9835e2442e6ee40ad031e"
+          "sha": "8bb74793c3e5b3e4766b09b8e260fd912f6c91e7"
         },
         {
           "path": "src/cookie-auth-verification.ts",
@@ -55926,7 +56041,7 @@
         },
         {
           "path": "src/read-commands.ts",
-          "sha": "4ff3790f9227cd3616d9b93a933be1d4507f7ce7"
+          "sha": "497956099963a5f8690d956b325b5285da62deec"
         },
         {
           "path": "src/routes/activity.ts",
@@ -56018,7 +56133,7 @@
         },
         {
           "path": "src/server.ts",
-          "sha": "17a866cb4bc7a0d8b6d5f64c2c419cb74b41db2a"
+          "sha": "1818158eadff0e2387cde0504f3a3392eb7a5b8b"
         },
         {
           "path": "src/session-cookie-store.ts",
@@ -56050,7 +56165,7 @@
         },
         {
           "path": "src/snapshot.ts",
-          "sha": "ce70c961b927168abaeec40db24313afe3ded7e7"
+          "sha": "59532785e3715d2e041e7a5bc640c7baa71ceb46"
         },
         {
           "path": "src/socks-bridge.ts",
@@ -56134,7 +56249,7 @@
         },
         {
           "path": "test/agent-sites.test.ts",
-          "sha": "981df8c6630de893dd0161bf96515fd2bdeb8770"
+          "sha": "41706c3fdb7c3838b3ef74e6d502684677394a07"
         },
         {
           "path": "test/audit-redaction.test.ts",
@@ -56246,7 +56361,7 @@
         },
         {
           "path": "test/clean-text-layout.test.ts",
-          "sha": "c77d9b1e7c823e9183470a6499aa45cb05c94464"
+          "sha": "aabc20bb7915b6f98c4d19343e1c6e7936c7b970"
         },
         {
           "path": "test/cli-chain-stdin.test.ts",
@@ -56874,7 +56989,7 @@
         },
         {
           "path": "test/snapshot.test.ts",
-          "sha": "02cb7dce618bc86d9fd40179f4ad923e077ba42a"
+          "sha": "3f0d1d03b778ef975d96aa1b3471d75963bf638b"
         },
         {
           "path": "test/socks-bridge.test.ts",
@@ -57162,15 +57277,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "captain",
-      "contentHash": "936514f0",
+      "contentHash": "a52d42de",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "5a4df85444550e83e1589ed478329ecf445397d2"
+          "sha": "93dd9ea1709100e9e579a219065c05d646e38e08"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "d8ea3935b104fae512d5df4a3b0e2b4d6024e636"
+          "sha": "e13deca474340107b4c78bcf3033341117872ab1"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/captain"
@@ -57290,11 +57405,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "codex",
-      "contentHash": "9d432b99",
+      "contentHash": "7b849e2c",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "cca09728d0500ebf74caee9caef27dbac3f1f9e1"
+          "sha": "6a80b2d64b40f7a80eeae1913540cb564fcaebf0"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -57455,15 +57570,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "design-html",
-      "contentHash": "a4378f65",
+      "contentHash": "e5685acb",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "676cae585f327fd2921799046d76af42f5024129"
+          "sha": "360bd802c8c1927515facf06d2fe6dd802ef6ad8"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "3d606605396f73492f2431c35fc6e47cfede433a"
+          "sha": "a3fda0af335f332fa945d34e01d025d81018ff5d"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/design-html"
@@ -57607,15 +57722,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "deslop-shared-libs",
-      "contentHash": "2d39f738",
+      "contentHash": "46b987fa",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "22296d1dee43ce8c3910f0262c839e014a6f1821"
+          "sha": "45dc0b7a8bb71e949ab79768f8b0236930826fe1"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "fd39ec128152cdf6cecd32a49c0256061680bd59"
+          "sha": "ae8e625ef60b021daf16b1606cf0ec56f2f83273"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/deslop-shared-libs"
@@ -57624,19 +57739,19 @@
       "id": "garrytan/gstack@devex-review",
       "trust": "trusted",
       "name": "devex-review",
-      "description": "Live developer experience audit. Use for: live dx audit, test developer experience. (gstack)",
+      "description": "Follows a tool's docs as a newcomer in an empty folder and reports what breaks. Use for: live dx audit, test developer experience. (gstack)",
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "devex-review",
-      "contentHash": "ab8dee93",
+      "contentHash": "72c28287",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "0496eece581d99e1064f4b4ed42b1b923c0909ea"
+          "sha": "e987261f8f26b0b97eec550d112dbc834f345260"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "9b210f5795e1c3f61c39b0fdfc621084ca1568c2"
+          "sha": "16cdce8b0ed2f0eaee1f8caaa768a3936327e96c"
         },
         {
           "path": "sections/preamble.md",
@@ -57921,19 +58036,19 @@
       "id": "garrytan/gstack@health",
       "trust": "trusted",
       "name": "health",
-      "description": "Code quality dashboard: wraps typecheck, lint, tests, and dead-code checks into a weighted 0-10 score over time. Use for: code health check. (gstack)",
+      "description": "Code quality dashboard: runs the project's type, lint, test and dead-code checks, finds what they leave out, and gives a 0-10 score over time. (gstack)",
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "health",
-      "contentHash": "8344bc2c",
+      "contentHash": "7bdd87c1",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "f1059c46ca1e74fb0bd95c5224d4777ab988be5f"
+          "sha": "eb1181bf8d9feb10167fd09a82c8999c82e641cb"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "dfc6f0ef278f78f1c82b8348eefbd9f186cbd8b4"
+          "sha": "4997ca6af4017b1a474219411c9b6258388cba4c"
         },
         {
           "path": "sections/preamble.md",
@@ -58264,19 +58379,19 @@
       "id": "garrytan/gstack@landing-report",
       "trust": "trusted",
       "name": "landing-report",
-      "description": "Read-only queue dashboard for workspace-aware ship. Use for: landing report, version queue, ship queue. (gstack)",
+      "description": "Shows who has claimed which version number: open pull requests, your other checkouts and tags, what collides, and which is free. Use for: landing... (gstack)",
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "landing-report",
-      "contentHash": "9cd97ff0",
+      "contentHash": "0d29efba",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "9d6db2d85654673561056d86576499e3b57c807c"
+          "sha": "888656cbf2dc7f892601e314bdf24ff3cd6748fb"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "8e9ebe1e4a9ed6f278a8f39afceb981bd6f8ff32"
+          "sha": "ab532db27266613b3b14bbee8afa6cc5f0af361d"
         },
         {
           "path": "sections/preamble.md",
@@ -58632,19 +58747,19 @@
       "id": "garrytan/gstack@modernize",
       "trust": "trusted",
       "name": "modernize",
-      "description": "Bring an aging PR onto its current base and decide: MODERNIZE, REWORK or CLOSE. Use for: modernize this pr, rebase this old pr. (gstack)",
+      "description": "Is an old pull request still worth landing? Use for: modernize this pr, rebase this old pr. (gstack)",
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "modernize",
-      "contentHash": "557003dc",
+      "contentHash": "010193d0",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "be446d01430e91dce3baaf52e4716e5d9a839bc3"
+          "sha": "ae016a472db1d7488e112193c3115ce08e46e7ed"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "3f67bd473cf5ccece56d5f7eab1edcc48d1eac54"
+          "sha": "003f3a3cc8aebe1ff62fb70ebc31f653dcb2cb09"
         },
         {
           "path": "sections/preamble.md",
@@ -58661,7 +58776,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "office-hours",
-      "contentHash": "12e956e6",
+      "contentHash": "fb2e76e6",
       "files": [
         {
           "path": "SKILL.md",
@@ -58681,11 +58796,11 @@
         },
         {
           "path": "sections/design-and-handoff.md",
-          "sha": "91e17d6a6385830b3fa01ef4bd28fe1d0b130cd1"
+          "sha": "2c1a189ee699cbe430c42bc88a0aad225160aaac"
         },
         {
           "path": "sections/design-and-handoff.md.tmpl",
-          "sha": "af0b193cf20642456654ccbc6e6c20de42d2ecb9"
+          "sha": "c02c6251cc30ca84e5ba9c72c502efe01c74455f"
         },
         {
           "path": "sections/landscape.md",
@@ -58871,51 +58986,23 @@
       "id": "garrytan/gstack@plan-ceo-review",
       "trust": "trusted",
       "name": "plan-ceo-review",
-      "description": "CEO/founder-mode plan review. Use for: think bigger, expand scope, strategy review. (gstack)",
+      "description": "Asks whether a plan is the right thing to build, and changes it if it isn't. Use for: think bigger, expand scope, strategy review. (gstack)",
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "plan-ceo-review",
-      "contentHash": "e2f86460",
+      "contentHash": "9096edb0",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "b33d3b206caf9bf657483b4d1fbb5b10d36f8d1b"
+          "sha": "602d9e4be251d5843d6dc4b3e6974f7f926e72b1"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "8ec3c96e047585fdc6c3613d61bdc651132256c5"
-        },
-        {
-          "path": "bin/mode-handoff-hook",
-          "sha": "9b4e338304d298247754dee9663a7d95f01bb571"
-        },
-        {
-          "path": "bin/mode-handoff-hook.ts",
-          "sha": "e80d093c0f0b99de9f8f50d33bd1e1affb1f6679"
-        },
-        {
-          "path": "sections/checklist.md",
-          "sha": "c63910564656997c3212e7fb02264991baf17a1e"
-        },
-        {
-          "path": "sections/checklist.md.tmpl",
-          "sha": "acb8d35e1a25b551566877bd1622f0287a529930"
-        },
-        {
-          "path": "sections/manifest.json",
-          "sha": "11634bd32bfe919f0769c97ec39a9467447ab404"
+          "sha": "170731d9cba45c68698952bdb1c2411db8cde1c4"
         },
         {
           "path": "sections/preamble.md",
           "sha": "bf6c7ca08361a52058125dcf4bdfe376cfdb4a69"
-        },
-        {
-          "path": "sections/review-sections.md",
-          "sha": "f31b79ed00fe192686a8399433a64e27747c302b"
-        },
-        {
-          "path": "sections/review-sections.md.tmpl",
-          "sha": "a00d29fad39a7d9101c2ded6a3d9a290e3474f95"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/plan-ceo-review"
@@ -58928,7 +59015,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "plan-design-review",
-      "contentHash": "9e69a049",
+      "contentHash": "9730e7f8",
       "files": [
         {
           "path": "SKILL.md",
@@ -58956,7 +59043,7 @@
         },
         {
           "path": "sections/review-sections.md",
-          "sha": "50b7a602a843300577361b9e4b60883d819ef3b8"
+          "sha": "dd39c2112fad44737bbb813c219f554844e93ecb"
         },
         {
           "path": "sections/review-sections.md.tmpl",
@@ -58969,47 +59056,23 @@
       "id": "garrytan/gstack@plan-devex-review",
       "trust": "trusted",
       "name": "plan-devex-review",
-      "description": "Interactive developer experience plan review. Use for: developer experience review, dx plan review. (gstack)",
+      "description": "Fixes a plan so that developers can use the result: API, CLI, SDK, docs. Use for: developer experience review, dx plan review. (gstack)",
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "plan-devex-review",
-      "contentHash": "a3f9e2d9",
+      "contentHash": "8ed824df",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "54d976b9a0ee18d014d74d9c2be3d753a549eace"
+          "sha": "8ff460bebe49e7663a8cae232fe2ca34c4a828a9"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "b83c85c505818f22833e09530ebf9c5aecfafb39"
-        },
-        {
-          "path": "dx-hall-of-fame.md",
-          "sha": "2c73199a6a20a595afdef1d063aa2a7902a24de6"
-        },
-        {
-          "path": "sections/checklist.md",
-          "sha": "28bd1c45b02fad6fb74c3fcae1266d0c19655ff4"
-        },
-        {
-          "path": "sections/checklist.md.tmpl",
-          "sha": "ac2403ee5d39551e28479839073147a14f11c3d4"
-        },
-        {
-          "path": "sections/manifest.json",
-          "sha": "4ebca7e0454d4da4c47dabe3e0563df1ae26d13a"
+          "sha": "f48cb4e99d57f457c6e5bc028b4b142dc9bf31e8"
         },
         {
           "path": "sections/preamble.md",
           "sha": "bf6c7ca08361a52058125dcf4bdfe376cfdb4a69"
-        },
-        {
-          "path": "sections/review-sections.md",
-          "sha": "770887a55ad7c44da9ebf91db424b643b149a23b"
-        },
-        {
-          "path": "sections/review-sections.md.tmpl",
-          "sha": "6702ab6e02701ac54d504b77c92ecf48f3ed3321"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/plan-devex-review"
@@ -59134,11 +59197,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "qm/sandbox/skills/gstack-review",
-      "contentHash": "dea9fd5e",
+      "contentHash": "cb6b66bc",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "70a99559490e7882c7af7da2d09f50f647404a9e"
+          "sha": "53ecd37a1130a15784ef67640d14cee88bfcbb1c"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/qm/sandbox/skills/gstack-review"
@@ -59147,35 +59210,23 @@
       "id": "garrytan/gstack@retro",
       "trust": "trusted",
       "name": "retro",
-      "description": "Weekly engineering retrospective. Use for: weekly retro, what did we ship. (gstack)",
+      "description": "Retrospective from the repository: what users got and still have, who did what, how it compares with the period before, and what to change. (gstack)",
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "retro",
-      "contentHash": "69aeade9",
+      "contentHash": "ffcf8530",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "784b8abccc7c3b9b8ac3509c8ddfaad1e2866d8b"
+          "sha": "37ddcd556a69d4dabe0a7ff3f4354f6341aa390f"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "58e159a359602612871a468b5f28d0872a190784"
-        },
-        {
-          "path": "sections/manifest.json",
-          "sha": "34af06c19b067c3c236561027b5d4c564482df6e"
+          "sha": "befa3c2dba7a7874e122f78086c0972a8217e0d3"
         },
         {
           "path": "sections/preamble.md",
           "sha": "bf6c7ca08361a52058125dcf4bdfe376cfdb4a69"
-        },
-        {
-          "path": "sections/report-format.md",
-          "sha": "8bca21a2630d9a4df8993b64e6d5b99aa8b9750d"
-        },
-        {
-          "path": "sections/report-format.md.tmpl",
-          "sha": "c4534cf68dd779a80c81c6deebc14aa3f583f419"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/retro"
@@ -59188,19 +59239,19 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "review",
-      "contentHash": "155506c1",
+      "contentHash": "8a767993",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "83365d282799f367b77b2518b13f738079b0c9ce"
+          "sha": "b5c17c01440a3f5b8fd54ae8716bb016f268a631"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "c5eca7ae4872d5c4f0443f7a9f8fc30d6349ce7a"
+          "sha": "c7242085b938fedd38fb6d9248e3e3c5f09a31ec"
         },
         {
           "path": "TODOS-format.md",
-          "sha": "c98fce397f70a716e78f0aeb60929f147b26f2b8"
+          "sha": "a7e55cc801b0027e686114fbb46df21168cfe765"
         },
         {
           "path": "gate-integrity.md",
@@ -59212,35 +59263,19 @@
         },
         {
           "path": "second-look.md",
-          "sha": "75eb83a2456a1875876d79a91ed3e7dd47dc738a"
-        },
-        {
-          "path": "sections/edge-case-audit.md",
-          "sha": "6431136ebede91aa069efa6bfea89d3228b04656"
-        },
-        {
-          "path": "sections/edge-case-audit.md.tmpl",
-          "sha": "dd691cd575866f466e48ce0ce8f858c9619e03c0"
+          "sha": "9a1bf633359593dad346f2d8193cc6a9c9365d7e"
         },
         {
           "path": "sections/manifest.json",
-          "sha": "e6f33cf63fc0aa21675e3611e3d65f5fe5879e77"
+          "sha": "7321cab934e917facabe3bb1b815c59d7f8f175f"
         },
         {
-          "path": "sections/preamble.md",
-          "sha": "bf6c7ca08361a52058125dcf4bdfe376cfdb4a69"
+          "path": "sections/repair-check.md",
+          "sha": "769851775a75bb4c1261cf3699f406f1f71c2b2b"
         },
         {
-          "path": "sections/review-army.md",
-          "sha": "840c95099d5774506c9116e0517352e94c858fb2"
-        },
-        {
-          "path": "sections/review-army.md.tmpl",
-          "sha": "ea190d1376835a085d056a088e5cc6c255f964eb"
-        },
-        {
-          "path": "specialists/cross-cutting.md",
-          "sha": "a3a99aa0fad3cb1b6d5599e0cf87a103b2019665"
+          "path": "sections/repair-check.md.tmpl",
+          "sha": "51f65aaea9bde34fe557a53b36f89ca2b0554aa4"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/review"
@@ -59493,19 +59528,19 @@
       "id": "garrytan/gstack@test-audit",
       "trust": "trusted",
       "name": "test-audit",
-      "description": "Find low-value or duplicate tests and the test-only code they keep alive. Report-only unless you approve a batch. Use for: audit the test suite. (gstack)",
+      "description": "Find tests that prove nothing or only repeat another one, and code that only tests still use. Use for: audit the test suite, find low-value tests. (gstack)",
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "test-audit",
-      "contentHash": "741ca97e",
+      "contentHash": "1c616588",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "72cd5a248bb9e0eb52beab48a854e6d8f2e6444a"
+          "sha": "767d948b2ce69a649c82993e6e6779784a798974"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "5cc50a4936f12db082397a1c6d9262376a28341a"
+          "sha": "8baf605d5460d6e4cf0a61f03e0891094928ca6f"
         },
         {
           "path": "sections/preamble.md",
