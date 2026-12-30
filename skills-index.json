@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": 1798574536672,
+  "generatedAt": 1798612625888,
   "skills": [
     {
       "id": "anthropics/skills@academy-guide",
@@ -19010,6 +19010,63 @@
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/accelerated-computing-cugraph"
+    },
+    {
+      "id": "NVIDIA/skills@aerial-sdk-troubleshooting",
+      "trust": "trusted",
+      "name": "aerial-sdk-troubleshooting",
+      "description": "Diagnose and fix Aerial SDK (cuBB) build, deploy, and run failures. Use when the user reports build errors such as nvcc out of memory or \"could not find preset\", runtime errors such as pyaerial ImportError (libcuphy.so), nvIPC attach failures, cell configuration errors, YAML version mismatch, container start failures, missing test vectors, or host setup problems such as hugepages, PTP sync, or CUDA install issues. Not for performance regression triage, merge request review, or new feature design; defer to a dedicated skill for those tasks when one is available.",
+      "repo": "NVIDIA/skills",
+      "ref": "HEAD",
+      "path": "skills/aerial-sdk-troubleshooting",
+      "contentHash": "dfce16c7",
+      "files": [
+        {
+          "path": "BENCHMARK.md",
+          "sha": "8c579c54c3276c82918e4600edf3fc5b3c9b2e5c"
+        },
+        {
+          "path": "LICENSE",
+          "sha": "3188802cd028ddc1816eda458734998a92797d67"
+        },
+        {
+          "path": "SKILL.md",
+          "sha": "b79a612633f0595973532c79360bc22764326be5"
+        },
+        {
+          "path": "evals/evals.json",
+          "sha": "0420ebb0fed74b2b272fc6676e362a5d900cc2c4"
+        },
+        {
+          "path": "references/build.md",
+          "sha": "e75319af7c9bc038eec8366044afe803cc8f015c"
+        },
+        {
+          "path": "references/deploy-container.md",
+          "sha": "853f3cc4a52a27d83eecac8edfd44b4eb8ac0166"
+        },
+        {
+          "path": "references/environment-host-os.md",
+          "sha": "a6ae53a901a87723e4977a26f1465ef770876765"
+        },
+        {
+          "path": "references/run-runtime.md",
+          "sha": "dba537ccf20af9e7b20ba87f7beaa9ad91bb8a90"
+        },
+        {
+          "path": "references/test-vectors.md",
+          "sha": "89df6aa0b26276a7a1f15d05e9e1704baea9d27d"
+        },
+        {
+          "path": "skill-card.md",
+          "sha": "2bea59b5b24e6681cb0d6cd94d603ab475626058"
+        },
+        {
+          "path": "skill.oms.sig",
+          "sha": "62908489a06d1c3a1d4e87528d3bccbc5d676a4a"
+        }
+      ],
+      "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/aerial-sdk-troubleshooting"
     },
     {
       "id": "NVIDIA/skills@ai4m-afx-sdk-dev",
@@ -40215,15 +40272,15 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/nvidia-ontology-management",
-      "contentHash": "d8b3a7e7",
+      "contentHash": "cd2c6277",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "68d1541c24be165395533e1899d50522ac7b992a"
+          "sha": "72152bb4175811545b6ee301a23f0e1216ebe1f9"
         },
         {
           "path": "SKILL.md",
-          "sha": "f616fb9ee477fe1733261da68db246f996dc048b"
+          "sha": "8afcc5a14f5a994edbf6b6ae11699efd9c8defa0"
         },
         {
           "path": "assets/runtime-contract.yaml",
@@ -40231,7 +40288,7 @@
         },
         {
           "path": "evals/evals.json",
-          "sha": "650752aca6c27aa7aea424192724781baa5c2c6f"
+          "sha": "15009c5ce84321c1864915e11073f40555fabf43"
         },
         {
           "path": "references/modeling.md",
@@ -40243,19 +40300,19 @@
         },
         {
           "path": "references/write-api.md",
-          "sha": "4cf606305eb345098c6f7908209c903243282444"
+          "sha": "4cdea2d9b2bd627c9cb7d85a7cd25dbe5ffacee5"
         },
         {
           "path": "skill-card.md",
-          "sha": "1c626908145e4ffc41210db3026e126647cb5478"
+          "sha": "f726c04e37c2bd3b7d5f26b837629c75e5800be5"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "83271c49224bcafa5fb445496a88cc1d55339d60"
+          "sha": "80a8b6bb62245da71edb59d4e8f617ae0f923ce2"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/nvidia-ontology-management",
-      "version": "0.2.2"
+      "version": "0.2.4"
     },
     {
       "id": "NVIDIA/skills@nvidia-ontology-query",
@@ -40265,15 +40322,15 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/nvidia-ontology-query",
-      "contentHash": "a3572f57",
+      "contentHash": "a68368cd",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "4cade19b717a768b95bedfc1fb7c7d4a0d0a712e"
+          "sha": "0d64b9e2f3fc524715ae04420645a0136e1b65b2"
         },
         {
           "path": "SKILL.md",
-          "sha": "a917b35c3315a2034bdd874a70f2f529ea1b23a9"
+          "sha": "84da9e1fa0a34e3c092a71f08c390c63ea77f317"
         },
         {
           "path": "assets/runtime-contract.yaml",
@@ -40281,7 +40338,7 @@
         },
         {
           "path": "evals/evals.json",
-          "sha": "9a261d3bb57da84032e02824d82b6fa8b1daea18"
+          "sha": "be4d1e51bf739f6d31ae8f10554acb83cd3d1547"
         },
         {
           "path": "references/query-validation.md",
@@ -40289,19 +40346,19 @@
         },
         {
           "path": "references/stack.md",
-          "sha": "de45896c5068fe8aaa2b24f07d8d7ca764973dd7"
+          "sha": "ef2d6c62e7082f3751cf4adc7fa5081a6006163d"
         },
         {
           "path": "skill-card.md",
-          "sha": "bb9fbd07677e50865bea861bca1751d008093a50"
+          "sha": "622439a246ac9c72b41c15a2c45ffb8a3acf971a"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "8f7f6feb2835b8265a68faaf82dc9d50d1d2b6e4"
+          "sha": "8821a185b57b9893324b39efbcf541e5d6a99694"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/nvidia-ontology-query",
-      "version": "0.2.2"
+      "version": "0.2.3"
     },
     {
       "id": "NVIDIA/skills@nvidia-ontology-setup",
@@ -40311,15 +40368,15 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/nvidia-ontology-setup",
-      "contentHash": "652de48e",
+      "contentHash": "1cfe125e",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "bee5f55c549416030a11e5641ee570cba8bc1a90"
+          "sha": "939c0627a7ed02a0d070c0dba690f1805fdd0e34"
         },
         {
           "path": "SKILL.md",
-          "sha": "634711e89cb267c7d6dcc1dd0cac1a3f6f4f6ad1"
+          "sha": "92c342398a0a66ea2428482346ad79905db2668a"
         },
         {
           "path": "assets/runtime-contract.yaml",
@@ -40335,15 +40392,15 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "c96eb1d62a3ecc771e97b3e56f247b86084c3bc8"
+          "sha": "5f8c315cf1004ad0b0fea0c3ac9d750d334f6013"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "5497fd15c70934bc6cf5139fdec5fb3ae73f2720"
+          "sha": "f064cd1ed874e14cd1d2cc96f00d4ed79a49678b"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/nvidia-ontology-setup",
-      "version": "0.3.2"
+      "version": "0.3.3"
     },
     {
       "id": "NVIDIA/skills@nvidia-skill-finder",
@@ -55536,23 +55593,23 @@
       "id": "garrytan/gstack@benchmark",
       "trust": "trusted",
       "name": "benchmark",
-      "description": "Web performance regression detection. Use for: web performance benchmark, check page speed. (gstack)",
+      "description": "Check web page speed against a baseline; --hunt finds slow code and proves each speedup. Use for: web performance benchmark, check page speed. (gstack)",
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "benchmark",
-      "contentHash": "d48511a6",
+      "contentHash": "dbce1c39",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "2b069d22351927e3aab4f9d831b9c3b4d6af05c5"
+          "sha": "b2406b4103b117dfd6eb3159860f6e1c01954966"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "0a7448a29134a4cd57256d7c3d3dec2fadb74202"
+          "sha": "d1aa7fa9e7c81345a56bacb6ec3032a3cee77f7a"
         },
         {
           "path": "sections/manifest.json",
-          "sha": "7bfbd54fbcae97ab82d9ee3af90243793d296038"
+          "sha": "892c25ac5c7c390bdd015e348416690a72dcbf8d"
         },
         {
           "path": "sections/vet-the-number.md",
@@ -55561,6 +55618,14 @@
         {
           "path": "sections/vet-the-number.md.tmpl",
           "sha": "4e1173476b15a70517bc5d5ed5e95b4ca15cafa5"
+        },
+        {
+          "path": "sections/win-hunt.md",
+          "sha": "b69b4fd36fd397e414875d003e515d91ffabcc86"
+        },
+        {
+          "path": "sections/win-hunt.md.tmpl",
+          "sha": "5e64d4567d78fa86b0b42f311614f01817634095"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/benchmark"
@@ -55573,7 +55638,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "browse",
-      "contentHash": "882b10eb",
+      "contentHash": "1d61476b",
       "files": [
         {
           "path": "PLAN-snapshot-dropdown-interactive.md",
@@ -55809,7 +55874,7 @@
         },
         {
           "path": "src/meta-commands.ts",
-          "sha": "c23f63b1a22bdc399260ca719efc1158fb75dd9b"
+          "sha": "21bd320b37f0bc158ca511578c7d2623e6ef154a"
         },
         {
           "path": "src/network-capture.ts",
@@ -55825,7 +55890,7 @@
         },
         {
           "path": "src/path-security.ts",
-          "sha": "8b8c6cd6e174eafa68cf885fabbfad2fc5182176"
+          "sha": "7cf713904bf09b5ee6fa5604183be337240027de"
         },
         {
           "path": "src/platform.ts",
@@ -55985,7 +56050,7 @@
         },
         {
           "path": "src/snapshot.ts",
-          "sha": "0e1bb87fcf817820769d9cef61c41ced8271be10"
+          "sha": "ce70c961b927168abaeec40db24313afe3ded7e7"
         },
         {
           "path": "src/socks-bridge.ts",
@@ -56045,7 +56110,7 @@
         },
         {
           "path": "src/write-commands.ts",
-          "sha": "457178daaf037d148bf9421677dc3f9ed2d190ac"
+          "sha": "3d32ba3dcbe3ab279ee1e14dc4356eb9570af9d4"
         },
         {
           "path": "src/xprotect-heal.ts",
@@ -56809,7 +56874,7 @@
         },
         {
           "path": "test/snapshot.test.ts",
-          "sha": "01824dd2f69f36a95a00da222308765f90f01b5f"
+          "sha": "02cb7dce618bc86d9fd40179f4ad923e077ba42a"
         },
         {
           "path": "test/socks-bridge.test.ts",
@@ -57742,7 +57807,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "gstack-upgrade",
-      "contentHash": "9949dca0",
+      "contentHash": "ff42e41e",
       "files": [
         {
           "path": "SKILL.md",
@@ -57775,6 +57840,10 @@
         {
           "path": "migrations/v1.115.2.0.sh",
           "sha": "b021df229cbac5346cd5068846300543425f8e7a"
+        },
+        {
+          "path": "migrations/v1.116.2.0.sh",
+          "sha": "1e4f9cd0d586172c9d94cf60b299e455fe84776a"
         },
         {
           "path": "migrations/v1.17.0.0.sh",
@@ -59276,19 +59345,19 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "setup-gbrain",
-      "contentHash": "fdc987f4",
+      "contentHash": "5d858e1b",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "bfad7a7f4caa83f8ed8c515e8c32a8913c509108"
+          "sha": "24f60aa27ba358925ae04d0d16a46216846871e9"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "c7f1f34ab2e8f72d873bf2793eb7187fe6e50cf5"
+          "sha": "1bfb48ee3cb99219e9e2d534d0f5de350345dbc3"
         },
         {
           "path": "memory.md",
-          "sha": "6ffa7fec0efdf8d6a133d3f80e28dde601cf8350"
+          "sha": "61aff3fb9cba0350fd5301783fdac6940fe05188"
         },
         {
           "path": "sections/brain-init.md",
@@ -59403,15 +59472,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "sync-gbrain",
-      "contentHash": "1b2e8831",
+      "contentHash": "4a25190e",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "fc637e7a9f0120b55d140bfa1d3ccae34b039900"
+          "sha": "711d6af5c05edcf61b959611820bc35785408fda"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "4893fc72cdf191afe5c3c65477d578b3a76cfa30"
+          "sha": "69759c2f6db42bcfaf7c86afb0e4a4e72f09089e"
         },
         {
           "path": "sections/preamble.md",
