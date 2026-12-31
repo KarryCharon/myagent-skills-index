@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": 1798659551724,
+  "generatedAt": 1798698723694,
   "skills": [
     {
       "id": "anthropics/skills@academy-guide",
@@ -55650,23 +55650,23 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "autoplan",
-      "contentHash": "d14ec679",
+      "contentHash": "0a53ed82",
       "files": [
         {
           "path": "DRIVER.md",
-          "sha": "076e2441d0fa335c435fb26b4989e98ecd9646ae"
+          "sha": "698ec350de22e1b7df70054069cbfec0e9ebd04f"
         },
         {
           "path": "DRIVER.md.tmpl",
-          "sha": "472afa1d75c704df1a360951e98c18bc967f8a88"
+          "sha": "5b38875f6ea9e64827e31014da84a84ea7bbac89"
         },
         {
           "path": "SKILL.md",
-          "sha": "0acc3837d0bbab8bc1ede3fc1f3cac000b14b486"
+          "sha": "dcb2e167eca5bca5bf4eaef3b807ddf1bded07ac"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "13dcda797492a89eb2435f4f6e5f756ea4b55832"
+          "sha": "39e8cbc9fbf6041b05ce920e922fba4b14bea78e"
         },
         {
           "path": "bin/phase-publication-hook",
@@ -57405,11 +57405,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "codex",
-      "contentHash": "7b849e2c",
+      "contentHash": "f24f7b86",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "6a80b2d64b40f7a80eeae1913540cb564fcaebf0"
+          "sha": "91d7db4bd51136aab6cb8e5635b7c362cc0e802e"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -58990,15 +58990,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "plan-ceo-review",
-      "contentHash": "9096edb0",
+      "contentHash": "1f244f46",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "602d9e4be251d5843d6dc4b3e6974f7f926e72b1"
+          "sha": "8751456269ff5b95b4f6086fb68e2bf8f05c7de7"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "170731d9cba45c68698952bdb1c2411db8cde1c4"
+          "sha": "97dc1c5bf5aaf4cedb4d948ec19b2d9736fc929d"
         },
         {
           "path": "sections/preamble.md",
@@ -59015,15 +59015,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "plan-design-review",
-      "contentHash": "9730e7f8",
+      "contentHash": "4c679a66",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "a809587fb0f534f31f923c869a953a19ef3bf5dc"
+          "sha": "de291b9ee2621250a425c75b43b63bd0f657ef04"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "dff7b01d32cf69a9e594390430a43a9ba9e6df27"
+          "sha": "0101382b37a29310a985b48f04b73d687961789f"
         },
         {
           "path": "sections/checklist.md",
@@ -59043,7 +59043,7 @@
         },
         {
           "path": "sections/review-sections.md",
-          "sha": "dd39c2112fad44737bbb813c219f554844e93ecb"
+          "sha": "92aebe3fdc43e378972e3a605c7e852cf38d55c9"
         },
         {
           "path": "sections/review-sections.md.tmpl",
