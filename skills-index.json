@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": 1798698723694,
+  "generatedAt": 1798746934434,
   "skills": [
     {
       "id": "anthropics/skills@academy-guide",
@@ -37762,15 +37762,15 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/nixl-docs",
-      "contentHash": "4f7fc2ce",
+      "contentHash": "50e71de5",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "c6d0fdca53acdf13357f7355a6cf43b7690f6db1"
+          "sha": "5d7ffbe974719518b5a2a90009d51fb9522bec0a"
         },
         {
           "path": "SKILL.md",
-          "sha": "956d691976d2a652d21209a85c7b019a2692dc1d"
+          "sha": "d6912fa97bff85f4ddf72bab6739dc0ea05f3ab4"
         },
         {
           "path": "evals/config.yml",
@@ -37782,11 +37782,11 @@
         },
         {
           "path": "skill-card.md",
-          "sha": "52be06754dbb0c247e0394359900f5ccda172cc9"
+          "sha": "e70591de692857551ae7e227b826874b7b86bb99"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "92e874019b60d96339218750bf375e6f7e49ab02"
+          "sha": "3637c5072f41283a4f3870ba39d118f70f0a1ea2"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/nixl-docs",
@@ -40437,11 +40437,11 @@
       "repo": "NVIDIA/skills",
       "ref": "HEAD",
       "path": "skills/nvidia-ontology-query",
-      "contentHash": "a68368cd",
+      "contentHash": "a5fe3818",
       "files": [
         {
           "path": "BENCHMARK.md",
-          "sha": "0d64b9e2f3fc524715ae04420645a0136e1b65b2"
+          "sha": "ba1a0a52f0d822ef526ba47e54482cae30cf8c22"
         },
         {
           "path": "SKILL.md",
@@ -40461,15 +40461,15 @@
         },
         {
           "path": "references/stack.md",
-          "sha": "ef2d6c62e7082f3751cf4adc7fa5081a6006163d"
+          "sha": "2dbb55caeb8d372f58deb7a7101139734537f8e1"
         },
         {
           "path": "skill-card.md",
-          "sha": "622439a246ac9c72b41c15a2c45ffb8a3acf971a"
+          "sha": "68734abd34ace87030fc3742deeca27cd889af31"
         },
         {
           "path": "skill.oms.sig",
-          "sha": "8821a185b57b9893324b39efbcf541e5d6a99694"
+          "sha": "8aec70c740dc292162b276e61fb6e905e564d081"
         }
       ],
       "webUrl": "https://github.com/NVIDIA/skills/tree/HEAD/skills/nvidia-ontology-query",
@@ -55753,7 +55753,7 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "browse",
-      "contentHash": "a744566c",
+      "contentHash": "3bf5f9f2",
       "files": [
         {
           "path": "PLAN-snapshot-dropdown-interactive.md",
@@ -56685,7 +56685,7 @@
         },
         {
           "path": "test/gstack-update-check.test.ts",
-          "sha": "1bb9dd76ad4208bf62ce9d6dbf4adb2becd8ca51"
+          "sha": "db0eade405431f2749f807efa8b66ce038a40041"
         },
         {
           "path": "test/handoff.test.ts",
@@ -57652,11 +57652,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "design-shotgun",
-      "contentHash": "35881890",
+      "contentHash": "e09779ea",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "db8bebd05682798fc9aae6999e6951b49bfafc46"
+          "sha": "be7f690fb982dccef0bfceaf8b10586a86297640"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -57922,15 +57922,15 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "gstack-upgrade",
-      "contentHash": "ff42e41e",
+      "contentHash": "7ce5f171",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "30797528f46ffcc1c743f449ec80d760f032c610"
+          "sha": "919518eeb663a6714705c8e84861dcfd1662e6c7"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "23b6501f86b76710fee36a671c5059107cd41615"
+          "sha": "1bc99bd442679f3c4e89fe1377b0b9a64d885ceb"
         },
         {
           "path": "migrations/v0.15.2.0.sh",
@@ -58772,115 +58772,35 @@
       "id": "garrytan/gstack@office-hours",
       "trust": "trusted",
       "name": "office-hours",
-      "description": "YC Office Hours: Startup mode (product/demand validation) and Builder mode (side-project/OSS ideation to design doc); not for narrow code/schema Q&A. (gstack)",
+      "description": "YC Office Hours: finds what an idea stands or falls on, and says go or what to change. Use for: is this worth building, help me think through. (gstack)",
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "office-hours",
-      "contentHash": "fb2e76e6",
+      "contentHash": "4e5f3226",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "fe809cc03da0793954a23f894101c4b4ed573519"
+          "sha": "c1e315e7c4da62f5fb0f632f3e3f9a33e1787ce4"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "d96950241e9e3f070bec44deb4d7e5449039f400"
-        },
-        {
-          "path": "sections/alternatives.md",
-          "sha": "662cc6505962dbf1198751000b4230dfbb08dc11"
-        },
-        {
-          "path": "sections/alternatives.md.tmpl",
-          "sha": "234ae2582a4129b88e93dc77589df0ce39571189"
+          "sha": "b96847393199a484e34d093062ac237fa960b5ae"
         },
         {
           "path": "sections/design-and-handoff.md",
-          "sha": "2c1a189ee699cbe430c42bc88a0aad225160aaac"
+          "sha": "f7afcbf7e7302de7653865f35e377ef6a5f74e2e"
         },
         {
           "path": "sections/design-and-handoff.md.tmpl",
-          "sha": "c02c6251cc30ca84e5ba9c72c502efe01c74455f"
-        },
-        {
-          "path": "sections/landscape.md",
-          "sha": "d3521d9374994923af88a279fae60f913b86ad75"
-        },
-        {
-          "path": "sections/landscape.md.tmpl",
-          "sha": "1e598001488809c9459fd473d64e45ac8f8fc7e8"
+          "sha": "6e535760c5c1b8d05d701e76c780bf6f472fbd60"
         },
         {
           "path": "sections/manifest.json",
-          "sha": "e4831ed9f6fa9bf5c33a03416cedda2a910d0ea1"
-        },
-        {
-          "path": "sections/phase-2a-startup-diagnostic.md",
-          "sha": "78b02ee3ed52a25446f0046b7233ccbc7003a637"
-        },
-        {
-          "path": "sections/phase-2a-startup-diagnostic.md.tmpl",
-          "sha": "034d15a60709296fccacffc681629515e22538b0"
-        },
-        {
-          "path": "sections/phase-2b-builder-brainstorm.md",
-          "sha": "9671fe2c8a542fa752e8ea7e3b174762a5c1192b"
-        },
-        {
-          "path": "sections/phase-2b-builder-brainstorm.md.tmpl",
-          "sha": "3b7e9c0053b8f3128822a85296f96378d83c7368"
-        },
-        {
-          "path": "sections/phase-2c-pivot-discovery.md",
-          "sha": "49c3b39e44da25873a2b8ea1d85870e9fde9aaaf"
-        },
-        {
-          "path": "sections/phase-2c-pivot-discovery.md.tmpl",
-          "sha": "ba2865121958777f9cd27cf0fa24e27d34ba87c8"
+          "sha": "63be4e4fa693a2da33117e17f55b654249a374c5"
         },
         {
           "path": "sections/preamble.md",
           "sha": "bf6c7ca08361a52058125dcf4bdfe376cfdb4a69"
-        },
-        {
-          "path": "sections/preflight.md",
-          "sha": "1c71e45b8056047f5ab97b6b1d6adf18babb73fc"
-        },
-        {
-          "path": "sections/preflight.md.tmpl",
-          "sha": "ee5c01786a38e74d6f4129cc8135d127052ec277"
-        },
-        {
-          "path": "sections/premises.md",
-          "sha": "17b038ab6bbfb1321b4bb41cb5fa37af44ef0489"
-        },
-        {
-          "path": "sections/premises.md.tmpl",
-          "sha": "65928d67cd33df90d55c2733149f755fcc12f061"
-        },
-        {
-          "path": "sections/second-opinion.md",
-          "sha": "8ae4babaa4033905a40dfecbd02efbd07cbc4a94"
-        },
-        {
-          "path": "sections/second-opinion.md.tmpl",
-          "sha": "a71070840d6a978bd324b3208f0d9ae6334ba59e"
-        },
-        {
-          "path": "sections/third-party-actions.md",
-          "sha": "617750a9862a557d912a9fd303b29f9ae74d41aa"
-        },
-        {
-          "path": "sections/third-party-actions.md.tmpl",
-          "sha": "06f83ab182803add205e3c81a641036fb7a82018"
-        },
-        {
-          "path": "sections/visual-design.md",
-          "sha": "99e992926717a53c81c4eb88ad11665b781a3ec7"
-        },
-        {
-          "path": "sections/visual-design.md.tmpl",
-          "sha": "28ecf2309a9d6300ef3649461bb5f4eeff90ea33"
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/office-hours"
@@ -59015,11 +58935,11 @@
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "plan-design-review",
-      "contentHash": "4c679a66",
+      "contentHash": "181a713c",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "de291b9ee2621250a425c75b43b63bd0f657ef04"
+          "sha": "8c46b8a4e03bb3d877f2c859fdeaf506037b7d9a"
         },
         {
           "path": "SKILL.md.tmpl",
@@ -59466,31 +59386,31 @@
       "id": "garrytan/gstack@spec",
       "trust": "trusted",
       "name": "spec",
-      "description": "Turn vague intent into a precise, executable spec in five phases. Use for: spec this out, file an issue, write up a ticket. (gstack)",
+      "description": "Write an issue that's true, clear and right to build exactly as written. Use for: spec this out, file an issue, write up a ticket. (gstack)",
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "spec",
-      "contentHash": "053fe1db",
+      "contentHash": "a136fe4a",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "07d591a4515d099fa2deff1005efaefb69976ea7"
+          "sha": "1b5671796520f575b55607918fdfbb4fc655285d"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "0f866d4925426575349c0f9fa63cc026eec26fcc"
+          "sha": "979a8d882e3b23bdb8b56203e4bf78de06680907"
         },
         {
           "path": "sections/gate-and-file.md",
-          "sha": "d9460a7da14a9d6ac8c78059c51129cb468934f9"
+          "sha": "5f290972accd474b0d85990612daf1675c0a093d"
         },
         {
           "path": "sections/gate-and-file.md.tmpl",
-          "sha": "04da9217f9d43b93a807bfa8148a72712a827bb3"
+          "sha": "9a648996598f8ef888cd2860909adf44097de8e4"
         },
         {
           "path": "sections/manifest.json",
-          "sha": "a443bf56ee418627b6a6a7cc86bea93b8d426118"
+          "sha": "a46d5ed19209a16116f1f58122fa307e4c242ad4"
         },
         {
           "path": "sections/preamble.md",
