@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": 1798746934434,
+  "generatedAt": 1798786852538,
   "skills": [
     {
       "id": "anthropics/skills@academy-guide",
@@ -58081,6 +58081,35 @@
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/ios-clean"
+    },
+    {
+      "id": "garrytan/gstack@ios-design-guidelines",
+      "trust": "trusted",
+      "name": "ios-design-guidelines",
+      "description": "Design or build iPhone and iPad screens to Apple's guidelines and patterns from shipping apps. (gstack)",
+      "repo": "garrytan/gstack",
+      "ref": "HEAD",
+      "path": "ios-design-guidelines",
+      "contentHash": "e31e18fd",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha": "32264d7cee4c28027b1665695efb95a0d1b1a54d"
+        },
+        {
+          "path": "SKILL.md.tmpl",
+          "sha": "4cc3cb165347cc724e25eb09237aa5cf2b8e2d67"
+        },
+        {
+          "path": "references/app-patterns.md",
+          "sha": "89c04b431676592bf0660554c7a9057cde582e84"
+        },
+        {
+          "path": "references/apple-hig.md",
+          "sha": "55375b5f3ecf58c70e398b37577627383b3d3735"
+        }
+      ],
+      "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/ios-design-guidelines"
     },
     {
       "id": "garrytan/gstack@ios-design-review",
