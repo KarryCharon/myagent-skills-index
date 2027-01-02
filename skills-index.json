@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": 1798786852538,
+  "generatedAt": 1798871462690,
   "skills": [
     {
       "id": "anthropics/skills@academy-guide",
@@ -58383,19 +58383,19 @@
       "id": "garrytan/gstack@land-and-deploy",
       "trust": "trusted",
       "name": "land-and-deploy",
-      "description": "Merge a pull request once its checks pass, release it, and use what changed on the live site, now and ten minutes later. Use for: merge and deploy. (gstack)",
+      "description": "Merge a pull request, release it, and use what changed on the live site, twice. Use for: merge and deploy, land the pr, ship to production. (gstack)",
       "repo": "garrytan/gstack",
       "ref": "HEAD",
       "path": "land-and-deploy",
-      "contentHash": "df2af106",
+      "contentHash": "d9a6df82",
       "files": [
         {
           "path": "SKILL.md",
-          "sha": "a4f5ed53800022e9589bd8ae0af694a042f3a366"
+          "sha": "fbc66fe542fb64f68ec9518446c31b0b715e2f9c"
         },
         {
           "path": "SKILL.md.tmpl",
-          "sha": "e64923d2b2ead1e6edb78c0bca7a7c5db13690d9"
+          "sha": "a015fbeee6da74cc5986e953d35730ae59b98a43"
         },
         {
           "path": "sections/preamble.md",
@@ -59120,6 +59120,27 @@
         }
       ],
       "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/port"
+    },
+    {
+      "id": "garrytan/gstack@product-funnel",
+      "trust": "trusted",
+      "name": "product-funnel",
+      "description": "Find where people stop in your product, learn why, fix one thing and check that it helped. Use for: product funnel, where do people drop off. (gstack)",
+      "repo": "garrytan/gstack",
+      "ref": "HEAD",
+      "path": "product-funnel",
+      "contentHash": "b3c3a209",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha": "d4d91225a0d4601e99958f0e74d81931d188a30c"
+        },
+        {
+          "path": "SKILL.md.tmpl",
+          "sha": "db7797f79349374e809c76d424058939b36774c7"
+        }
+      ],
+      "webUrl": "https://github.com/garrytan/gstack/tree/HEAD/product-funnel"
     },
     {
       "id": "garrytan/gstack@gstack-plan",
